@@ -1503,13 +1503,13 @@
       "linkedinPublishAt": "2026-11-30T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/cloudflare-openai-chatgpt-index/",
       "contentFile": "insights/_social/linkedin/posts/cloudflare-openai-chatgpt-index.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b0ccab3fdca5b48941cdec2",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-11-30T01:00:00.274Z",
-      "updatedAt": "2026-11-30T01:00:00.274Z",
+      "updatedAt": "2026-11-30T01:00:36.813Z",
       "series": "v2-stock"
     }
   ]

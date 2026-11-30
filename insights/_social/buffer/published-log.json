@@ -2141,7 +2141,34 @@
       "publishAt": "2026-11-27T12:00:00+09:00",
       "dueAtUtc": "2026-11-27T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-11-30T01:00:00.000Z",
+      "slug": "cloudflare-openai-chatgpt-index",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0ccab3fdca5b48941cdec2",
+      "publishAt": "2026-11-30T11:30:00+09:00",
+      "dueAtUtc": "2026-11-30T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-30T01:00:00.000Z",
+      "slug": "cloudflare-openai-chatgpt-index",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0ccab329c771e720f3a846",
+      "publishAt": "2026-11-30T11:45:00+09:00",
+      "dueAtUtc": "2026-11-30T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-30T01:00:00.000Z",
+      "slug": "cloudflare-openai-chatgpt-index",
+      "channel": "x",
+      "bufferUpdateId": "6b0ccab4f3fb62025683195d",
+      "publishAt": "2026-11-30T12:00:00+09:00",
+      "dueAtUtc": "2026-11-30T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-11-27T01:00:36.931Z"
+  "updatedAt": "2026-11-30T01:00:36.811Z"
 }
