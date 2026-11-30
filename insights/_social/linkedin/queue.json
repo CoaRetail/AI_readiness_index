@@ -1494,6 +1494,23 @@
       "createdAt": "2026-11-27T01:00:00.529Z",
       "updatedAt": "2026-11-27T01:00:36.933Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-cloudflare-openai-chatgpt-index-2026-11-30",
+      "slug": "cloudflare-openai-chatgpt-index",
+      "articlePublishAt": "2026-11-30T10:00:00+09:00",
+      "bufferTransferAt": "2026-11-30T10:30:00+09:00",
+      "linkedinPublishAt": "2026-11-30T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/cloudflare-openai-chatgpt-index/",
+      "contentFile": "insights/_social/linkedin/posts/cloudflare-openai-chatgpt-index.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-11-30T01:00:00.274Z",
+      "updatedAt": "2026-11-30T01:00:00.274Z",
+      "series": "v2-stock"
     }
   ]
 }

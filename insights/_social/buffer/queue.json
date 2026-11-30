@@ -4277,6 +4277,54 @@
       "series": "v2-stock"
     },
     {
+      "slug": "cloudflare-openai-chatgpt-index",
+      "articleUrl": "https://readiness.coaretail.com/insights/cloudflare-openai-chatgpt-index/",
+      "status": "scheduled",
+      "articlePublishAt": "2026-11-30T10:00:00+09:00",
+      "bufferTransferAt": "2026-11-30T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/cloudflare-openai-chatgpt-index.md",
+          "publishAt": "2026-11-30T11:30:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-11-30T01:00:00.275Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/cloudflare-openai-chatgpt-index.md",
+          "publishAt": "2026-11-30T11:45:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-11-30T01:00:00.275Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/cloudflare-openai-chatgpt-index.md",
+          "publishAt": "2026-11-30T12:00:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-11-30T01:00:00.275Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-11-30T01:00:00.274Z",
+      "updatedAt": "2026-11-30T01:00:00.274Z",
+      "series": "v2-stock"
+    },
+    {
       "slug": "ai-search-52-percent",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-search-52-percent/",
       "status": "buffer_queued",
