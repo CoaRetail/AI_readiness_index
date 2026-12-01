@@ -1511,6 +1511,23 @@
       "createdAt": "2026-11-30T01:00:00.274Z",
       "updatedAt": "2026-11-30T01:00:36.813Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-ai-mode-global-ads-product-links-2026-12-01",
+      "slug": "ai-mode-global-ads-product-links",
+      "articlePublishAt": "2026-12-01T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-01T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-01T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/ai-mode-global-ads-product-links/",
+      "contentFile": "insights/_social/linkedin/posts/ai-mode-global-ads-product-links.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-01T01:00:00.822Z",
+      "updatedAt": "2026-12-01T01:00:00.822Z",
+      "series": "v2-stock"
     }
   ]
 }
