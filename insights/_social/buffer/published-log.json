@@ -2195,7 +2195,34 @@
       "publishAt": "2026-12-01T12:00:00+09:00",
       "dueAtUtc": "2026-12-01T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0f6db44d8d8b8a734ef65c",
+      "publishAt": "2026-12-02T11:30:00+09:00",
+      "dueAtUtc": "2026-12-02T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0f6db5a547c92df82b094e",
+      "publishAt": "2026-12-02T11:45:00+09:00",
+      "dueAtUtc": "2026-12-02T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "x",
+      "bufferUpdateId": "6b0f6db6667b9591ecf93f3f",
+      "publishAt": "2026-12-02T12:00:00+09:00",
+      "dueAtUtc": "2026-12-02T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-01T01:00:39.551Z"
+  "updatedAt": "2026-12-02T01:00:38.850Z"
 }

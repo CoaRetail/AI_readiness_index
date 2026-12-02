@@ -3440,7 +3440,9 @@
       "heroReadyAt": "2026-11-19T01:19:33.413Z",
       "publishAttemptedAt": "2026-12-02T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-02T01:00:00.000Z"
+      "publishedAt": "2026-12-02T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-02T01:00:35.105Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "industry-ai-citation-source-mix",

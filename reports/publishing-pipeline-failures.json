@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T01:00:39.555Z",
+  "updatedAt": "2026-12-02T01:00:38.854Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "ai-mode-global-ads-product-links",
+    "slug": "merchant-ucp-agentic-performance-api",
     "stage": "buffer_queued",
-    "at": "2026-12-01T01:00:39.555Z"
+    "at": "2026-12-02T01:00:38.854Z"
   }
 }
