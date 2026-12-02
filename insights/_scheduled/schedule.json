@@ -3398,7 +3398,7 @@
     {
       "slug": "merchant-ucp-agentic-performance-api",
       "publishAt": "2026-12-02T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "AI ModeとGeminiの「買う」をAPIで数える——UCPレポートはalpha",
       "cardSummary": "Google Merchant APIのUCP agentic performanceレポート（v1alpha）は、AI ModeとGeminiでの購入ボタンのクリック、アカウント連携、購入、キャンセル、カート移動を国別・商品別に取れると書いています。実験的で変更される可能性があります。",
       "llmsLabel": "UCPレポート",
@@ -3434,10 +3434,13 @@
       "scheduledPublishAt": "2026-12-02T10:00:00+09:00",
       "slotDate": "2026-12-02",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261202-DAILY-001",
       "activatedAt": "2026-10-31T02:00:00.000Z",
-      "heroReadyAt": "2026-11-19T01:19:33.413Z"
+      "heroReadyAt": "2026-11-19T01:19:33.413Z",
+      "publishAttemptedAt": "2026-12-02T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-02T01:00:00.000Z"
     },
     {
       "slug": "industry-ai-citation-source-mix",

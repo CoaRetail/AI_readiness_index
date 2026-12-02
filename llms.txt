@@ -136,6 +136,7 @@
 - [エージェント決済前](https://readiness.coaretail.com/insights/shopping-agents-fail-before-payment/): Insights Column（2026-11-27）
 - [ChatGPT索引](https://readiness.coaretail.com/insights/cloudflare-openai-chatgpt-index/): Insights Column（2026-11-30）
 - [AI Mode広告](https://readiness.coaretail.com/insights/ai-mode-global-ads-product-links/): Insights Column（2026-12-01）
+- [UCPレポート](https://readiness.coaretail.com/insights/merchant-ucp-agentic-performance-api/): Insights Column（2026-12-02）
 
 - [Methodology](https://readiness.coaretail.com/methodology.html): 評価手法
 - [ARI Diagnosis](https://readiness.coaretail.com/report/): 約3分診断
