@@ -4423,7 +4423,7 @@
     {
       "slug": "industry-ai-citation-source-mix",
       "articleUrl": "https://readiness.coaretail.com/insights/industry-ai-citation-source-mix/",
-      "status": "scheduled",
+      "status": "buffer_queued",
       "articlePublishAt": "2026-12-03T10:00:00+09:00",
       "bufferTransferAt": "2026-12-03T10:30:00+09:00",
       "channels": {
@@ -4431,41 +4431,41 @@
           "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
           "contentFile": "insights/_social/linkedin/posts/industry-ai-citation-source-mix.md",
           "publishAt": "2026-12-03T11:30:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b10bf35f2ff418fa897d93f",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-03T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-03T01:00:00.201Z"
+          "updatedAt": "2026-12-03T01:00:00.000Z"
         },
         "facebook": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
           "contentFile": "insights/_social/facebook/posts/industry-ai-citation-source-mix.md",
           "publishAt": "2026-12-03T11:45:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b10bf3729c7a3183cb7cfcd",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-03T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-03T01:00:00.201Z"
+          "updatedAt": "2026-12-03T01:00:00.000Z"
         },
         "x": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
           "contentFile": "insights/_social/x/posts/industry-ai-citation-source-mix.md",
           "publishAt": "2026-12-03T12:00:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b10bf386393f7b525c88134",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-03T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-03T01:00:00.201Z"
+          "updatedAt": "2026-12-03T01:00:00.000Z"
         }
       },
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-03T01:00:00.201Z",
-      "updatedAt": "2026-12-03T01:00:00.201Z",
+      "updatedAt": "2026-12-03T01:00:00.000Z",
       "series": "v2-stock"
     },
     {

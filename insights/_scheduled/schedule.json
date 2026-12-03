@@ -3490,7 +3490,9 @@
       "heroReadyAt": "2026-11-19T01:20:45.139Z",
       "publishAttemptedAt": "2026-12-03T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-03T01:00:00.000Z"
+      "publishedAt": "2026-12-03T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-03T01:00:34.573Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "usage-ai-training-robots-token",

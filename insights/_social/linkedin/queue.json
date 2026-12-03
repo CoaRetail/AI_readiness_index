@@ -1554,13 +1554,13 @@
       "linkedinPublishAt": "2026-12-03T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/industry-ai-citation-source-mix/",
       "contentFile": "insights/_social/linkedin/posts/industry-ai-citation-source-mix.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b10bf35f2ff418fa897d93f",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-03T01:00:00.201Z",
-      "updatedAt": "2026-12-03T01:00:00.201Z",
+      "updatedAt": "2026-12-03T01:00:41.187Z",
       "series": "v2-stock"
     }
   ]

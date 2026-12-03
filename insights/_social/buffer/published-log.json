@@ -2222,7 +2222,34 @@
       "publishAt": "2026-12-02T12:00:00+09:00",
       "dueAtUtc": "2026-12-02T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b10bf35f2ff418fa897d93f",
+      "publishAt": "2026-12-03T11:30:00+09:00",
+      "dueAtUtc": "2026-12-03T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "facebook",
+      "bufferUpdateId": "6b10bf3729c7a3183cb7cfcd",
+      "publishAt": "2026-12-03T11:45:00+09:00",
+      "dueAtUtc": "2026-12-03T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "x",
+      "bufferUpdateId": "6b10bf386393f7b525c88134",
+      "publishAt": "2026-12-03T12:00:00+09:00",
+      "dueAtUtc": "2026-12-03T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-02T01:00:38.850Z"
+  "updatedAt": "2026-12-03T01:00:41.186Z"
 }
