@@ -1545,6 +1545,23 @@
       "createdAt": "2026-12-02T01:00:00.259Z",
       "updatedAt": "2026-12-02T01:00:38.852Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-industry-ai-citation-source-mix-2026-12-03",
+      "slug": "industry-ai-citation-source-mix",
+      "articlePublishAt": "2026-12-03T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-03T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-03T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/industry-ai-citation-source-mix/",
+      "contentFile": "insights/_social/linkedin/posts/industry-ai-citation-source-mix.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-03T01:00:00.201Z",
+      "updatedAt": "2026-12-03T01:00:00.201Z",
+      "series": "v2-stock"
     }
   ]
 }

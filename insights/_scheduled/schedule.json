@@ -3447,7 +3447,7 @@
     {
       "slug": "industry-ai-citation-source-mix",
       "publishAt": "2026-12-03T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "業種でAIが読む先は違う——研修は自社7割、銀行ではGeminiが比較記事を多く読む",
       "cardSummary": "Uravationの自社調査では、法人研修20問の引用の70.1%が自社サイトです。バクリとDr.AISEOの自社調査では、銀行485問の参照でChatGPTはメディア9%、Geminiは38%でした。2回とも同じページは18〜23%です。",
       "llmsLabel": "業種別引用",
@@ -3484,10 +3484,13 @@
       "scheduledPublishAt": "2026-12-03T10:00:00+09:00",
       "slotDate": "2026-12-03",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261203-DAILY-001",
       "activatedAt": "2026-10-31T02:00:00.000Z",
-      "heroReadyAt": "2026-11-19T01:20:45.139Z"
+      "heroReadyAt": "2026-11-19T01:20:45.139Z",
+      "publishAttemptedAt": "2026-12-03T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-03T01:00:00.000Z"
     },
     {
       "slug": "usage-ai-training-robots-token",
