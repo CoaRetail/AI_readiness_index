@@ -1673,6 +1673,46 @@
       "date": "2026-12-03",
       "slot": "18:00",
       "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204a",
+      "destination": "https://readiness.coaretail.com/insights/industry-ai-citation-source-mix/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_0600",
+      "article_slug": "industry-ai-citation-source-mix",
+      "date": "2026-12-04",
+      "slot": "06:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204b",
+      "destination": "https://readiness.coaretail.com/insights/shopping-agents-fail-before-payment/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_0700",
+      "article_slug": "shopping-agents-fail-before-payment",
+      "date": "2026-12-04",
+      "slot": "07:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204c",
+      "destination": "https://readiness.coaretail.com/insights/deepseek-authority-tiers/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_0800",
+      "article_slug": "deepseek-authority-tiers",
+      "date": "2026-12-04",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204d",
+      "destination": "https://readiness.coaretail.com/insights/readiness-baseline/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_1500",
+      "article_slug": "readiness-baseline",
+      "date": "2026-12-04",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-12-04",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
     }
   ]
 }
