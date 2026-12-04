@@ -1562,6 +1562,23 @@
       "createdAt": "2026-12-03T01:00:00.201Z",
       "updatedAt": "2026-12-03T01:00:41.187Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-usage-ai-training-robots-token-2026-12-04",
+      "slug": "usage-ai-training-robots-token",
+      "articlePublishAt": "2026-12-04T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-04T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-04T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/usage-ai-training-robots-token/",
+      "contentFile": "insights/_social/linkedin/posts/usage-ai-training-robots-token.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-04T01:00:00.226Z",
+      "updatedAt": "2026-12-04T01:00:00.226Z",
+      "series": "v2-stock"
     }
   ]
 }

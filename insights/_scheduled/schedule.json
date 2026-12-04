@@ -3497,7 +3497,7 @@
     {
       "slug": "usage-ai-training-robots-token",
       "publishAt": "2026-12-04T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "学習拒否は一括で書ける——検索用クローラーは別の話",
       "cardSummary": "Google・OpenAI・Bingがrobots.txtの共通AI Trainingシグナルを予告。BingはGroundingをページ別に分離。IETF案__usage_ai-trainingは学習選好向けで検索ボットは別。",
       "llmsLabel": "学習トークン",
@@ -3534,10 +3534,13 @@
       "scheduledPublishAt": "2026-12-04T10:00:00+09:00",
       "slotDate": "2026-12-04",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261204-DAILY-001",
       "activatedAt": "2026-11-02T02:00:00.000Z",
-      "heroReadyAt": "2026-11-19T01:24:42.757Z"
+      "heroReadyAt": "2026-11-19T01:24:42.757Z",
+      "publishAttemptedAt": "2026-12-04T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-04T01:00:00.000Z"
     },
     {
       "slug": "mckinsey-shopping-ai-chat-vs-retailer",
