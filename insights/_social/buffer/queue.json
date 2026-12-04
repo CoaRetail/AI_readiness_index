@@ -4471,7 +4471,7 @@
     {
       "slug": "usage-ai-training-robots-token",
       "articleUrl": "https://readiness.coaretail.com/insights/usage-ai-training-robots-token/",
-      "status": "scheduled",
+      "status": "buffer_queued",
       "articlePublishAt": "2026-12-04T10:00:00+09:00",
       "bufferTransferAt": "2026-12-04T10:30:00+09:00",
       "channels": {
@@ -4479,41 +4479,41 @@
           "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
           "contentFile": "insights/_social/linkedin/posts/usage-ai-training-robots-token.md",
           "publishAt": "2026-12-04T11:30:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1210b3714919c4a853dcaf",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-04T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-04T01:00:00.227Z"
+          "updatedAt": "2026-12-04T01:00:00.000Z"
         },
         "facebook": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
           "contentFile": "insights/_social/facebook/posts/usage-ai-training-robots-token.md",
           "publishAt": "2026-12-04T11:45:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1210b5a1170022f5a8033a",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-04T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-04T01:00:00.227Z"
+          "updatedAt": "2026-12-04T01:00:00.000Z"
         },
         "x": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
           "contentFile": "insights/_social/x/posts/usage-ai-training-robots-token.md",
           "publishAt": "2026-12-04T12:00:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1210b75d26d3b54cee2ffa",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-04T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-04T01:00:00.227Z"
+          "updatedAt": "2026-12-04T01:00:00.000Z"
         }
       },
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-04T01:00:00.226Z",
-      "updatedAt": "2026-12-04T01:00:00.226Z",
+      "updatedAt": "2026-12-04T01:00:00.000Z",
       "series": "v2-stock"
     },
     {

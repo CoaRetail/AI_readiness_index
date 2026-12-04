@@ -1571,13 +1571,13 @@
       "linkedinPublishAt": "2026-12-04T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/usage-ai-training-robots-token/",
       "contentFile": "insights/_social/linkedin/posts/usage-ai-training-robots-token.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b1210b3714919c4a853dcaf",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-04T01:00:00.226Z",
-      "updatedAt": "2026-12-04T01:00:00.226Z",
+      "updatedAt": "2026-12-04T01:00:40.045Z",
       "series": "v2-stock"
     }
   ]

@@ -3540,7 +3540,9 @@
       "heroReadyAt": "2026-11-19T01:24:42.757Z",
       "publishAttemptedAt": "2026-12-04T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-04T01:00:00.000Z"
+      "publishedAt": "2026-12-04T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-04T01:00:34.180Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "mckinsey-shopping-ai-chat-vs-retailer",

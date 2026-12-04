@@ -2249,7 +2249,34 @@
       "publishAt": "2026-12-03T12:00:00+09:00",
       "dueAtUtc": "2026-12-03T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b1210b3714919c4a853dcaf",
+      "publishAt": "2026-12-04T11:30:00+09:00",
+      "dueAtUtc": "2026-12-04T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "facebook",
+      "bufferUpdateId": "6b1210b5a1170022f5a8033a",
+      "publishAt": "2026-12-04T11:45:00+09:00",
+      "dueAtUtc": "2026-12-04T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "x",
+      "bufferUpdateId": "6b1210b75d26d3b54cee2ffa",
+      "publishAt": "2026-12-04T12:00:00+09:00",
+      "dueAtUtc": "2026-12-04T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-03T01:00:41.186Z"
+  "updatedAt": "2026-12-04T01:00:40.043Z"
 }

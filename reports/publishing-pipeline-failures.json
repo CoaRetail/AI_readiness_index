@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T01:00:41.189Z",
+  "updatedAt": "2026-12-04T01:00:40.047Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "industry-ai-citation-source-mix",
+    "slug": "usage-ai-training-robots-token",
     "stage": "buffer_queued",
-    "at": "2026-12-03T01:00:41.189Z"
+    "at": "2026-12-04T01:00:40.047Z"
   }
 }
