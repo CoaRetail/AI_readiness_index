@@ -3610,7 +3610,7 @@
       "freshnessReviewedAt": "2026-12-08T02:00:00.000Z",
       "eirId": "EIR-20261208-002",
       "holdReady": false,
-      "packageReadiness": "HERO_PENDING",
+      "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
         "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
@@ -3634,7 +3634,8 @@
       "slotType": "DAILY_PRIMARY",
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261208-DAILY-002",
-      "activatedAt": "2026-12-08T02:00:00.000Z"
+      "activatedAt": "2026-12-08T02:00:00.000Z",
+      "heroReadyAt": "2026-12-07T23:58:52.479Z"
     },
     {
       "slug": "geo-location-changes-cited-sources",
