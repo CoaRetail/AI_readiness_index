@@ -3547,7 +3547,7 @@
     {
       "slug": "mckinsey-shopping-ai-chat-vs-retailer",
       "publishAt": "2026-12-07T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "買い物の入口は汎用AIチャット——McKinsey調査で小売助手の2倍",
       "cardSummary": "McKinsey 2026年6月調査約2.1万人11市場。直近3か月、AIチャット/検索56%対小売AI助手27%。AI利用者14%がAIで購入完了。McKinsey自社調査。",
       "llmsLabel": "McKinsey買い物AI",
@@ -3583,10 +3583,13 @@
       "scheduledPublishAt": "2026-12-07T10:00:00+09:00",
       "slotDate": "2026-12-07",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261207-DAILY-001",
       "activatedAt": "2026-11-02T02:00:00.000Z",
-      "heroReadyAt": "2026-11-19T01:25:56.826Z"
+      "heroReadyAt": "2026-11-19T01:25:56.826Z",
+      "publishAttemptedAt": "2026-12-07T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-07T01:00:00.000Z"
     },
     {
       "slug": "geo-location-changes-cited-sources",

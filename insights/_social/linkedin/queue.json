@@ -1579,6 +1579,23 @@
       "createdAt": "2026-12-04T01:00:00.226Z",
       "updatedAt": "2026-12-04T01:00:40.045Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-mckinsey-shopping-ai-chat-vs-retailer-2026-12-07",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "articlePublishAt": "2026-12-07T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-07T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-07T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/mckinsey-shopping-ai-chat-vs-retailer/",
+      "contentFile": "insights/_social/linkedin/posts/mckinsey-shopping-ai-chat-vs-retailer.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-07T01:00:00.227Z",
+      "updatedAt": "2026-12-07T01:00:00.227Z",
+      "series": "v2-stock"
     }
   ]
 }
