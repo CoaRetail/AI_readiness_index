@@ -4519,7 +4519,7 @@
     {
       "slug": "mckinsey-shopping-ai-chat-vs-retailer",
       "articleUrl": "https://readiness.coaretail.com/insights/mckinsey-shopping-ai-chat-vs-retailer/",
-      "status": "scheduled",
+      "status": "buffer_queued",
       "articlePublishAt": "2026-12-07T10:00:00+09:00",
       "bufferTransferAt": "2026-12-07T10:30:00+09:00",
       "channels": {
@@ -4527,41 +4527,41 @@
           "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
           "contentFile": "insights/_social/linkedin/posts/mckinsey-shopping-ai-chat-vs-retailer.md",
           "publishAt": "2026-12-07T11:30:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b160534ae5ec0475a827ac6",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-07T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-07T01:00:00.228Z"
+          "updatedAt": "2026-12-07T01:00:00.000Z"
         },
         "facebook": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
           "contentFile": "insights/_social/facebook/posts/mckinsey-shopping-ai-chat-vs-retailer.md",
           "publishAt": "2026-12-07T11:45:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b16053468318216fac217f0",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-07T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-07T01:00:00.228Z"
+          "updatedAt": "2026-12-07T01:00:00.000Z"
         },
         "x": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
           "contentFile": "insights/_social/x/posts/mckinsey-shopping-ai-chat-vs-retailer.md",
           "publishAt": "2026-12-07T12:00:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b160535e64ea5ccb4fc17f5",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-07T01:00:00.000Z",
           "lastError": null,
-          "updatedAt": "2026-12-07T01:00:00.228Z"
+          "updatedAt": "2026-12-07T01:00:00.000Z"
         }
       },
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-07T01:00:00.227Z",
-      "updatedAt": "2026-12-07T01:00:00.227Z",
+      "updatedAt": "2026-12-07T01:00:00.000Z",
       "series": "v2-stock"
     },
     {

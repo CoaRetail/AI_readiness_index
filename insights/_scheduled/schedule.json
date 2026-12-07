@@ -3589,7 +3589,9 @@
       "heroReadyAt": "2026-11-19T01:25:56.826Z",
       "publishAttemptedAt": "2026-12-07T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-07T01:00:00.000Z"
+      "publishedAt": "2026-12-07T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-07T01:00:34.005Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "geo-location-changes-cited-sources",

@@ -2276,7 +2276,34 @@
       "publishAt": "2026-12-04T12:00:00+09:00",
       "dueAtUtc": "2026-12-04T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b160534ae5ec0475a827ac6",
+      "publishAt": "2026-12-07T11:30:00+09:00",
+      "dueAtUtc": "2026-12-07T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "facebook",
+      "bufferUpdateId": "6b16053468318216fac217f0",
+      "publishAt": "2026-12-07T11:45:00+09:00",
+      "dueAtUtc": "2026-12-07T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "x",
+      "bufferUpdateId": "6b160535e64ea5ccb4fc17f5",
+      "publishAt": "2026-12-07T12:00:00+09:00",
+      "dueAtUtc": "2026-12-07T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-04T01:00:40.043Z"
+  "updatedAt": "2026-12-07T01:00:38.096Z"
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:00:40.047Z",
+  "updatedAt": "2026-12-07T01:00:38.100Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "usage-ai-training-robots-token",
+    "slug": "mckinsey-shopping-ai-chat-vs-retailer",
     "stage": "buffer_queued",
-    "at": "2026-12-04T01:00:40.047Z"
+    "at": "2026-12-07T01:00:38.100Z"
   }
 }
