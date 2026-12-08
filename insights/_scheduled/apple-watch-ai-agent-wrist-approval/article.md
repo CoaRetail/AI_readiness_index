@@ -1,10 +1,23 @@
 ## Apple Watchで、どのAIエージェントが使えるようになったのか？
 
-2026年12月に複数のパーソナルAIが手首向けに広がり、Claude・Muse・Siriが並び始めています。<a href="https://claude.com/changelog/claude-comes-to-apple-watch">Anthropicのchangelog</a>（2026年12月1日付）は「Claude is now available on Apple Watch」と述べ、Free・Pro・Max・Ultra・Team・Enterprise向けに音声会話の開始やアクション承認ができる、としています（Enterpriseは既定でオフでオーナーが有効化）。<a href="https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/">9to5Mac</a>（12月1日、Zac Hall）はApple Watch向け初のClaudeアプリと報じ、音声モードやモデル切替、ウォッチフェイス・コンプリケーションを挙げています。MetaのMuseは<a href="https://www.macrumors.com/2026/11/09/meta-muse-apple-watch/">MacRumors</a>（11月9日）や<a href="https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/">TechCrunch</a>（11月10日）が、2026年11月9日にApple Watchコンパニオンでテキスト・音声入力や通話ができる、と報じています（App Storeの16.1リリースノートは11月16日にウォッチでの音声通話を追記）。<a href="https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches/">9to5Macの12月7日まとめ</a>は、Claude（12月）・Muse（11月）に加え、watchOS 27の専用Siriアプリなど六つの人気アプリ起動を列挙しています。Appleの<a href="https://www.apple.com/os/watchos/">watchOS 27</a>は、Siriが個人コンテキストを理解しアプリでアクションを取ること、iPhoneで始めた質問をApple Watchで続けられる専用Siriアプリ、を説明しています。<a href="https://support.apple.com/guide/watch/get-started-with-siri-ai-gg3z5mqk2u1k/watchos">Appleサポート</a>は、Siri AIがwatchOS 27でベータ提供され、Series 9+/Ultra 2+/SE 3とApple Intelligence対応iPhone（15 Pro / 16以降）の組み合わせが必要で、日本語を含む言語に対応すると述べています。専用端末の<a href="https://readiness.coaretail.com/insights/meta-muse-charm-beyond-the-browser/">AIエージェントはブラウザの外へ——Muse Charmが示す「画面を見ない取引」に事業者が用意すべき5つのこと</a>で述べたMuse Charm（米国のみ）とは別に、すでに身につけている時計へアプリを足すだけで同じ「画面を見ない依頼」が起きうる、という対比がここでの要点です。
+2026年12月に複数のパーソナルAIが手首向けに広がり、Claude・Muse・Siriが並び始めています。<a href="https://claude.com/changelog/claude-comes-to-apple-watch">Anthropicのchangelog</a>（2026年12月1日付）は「Claude is now available on Apple Watch」と述べ、Free・Pro・Max・Ultra・Team・Enterprise向けに音声会話の開始やアクション承認ができる、としています（Enterpriseは既定でオフでオーナーが有効化）。<a href="https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/">9to5Mac</a>（12月1日、Zac Hall）はApple Watch向け初のClaudeアプリと報じ、音声モードやモデル切替、ウォッチフェイス・コンプリケーションを挙げています。MetaのMuseは<a href="https://www.macrumors.com/2026/11/09/meta-muse-apple-watch/">MacRumors</a>（11月9日）や<a href="https://techcrunch.com/2026/11/10/metas-ai-agent-muse-lands-on-apple-watch-and-wear-os/">TechCrunch</a>（11月10日）が、2026年11月9日にApple Watchコンパニオンでテキスト・音声入力や通話ができる、と報じています（App Storeの16.1リリースノートは11月16日にウォッチでの音声通話を追記）。<a href="https://9to5mac.com/2026/12/07/apple-watch-keeps-getting-smarter-with-six-popular-app-launches/">9to5Macの12月7日まとめ</a>は、Claude（12月）・Muse（11月）に加え、watchOS 27の専用Siriアプリなど六つの人気アプリ起動を列挙しています。Appleの<a href="https://www.apple.com/os/watchos/">watchOS 27</a>は、Siriが個人コンテキストを理解しアプリでアクションを取ること、iPhoneで始めた質問をApple Watchで続けられる専用Siriアプリ、を説明しています。<a href="https://support.apple.com/guide/watch/get-started-with-siri-ai-gg3z5mqk2u1k/watchos">Appleサポート</a>は、Siri AIがwatchOS 27でベータ提供され、Series 9+/Ultra 2+/SE 3とApple Intelligence対応iPhone（15 Pro / 16以降）の組み合わせが必要で、日本語を含む言語に対応すると述べています。
+
+専用端末の<a href="https://readiness.coaretail.com/insights/meta-muse-charm-beyond-the-browser/">AIエージェントはブラウザの外へ——Muse Charmが示す「画面を見ない取引」に事業者が用意すべき5つのこと</a>で述べたMuse Charm（米国のみ）とは別に、すでに身につけている時計へアプリを足すだけで同じ「画面を見ない依頼」が起きうる、という対比がここでの要点です。
 
 ## 手首のClaudeは何ができて、何ができないのか？
 
-主に音声で会話を始め、ツール利用時に手首で承認する、という範囲です。<a href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch">Claudeヘルプセンター</a>は、watchOS 26以降のApple Watchと、最新のClaude for iOSを組み合わせたiPhoneが必要、としています。おおよそ14日ごとにiPhoneが近くに必要で再サインインする、Wi‑FiまたはセルラーがあればiPhoneがなくても動く、新規セッションか最近のチャットの再開、音声・言語・速度・モデルの設定ができる、と続けます。位置・カレンダー・リマインダーはSettings &gt; ConnectorsでAlways/Ask/Neverを選べ、カレンダーは全カレンダー選択時のみ、位置はTeamとEnterpriseでは使えない、と書いています。一方、ウォッチからカレンダーイベントやリマインダーの作成・変更はできない、とも明記しています。AirPodsなどと組み合わせれば画面をほとんど見ずに使える場面も想定できますが、AppleがウォッチとAirPodsの組み合わせ機能として公式に説明しているわけではありません。日本向けの提供開始日は、changelogとヘルプセンターには記載がありません。
+主に音声で会話を始め、ツール利用時に手首で承認する、という範囲です。
+
+<a href="https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch">Claudeヘルプセンター</a>は、次のように説明しています。
+
+- 必要なもの：watchOS 26以降のApple Watchと、最新のClaude for iOSを入れたiPhone
+- 再サインイン：おおよそ14日ごとに、iPhoneが近くにある状態で再サインインが必要
+- iPhoneなしでの利用：Wi‑FiまたはセルラーがあればiPhoneがなくても動作
+- セッションと設定：新規セッションの開始か最近のチャットの再開ができ、音声・言語・速度・モデルを設定できる
+- コネクタの権限：位置・カレンダー・リマインダーはSettings &gt; ConnectorsでAlways/Ask/Neverを選べる。カレンダーは全カレンダーを選択した場合のみ、位置はTeamとEnterpriseでは使えない
+- 作成・変更の制限：ウォッチからカレンダーイベントやリマインダーの作成・変更はできない
+
+AirPodsなどと組み合わせれば画面をほとんど見ずに使える場面も想定できますが、AppleがウォッチとAirPodsの組み合わせ機能として公式に説明しているわけではありません。日本向けの提供開始日は、changelogとヘルプセンターには記載がありません。
 
 ## 手首の「承認カード」は、なぜ重要なのか？
 
@@ -12,7 +25,7 @@
 
 ## Appleは開発者に何を開いたのか？（watchOS 27のFoundation Models）
 
-ウォッチ上でLLM連携アプリを組むための土台を、Private Cloud Compute経由で開き始めています。<a href="https://developer.apple.com/videos/play/wwdc2026/241/">WWDC26「What's new in the Foundation Models framework」</a>は、Private Cloud ComputeによりFoundation Models frameworkをwatchOSへ持ち込める、watchOS 27から、と説明しています。<a href="https://developer.apple.com/videos/play/wwdc2026/8014/">watchOS Group Lab</a>は、ウォッチ上のFoundation ModelsはiPhone接続を要さないがネットワーク接続は要し、ウォッチ上でモデルは動かずPCCまたはLanguageModelプロトコル準拠のプロバイダを使う、としています。Appleエンジニアは公式のClaudeとGeminiサポートがベンダーから「coming soon」と述べられた、とラボで語られています（出荷済み機能としての確定ではありません）。<a href="https://developer.apple.com/videos/play/wwdc2026/339/">「Bring an LLM provider to the Foundation Models framework」</a>は、LanguageModelプロトコルでほぼ任意のLLMを載せられ、iOS・macOS・visionOS・watchOSをサポートすると説明しています。アプリはクォータや接続断のフォールバックを設計する必要があり、ネットワーク遅延を前提にした体験が要ります。
+ウォッチ上でLLM連携アプリを組むための土台を、Private Cloud Compute経由で開き始めています。<a href="https://developer.apple.com/videos/play/wwdc2026/241/">WWDC26「What's new in the Foundation Models framework」</a>は、Private Cloud ComputeによりFoundation Models frameworkをwatchOSへ持ち込める、watchOS 27から、と説明しています。<a href="https://developer.apple.com/videos/play/wwdc2026/8014/">watchOS Group Lab</a>は、ウォッチ上のFoundation ModelsはiPhone接続を要さないがネットワーク接続は要し、ウォッチ上でモデルは動かずPCCまたはLanguageModelプロトコル準拠のプロバイダを使う、としています。ラボではAppleのエンジニアが、ClaudeとGeminiの公式サポートについてベンダーから「coming soon」と聞いている、と話しました（出荷済み機能としての確定ではありません）。<a href="https://developer.apple.com/videos/play/wwdc2026/339/">「Bring an LLM provider to the Foundation Models framework」</a>は、LanguageModelプロトコルでほぼ任意のLLMを載せられ、iOS・macOS・visionOS・watchOSをサポートすると説明しています。アプリはクォータや接続断のフォールバックを設計する必要があり、ネットワーク遅延を前提にした体験が要ります。
 
 ## 画面を見ない依頼に、事業者は何を用意すべきか？（5項目）
 
