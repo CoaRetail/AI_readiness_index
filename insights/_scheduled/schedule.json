@@ -3606,25 +3606,25 @@
       "searchIntentClass": "B",
       "primarySearchIntent": "Muse Charm エージェント 取引 API Poppy",
       "editorialIntent": "NEWS",
-      "editorialReviewedAt": "2026-12-08T02:00:00.000Z",
-      "freshnessReviewedAt": "2026-12-08T02:00:00.000Z",
+      "editorialReviewedAt": "2026-12-07T23:55:00.000Z",
+      "freshnessReviewedAt": "2026-12-07T23:55:00.000Z",
       "eirId": "EIR-20261208-002",
       "holdReady": false,
       "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
         "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-        "verifiedAt": "2026-12-08T02:00:00.000Z",
+        "verifiedAt": "2026-12-07T23:55:00.000Z",
         "verification": {
           "verified": true,
           "status": "SOURCE_VERIFIED",
           "primary": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
           "httpStatus": 200,
-          "publicationDate": "2026-12-08",
+          "publicationDate": "2026-12-03",
           "factsVerified": true,
           "numbersVerified": true,
           "sourceAuthority": "primary",
-          "sourceFreshness": "2026-12-08",
+          "sourceFreshness": "2026-12-03",
           "note": "Muse Charm US 299 12-1 muse app 12-7 meta.com. Meta business 10-06 screen brittle API Poppy. Amazon block 9-20. Forter CW Muse 41pct own network. Japan muse app 10-23 no Charm. CarPlay 9to5Mac report 12-07."
         }
       },
@@ -3634,7 +3634,7 @@
       "slotType": "DAILY_PRIMARY",
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261208-DAILY-002",
-      "activatedAt": "2026-12-08T02:00:00.000Z",
+      "activatedAt": "2026-12-07T23:55:00.000Z",
       "heroReadyAt": "2026-12-07T23:58:52.479Z"
     },
     {
