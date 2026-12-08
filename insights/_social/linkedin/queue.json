@@ -1605,13 +1605,13 @@
       "linkedinPublishAt": "2026-12-08T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/meta-muse-charm-beyond-the-browser/",
       "contentFile": "insights/_social/linkedin/posts/meta-muse-charm-beyond-the-browser.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b1756b5429d6af6aa1696a6",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-08T01:00:01.823Z",
-      "updatedAt": "2026-12-08T01:00:01.823Z",
+      "updatedAt": "2026-12-08T01:00:41.343Z",
       "series": "v2-stock"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T01:00:38.100Z",
+  "updatedAt": "2026-12-08T01:00:41.344Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+    "slug": "meta-muse-charm-beyond-the-browser",
     "stage": "buffer_queued",
-    "at": "2026-12-07T01:00:38.100Z"
+    "at": "2026-12-08T01:00:41.344Z"
   }
 }
