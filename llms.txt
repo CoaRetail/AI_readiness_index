@@ -140,6 +140,7 @@
 - [業種別引用](https://readiness.coaretail.com/insights/industry-ai-citation-source-mix/): Insights Column（2026-12-03）
 - [学習トークン](https://readiness.coaretail.com/insights/usage-ai-training-robots-token/): Insights Column（2026-12-04）
 - [McKinsey買い物AI](https://readiness.coaretail.com/insights/mckinsey-shopping-ai-chat-vs-retailer/): Insights Column（2026-12-07）
+- [Muse画面外取引](https://readiness.coaretail.com/insights/meta-muse-charm-beyond-the-browser/): Insights Column（2026-12-08）
 
 - [Methodology](https://readiness.coaretail.com/methodology.html): 評価手法
 - [ARI Diagnosis](https://readiness.coaretail.com/report/): 約3分診断

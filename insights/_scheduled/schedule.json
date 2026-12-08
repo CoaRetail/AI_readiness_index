@@ -3596,7 +3596,7 @@
     {
       "slug": "meta-muse-charm-beyond-the-browser",
       "publishAt": "2026-12-08T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "AIエージェントはブラウザの外へ——Muse Charmが示す「画面を見ない取引」に事業者が用意すべき5つのこと",
       "cardSummary": "Muse Charm $299・米国のみ。端末・アプリ・CarPlayでサイトを開かず返品・購入が進みうる。MetaはAPI・PAPを推奨。Amazon遮断。アクセス・宣言・委任・検証・証跡の五要件。",
       "llmsLabel": "Muse画面外取引",
@@ -3632,10 +3632,13 @@
       "scheduledPublishAt": "2026-12-08T10:00:00+09:00",
       "slotDate": "2026-12-08",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261208-DAILY-002",
       "activatedAt": "2026-12-07T23:55:00.000Z",
-      "heroReadyAt": "2026-12-07T23:58:52.479Z"
+      "heroReadyAt": "2026-12-07T23:58:52.479Z",
+      "publishAttemptedAt": "2026-12-08T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-08T01:00:00.000Z"
     },
     {
       "slug": "geo-location-changes-cited-sources",
