@@ -16,15 +16,15 @@ Forterは自社加盟店ネットワーク上で、AIショッピングエージ
 
 ## ShopifyのBFCM数字は何を測っているか？
 
- Shopifyは加盟店全体のBFCM売上と、AI経由トラフィック・注文の対前年倍率を公表しています。Shopify「BFCM 2026」（2026-12-01、**一次・公式**、Shopify加盟店、[ニュース](https://www.shopify.com/news/bfcm-data-2026)）は、総売上**$181億（+24%）**、加盟店ストアフロントへの**AI起点トラフィックが5.8倍**、**AIチャネルからの注文が2025比6.6倍**、**AIチャネル経由の新規バイヤー注文率が他オンラインチャネル比ほぼ2倍**としています。**分母・定義：** **「AIチャネル」**の具体的定義は本文にありません。倍率のみで**元の件数・トラフィックシェア**は示されません。Forterのエージェント完了注文やAdobeのクリック遷移と同じ分母ではありません。
+Shopifyは加盟店全体のBFCM売上と、AI経由トラフィック・注文の対前年倍率を公表しています。Shopify「BFCM 2026」（2026-12-01、**一次・公式**、Shopify加盟店、[ニュース](https://www.shopify.com/news/bfcm-data-2026)）は、総売上**$181億（+24%）**、加盟店ストアフロントへの**AI起点トラフィックが5.8倍**、**AIチャネルからの注文が2025比6.6倍**、**AIチャネル経由の新規バイヤー注文率が他オンラインチャネル比ほぼ2倍**としています。**分母・定義：** **「AIチャネル」**の具体的定義は本文にありません。倍率のみで**元の件数・トラフィックシェア**は示されません。Forterのエージェント完了注文やAdobeのクリック遷移と同じ分母ではありません。
 
 ## Microsoft Clarityはサイト側で何を分けて見せるか？
 
- Clarityは自社サイト上で、検出エージェントのセッション行動とサーバー側ボット要求を別プロダクトとして切り分けます。Microsoft Clarityブログ（2026-11-04、[Agent Activity](https://clarity.microsoft.com/blog/clarity-connects-agents-llms-people/)）はOpenAI・Google・Anthropic系などの検出エージェント訪問とSmart Eventsを示す**Agent Activity**を説明します。別投稿（2026-10-29、Clarity自社データ、[エージェント行動分析](https://clarity.microsoft.com/blog/agentic-analytics-what-agents-do-on-websites/)）は2026-08-13〜09-09の**523万エージェントセッション**（230,511プロジェクト）で、セッションの**25.21%にCheckoutイベント**が付いたと報告しますが、**人の引き継ぎは分離できず自律完了の証明ではない**旨の注意があります。**Bot Activity**（[Learn](https://learn.microsoft.com/en-us/clarity/ai-visibility/bot-activity-overview)）はCDN/サーバーログのクロール要求で、**成果や購入を意味しない**と明記しています。四社の流通指標と並べるなら、自社は**セッションイベント**用の別ダッシュボードに置く設計が妥当です。
+Clarityは自社サイト上で、検出エージェントのセッション行動とサーバー側ボット要求を別プロダクトとして切り分けます。Microsoft Clarityブログ（2026-11-04、[Agent Activity](https://clarity.microsoft.com/blog/clarity-connects-agents-llms-people/)）はOpenAI・Google・Anthropic系などの検出エージェント訪問とSmart Eventsを示す**Agent Activity**を説明します。別投稿（2026-10-29、Clarity自社データ、[エージェント行動分析](https://clarity.microsoft.com/blog/agentic-analytics-what-agents-do-on-websites/)）は2026-08-13〜09-09の**523万エージェントセッション**（230,511プロジェクト）で、セッションの**25.21%にCheckoutイベント**が付いたと報告しますが、**人の引き継ぎは分離できず自律完了の証明ではない**旨の注意があります。**Bot Activity**（[Learn](https://learn.microsoft.com/en-us/clarity/ai-visibility/bot-activity-overview)）はCDN/サーバーログのクロール要求で、**成果や購入を意味しない**と明記しています。四社の流通指標と並べるなら、自社は**セッションイベント**用の別ダッシュボードに置く設計が妥当です。
 
 ## 各社の数字だけでは何が分からないか？
 
- いずれのヘッドラインも、単体では「AIが売上の何割か」「エージェントが全注文の何件か」は答えません。整理は次のとおりです。
+いずれのヘッドラインも、単体では「AIが売上の何割か」「エージェントが全注文の何件か」は答えません。整理は次のとおりです。
 
 - **Adobe：** 非AI比の伸び率のみ。**AIシェア**と**エージェント購入**は対象外。
 - **Salesforce：** **$775億**（$77.5B）は**$3524億**（$352.4B）世界Cyber Week売上の一部とされるが**「AI-powered」算定式は非公表**。相関としての**+69%**を因果と読まない。
