@@ -1,4 +1,4 @@
-休日のAI数字は別定義：Adobeクリック、SF影響売上予測、Forter注文、Clarityイベント。横並び比較しない。
+Cyber WeekのAI数字はAdobeクリック・SF影響売上・Forter注文・Shopify倍率で分母が異なる。確定値を同列比較しない読み方。
 
 https://readiness.coaretail.com/insights/holiday-ai-traffic-three-different-metrics/
 #AgentReadiness

@@ -4060,7 +4060,7 @@
       "freshnessReviewedAt": "2026-12-01T02:00:00.000Z",
       "eirId": "EIR-20261218-001",
       "holdReady": false,
-      "packageReadiness": "HERO_PENDING",
+      "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
         "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
@@ -4084,7 +4084,8 @@
       "slotType": "DAILY_PRIMARY",
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261218-DAILY-001",
-      "activatedAt": "2026-12-01T02:00:00.000Z"
+      "activatedAt": "2026-12-01T02:00:00.000Z",
+      "heroReadyAt": "2026-12-09T15:27:06.327Z"
     },
     {
       "slug": "agents-choose-price-reviews-stock",
@@ -4103,7 +4104,7 @@
       "freshnessReviewedAt": "2026-12-01T02:00:00.000Z",
       "eirId": "EIR-20261221-001",
       "holdReady": false,
-      "packageReadiness": "HERO_PENDING",
+      "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
         "url": "https://promptingcompany.com/research/how-personal-agents-choose",
@@ -4127,7 +4128,8 @@
       "slotType": "DAILY_PRIMARY",
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261221-DAILY-001",
-      "activatedAt": "2026-12-01T02:00:00.000Z"
+      "activatedAt": "2026-12-01T02:00:00.000Z",
+      "heroReadyAt": "2026-12-09T15:25:19.898Z"
     },
     {
       "slug": "welcome-verified-agents-readable-entry",
@@ -4146,7 +4148,7 @@
       "freshnessReviewedAt": "2026-12-01T02:00:00.000Z",
       "eirId": "EIR-20261222-001",
       "holdReady": false,
-      "packageReadiness": "HERO_PENDING",
+      "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
         "url": "https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent",
@@ -4170,7 +4172,8 @@
       "slotType": "DAILY_PRIMARY",
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261222-DAILY-001",
-      "activatedAt": "2026-12-01T02:00:00.000Z"
+      "activatedAt": "2026-12-01T02:00:00.000Z",
+      "heroReadyAt": "2026-12-09T15:21:15.071Z"
     },
     {
       "slug": "microsoft-web-iq-publisher-grounding",
@@ -4189,7 +4192,7 @@
       "freshnessReviewedAt": "2026-12-01T02:00:00.000Z",
       "eirId": "EIR-20261223-001",
       "holdReady": false,
-      "packageReadiness": "HERO_PENDING",
+      "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
         "url": "https://blogs.bing.com/webiq/2026/11/web-iq-is-now-broadly-available-build-better-agents-that-keep-up-with-the-world/",
@@ -4213,41 +4216,42 @@
       "slotType": "DAILY_PRIMARY",
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261223-DAILY-001",
-      "activatedAt": "2026-12-01T02:00:00.000Z"
+      "activatedAt": "2026-12-01T02:00:00.000Z",
+      "heroReadyAt": "2026-12-09T15:22:17.165Z"
     },
     {
       "slug": "holiday-ai-traffic-three-different-metrics",
       "publishAt": "2026-12-24T10:00:00+09:00",
       "status": "scheduled",
-      "title": "ブラックフライデーの「AI経由」は3つの別の数字",
-      "cardSummary": "Adobeクリック・Salesforce影響売上予測・Forterエージェント注文は別指標。Clarityはセッションイベント。CM/Salesforce確定は未確認。",
+      "title": "年末商戦の「AI経由」は4つの別の数字——Adobe・Salesforce・Forter・Shopifyの分母と定義",
+      "cardSummary": "Adobe CM $15.6B・AI流入+91%。Salesforce世界$352.4Bと$77.5B AI表記。Forter注文202×・Shopify AIチャネル6.6倍。分母定義が異なり同列比較しない。",
       "llmsLabel": "休日AI指標",
       "series": "v2-stock",
-      "seoTitle": "ブラックフライデーの「AI経由」は3つの別の数字",
-      "metaDescription": "Adobe実績BF $13.1B・感謝祭AI +163%。Salesforce $75.8B influencedは予測。Forter agentic注文。Clarity Agent Activity。同列比較しない。",
+      "seoTitle": "年末商戦の「AI経由」は4つの別の数字——Adobe・Salesforce・Forter・Shopifyの分母と定義",
+      "metaDescription": "Adobe・Salesforce・Forter・ShopifyのCyber Week確定値は分母が違う。クリック・影響売上・エージェント注文・AIチャネル倍率を同列比較しない読み方。Clarityは別計測。",
       "searchIntentClass": "B",
-      "primarySearchIntent": "Black Friday AI 計測 定義",
+      "primarySearchIntent": "Cyber Week AI 計測 定義",
       "editorialIntent": "EVIDENCE",
       "editorialReviewedAt": "2026-12-01T02:00:00.000Z",
       "freshnessReviewedAt": "2026-12-01T02:00:00.000Z",
       "eirId": "EIR-20261224-001",
       "holdReady": false,
-      "packageReadiness": "HERO_PENDING",
+      "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
-        "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
-        "verifiedAt": "2026-12-01T02:00:00.000Z",
+        "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+        "verifiedAt": "2026-12-09T12:00:00.000Z",
         "verification": {
           "verified": true,
           "status": "SOURCE_VERIFIED",
-          "primary": "https://business.adobe.com/resources/holiday-shopping-report.html",
+          "primary": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
           "httpStatus": 200,
           "publicationDate": "2026-12-24",
           "factsVerified": true,
           "numbersVerified": true,
           "sourceAuthority": "primary",
-          "sourceFreshness": "2026-12-01",
-          "note": "Adobe actuals page 13.1B BF Thanksgiving AI 163pct CM expected not final. CMSWire report 100pct 68pct not on primary. Salesforce Nov 19 forecast 75.8B influenced undefined no final Dec 1. Forter agent orders Nov 30. Clarity agent vs bot activity."
+          "sourceFreshness": "2026-12-09",
+          "note": "Adobe newsroom CM 15.6B Cyber Week 48.6B AI traffic +91pct vs non-AI ratios only. Salesforce Dec 3 352.4B global 77.5B AI-powered undefined. Forter Dec 1 202x 224 vs 99 merchant network. Shopify BFCM 18.1B AI channels 6.6x. SEJ denominator critique. Clarity session vs bot."
         }
       },
       "phase3Stock": true,
@@ -4256,7 +4260,8 @@
       "slotType": "DAILY_PRIMARY",
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261224-DAILY-001",
-      "activatedAt": "2026-12-01T02:00:00.000Z"
+      "activatedAt": "2026-12-01T02:00:00.000Z",
+      "heroReadyAt": "2026-12-09T15:24:48.349Z"
     },
     {
       "slug": "abis-ari-bridge",
