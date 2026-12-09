@@ -1622,13 +1622,13 @@
       "linkedinPublishAt": "2026-12-09T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/apple-watch-ai-agent-wrist-approval/",
       "contentFile": "insights/_social/linkedin/posts/apple-watch-ai-agent-wrist-approval.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b18a8362c5eb5bf0d996650",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-09T01:00:00.239Z",
-      "updatedAt": "2026-12-09T01:00:00.239Z",
+      "updatedAt": "2026-12-09T01:00:41.341Z",
       "series": "v2-stock"
     }
   ]

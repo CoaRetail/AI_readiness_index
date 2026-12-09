@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T01:00:41.344Z",
+  "updatedAt": "2026-12-09T01:00:41.343Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "meta-muse-charm-beyond-the-browser",
+    "slug": "apple-watch-ai-agent-wrist-approval",
     "stage": "buffer_queued",
-    "at": "2026-12-08T01:00:41.344Z"
+    "at": "2026-12-09T01:00:41.343Z"
   }
 }

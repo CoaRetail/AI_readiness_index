@@ -3731,7 +3731,9 @@
       "heroReadyAt": "2026-12-08T02:34:43.260Z",
       "publishAttemptedAt": "2026-12-09T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-09T01:00:00.000Z"
+      "publishedAt": "2026-12-09T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-09T01:00:35.468Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "perplexity-computer-chrome-extension",

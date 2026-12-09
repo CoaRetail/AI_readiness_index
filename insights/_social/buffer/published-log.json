@@ -2330,7 +2330,34 @@
       "publishAt": "2026-12-08T12:00:00+09:00",
       "dueAtUtc": "2026-12-08T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b18a8362c5eb5bf0d996650",
+      "publishAt": "2026-12-09T11:30:00+09:00",
+      "dueAtUtc": "2026-12-09T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "facebook",
+      "bufferUpdateId": "6b18a837ee4647a4ea40eec9",
+      "publishAt": "2026-12-09T11:45:00+09:00",
+      "dueAtUtc": "2026-12-09T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "x",
+      "bufferUpdateId": "6b18a839ee4647a4ea40f755",
+      "publishAt": "2026-12-09T12:00:00+09:00",
+      "dueAtUtc": "2026-12-09T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-08T01:00:41.341Z"
+  "updatedAt": "2026-12-09T01:00:41.338Z"
 }
