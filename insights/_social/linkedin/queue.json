@@ -1613,6 +1613,23 @@
       "createdAt": "2026-12-08T01:00:01.823Z",
       "updatedAt": "2026-12-08T01:00:41.343Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-apple-watch-ai-agent-wrist-approval-2026-12-09",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "articlePublishAt": "2026-12-09T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-09T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-09T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/apple-watch-ai-agent-wrist-approval/",
+      "contentFile": "insights/_social/linkedin/posts/apple-watch-ai-agent-wrist-approval.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-09T01:00:00.239Z",
+      "updatedAt": "2026-12-09T01:00:00.239Z",
+      "series": "v2-stock"
     }
   ]
 }

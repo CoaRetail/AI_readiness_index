@@ -3689,7 +3689,7 @@
     {
       "slug": "apple-watch-ai-agent-wrist-approval",
       "publishAt": "2026-12-09T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "Apple WatchがAIエージェントの操作端末に——画面を見ない依頼と承認に事業者が備えること",
       "cardSummary": "Claude for Apple Watch（12/1 changelog）。音声と承認カード。Muse・Siri on watchOS 27。手首は頼むと承認。事業者は発見・宣言・委任・承認段取り・結果検証。",
       "llmsLabel": "手首エージェント",
@@ -3725,10 +3725,13 @@
       "scheduledPublishAt": "2026-12-09T10:00:00+09:00",
       "slotDate": "2026-12-09",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261209-DAILY-002",
       "activatedAt": "2026-12-08T02:30:00.000Z",
-      "heroReadyAt": "2026-12-08T02:34:43.260Z"
+      "heroReadyAt": "2026-12-08T02:34:43.260Z",
+      "publishAttemptedAt": "2026-12-09T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-09T01:00:00.000Z"
     },
     {
       "slug": "perplexity-computer-chrome-extension",
