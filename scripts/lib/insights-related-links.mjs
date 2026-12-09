@@ -154,6 +154,11 @@ export const RELATED_INSIGHTS_OVERRIDES = {
   'ai-mode-restaurant-booking-japan': ['vendor-selection', 'booking', 'ai-mode-information-monitoring'],
   'popular-brands-third-party-citations': ['mentioned-is-not-recommended', 'industry-ai-citation-source-mix', 'within-domain-citation-features'],
   'ai-citations-change-daily-and-seasonally': ['how-many-runs-before-ai-visibility', 'predicting-answer-engine-cite-share', 'chatgpt-primary-cites'],
+  'ai-agents-visit-stores-not-buying-yet': ['shopping-agents-fail-before-payment', 'agent-handoff', 'purchase-path-design'],
+  'japan-consumers-buy-from-ai-recommendations': ['recommendation-logic', 'citation-vs-action', 'ai-search-shift'],
+  'which-brand-pages-ai-sends-visitors': ['gsc-ai-impressions-how-to-read', 'iab-ai-visibility', 'cloudflare-aeo'],
+  'where-ai-picks-local-businesses': ['seo-meo-ai-recommendation-gap', 'entity-consistency', 'reviews'],
+  'ai-citation-failures-substance-and-tech': ['within-domain-citation-features', 'schema-not-ai-citation-cheat-code', 'fabricated-citation-watch'],
   'ai-impact-invisible-web-analytics': ['gsc-ai-impressions-how-to-read', 'gemini-utm-and-st-source', 'ai-referral-volume-and-conversion'],
   'openai-businesses-chatgpt': ['mentioned-is-not-recommended', 'shopping-agents-fail-before-payment', 'cloudflare-openai-chatgpt-index'],
 };
