@@ -2168,7 +2168,196 @@
       "publishAt": "2026-11-30T12:00:00+09:00",
       "dueAtUtc": "2026-11-30T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-01T01:00:00.000Z",
+      "slug": "ai-mode-global-ads-product-links",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0e1c34ec6227c37e10c9c9",
+      "publishAt": "2026-12-01T11:30:00+09:00",
+      "dueAtUtc": "2026-12-01T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-01T01:00:00.000Z",
+      "slug": "ai-mode-global-ads-product-links",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0e1c36ec6227c37e10cf5c",
+      "publishAt": "2026-12-01T11:45:00+09:00",
+      "dueAtUtc": "2026-12-01T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-01T01:00:00.000Z",
+      "slug": "ai-mode-global-ads-product-links",
+      "channel": "x",
+      "bufferUpdateId": "6b0e1c375bfeac8b3a0b75f3",
+      "publishAt": "2026-12-01T12:00:00+09:00",
+      "dueAtUtc": "2026-12-01T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0f6db44d8d8b8a734ef65c",
+      "publishAt": "2026-12-02T11:30:00+09:00",
+      "dueAtUtc": "2026-12-02T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0f6db5a547c92df82b094e",
+      "publishAt": "2026-12-02T11:45:00+09:00",
+      "dueAtUtc": "2026-12-02T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "x",
+      "bufferUpdateId": "6b0f6db6667b9591ecf93f3f",
+      "publishAt": "2026-12-02T12:00:00+09:00",
+      "dueAtUtc": "2026-12-02T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b10bf35f2ff418fa897d93f",
+      "publishAt": "2026-12-03T11:30:00+09:00",
+      "dueAtUtc": "2026-12-03T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "facebook",
+      "bufferUpdateId": "6b10bf3729c7a3183cb7cfcd",
+      "publishAt": "2026-12-03T11:45:00+09:00",
+      "dueAtUtc": "2026-12-03T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "x",
+      "bufferUpdateId": "6b10bf386393f7b525c88134",
+      "publishAt": "2026-12-03T12:00:00+09:00",
+      "dueAtUtc": "2026-12-03T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b1210b3714919c4a853dcaf",
+      "publishAt": "2026-12-04T11:30:00+09:00",
+      "dueAtUtc": "2026-12-04T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "facebook",
+      "bufferUpdateId": "6b1210b5a1170022f5a8033a",
+      "publishAt": "2026-12-04T11:45:00+09:00",
+      "dueAtUtc": "2026-12-04T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "x",
+      "bufferUpdateId": "6b1210b75d26d3b54cee2ffa",
+      "publishAt": "2026-12-04T12:00:00+09:00",
+      "dueAtUtc": "2026-12-04T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b160534ae5ec0475a827ac6",
+      "publishAt": "2026-12-07T11:30:00+09:00",
+      "dueAtUtc": "2026-12-07T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "facebook",
+      "bufferUpdateId": "6b16053468318216fac217f0",
+      "publishAt": "2026-12-07T11:45:00+09:00",
+      "dueAtUtc": "2026-12-07T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "x",
+      "bufferUpdateId": "6b160535e64ea5ccb4fc17f5",
+      "publishAt": "2026-12-07T12:00:00+09:00",
+      "dueAtUtc": "2026-12-07T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-08T01:00:00.000Z",
+      "slug": "meta-muse-charm-beyond-the-browser",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b1756b5429d6af6aa1696a6",
+      "publishAt": "2026-12-08T11:30:00+09:00",
+      "dueAtUtc": "2026-12-08T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-08T01:00:00.000Z",
+      "slug": "meta-muse-charm-beyond-the-browser",
+      "channel": "facebook",
+      "bufferUpdateId": "6b1756b70fb5237c3f130abd",
+      "publishAt": "2026-12-08T11:45:00+09:00",
+      "dueAtUtc": "2026-12-08T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-08T01:00:00.000Z",
+      "slug": "meta-muse-charm-beyond-the-browser",
+      "channel": "x",
+      "bufferUpdateId": "6b1756b9429d6af6aa169bc1",
+      "publishAt": "2026-12-08T12:00:00+09:00",
+      "dueAtUtc": "2026-12-08T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b18a8362c5eb5bf0d996650",
+      "publishAt": "2026-12-09T11:30:00+09:00",
+      "dueAtUtc": "2026-12-09T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "facebook",
+      "bufferUpdateId": "6b18a837ee4647a4ea40eec9",
+      "publishAt": "2026-12-09T11:45:00+09:00",
+      "dueAtUtc": "2026-12-09T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "x",
+      "bufferUpdateId": "6b18a839ee4647a4ea40f755",
+      "publishAt": "2026-12-09T12:00:00+09:00",
+      "dueAtUtc": "2026-12-09T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-11-30T01:00:36.811Z"
+  "updatedAt": "2026-12-09T01:00:41.338Z"
 }

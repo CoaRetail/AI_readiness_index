@@ -4325,6 +4325,342 @@
       "series": "v2-stock"
     },
     {
+      "slug": "ai-mode-global-ads-product-links",
+      "articleUrl": "https://readiness.coaretail.com/insights/ai-mode-global-ads-product-links/",
+      "status": "buffer_queued",
+      "articlePublishAt": "2026-12-01T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-01T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/ai-mode-global-ads-product-links.md",
+          "publishAt": "2026-12-01T11:30:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b0e1c34ec6227c37e10c9c9",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-01T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-01T01:00:00.000Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/ai-mode-global-ads-product-links.md",
+          "publishAt": "2026-12-01T11:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b0e1c36ec6227c37e10cf5c",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-01T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-01T01:00:00.000Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/ai-mode-global-ads-product-links.md",
+          "publishAt": "2026-12-01T12:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b0e1c375bfeac8b3a0b75f3",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-01T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-01T01:00:00.000Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-01T01:00:00.822Z",
+      "updatedAt": "2026-12-01T01:00:00.000Z",
+      "series": "v2-stock"
+    },
+    {
+      "slug": "merchant-ucp-agentic-performance-api",
+      "articleUrl": "https://readiness.coaretail.com/insights/merchant-ucp-agentic-performance-api/",
+      "status": "buffer_queued",
+      "articlePublishAt": "2026-12-02T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-02T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/merchant-ucp-agentic-performance-api.md",
+          "publishAt": "2026-12-02T11:30:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b0f6db44d8d8b8a734ef65c",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-02T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-02T01:00:00.000Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/merchant-ucp-agentic-performance-api.md",
+          "publishAt": "2026-12-02T11:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b0f6db5a547c92df82b094e",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-02T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-02T01:00:00.000Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/merchant-ucp-agentic-performance-api.md",
+          "publishAt": "2026-12-02T12:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b0f6db6667b9591ecf93f3f",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-02T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-02T01:00:00.000Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-02T01:00:00.259Z",
+      "updatedAt": "2026-12-02T01:00:00.000Z",
+      "series": "v2-stock"
+    },
+    {
+      "slug": "industry-ai-citation-source-mix",
+      "articleUrl": "https://readiness.coaretail.com/insights/industry-ai-citation-source-mix/",
+      "status": "buffer_queued",
+      "articlePublishAt": "2026-12-03T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-03T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/industry-ai-citation-source-mix.md",
+          "publishAt": "2026-12-03T11:30:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b10bf35f2ff418fa897d93f",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-03T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-03T01:00:00.000Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/industry-ai-citation-source-mix.md",
+          "publishAt": "2026-12-03T11:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b10bf3729c7a3183cb7cfcd",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-03T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-03T01:00:00.000Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/industry-ai-citation-source-mix.md",
+          "publishAt": "2026-12-03T12:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b10bf386393f7b525c88134",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-03T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-03T01:00:00.000Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-03T01:00:00.201Z",
+      "updatedAt": "2026-12-03T01:00:00.000Z",
+      "series": "v2-stock"
+    },
+    {
+      "slug": "usage-ai-training-robots-token",
+      "articleUrl": "https://readiness.coaretail.com/insights/usage-ai-training-robots-token/",
+      "status": "buffer_queued",
+      "articlePublishAt": "2026-12-04T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-04T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/usage-ai-training-robots-token.md",
+          "publishAt": "2026-12-04T11:30:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1210b3714919c4a853dcaf",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-04T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-04T01:00:00.000Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/usage-ai-training-robots-token.md",
+          "publishAt": "2026-12-04T11:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1210b5a1170022f5a8033a",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-04T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-04T01:00:00.000Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/usage-ai-training-robots-token.md",
+          "publishAt": "2026-12-04T12:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1210b75d26d3b54cee2ffa",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-04T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-04T01:00:00.000Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-04T01:00:00.226Z",
+      "updatedAt": "2026-12-04T01:00:00.000Z",
+      "series": "v2-stock"
+    },
+    {
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "articleUrl": "https://readiness.coaretail.com/insights/mckinsey-shopping-ai-chat-vs-retailer/",
+      "status": "buffer_queued",
+      "articlePublishAt": "2026-12-07T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-07T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/mckinsey-shopping-ai-chat-vs-retailer.md",
+          "publishAt": "2026-12-07T11:30:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b160534ae5ec0475a827ac6",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-07T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-07T01:00:00.000Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/mckinsey-shopping-ai-chat-vs-retailer.md",
+          "publishAt": "2026-12-07T11:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b16053468318216fac217f0",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-07T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-07T01:00:00.000Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/mckinsey-shopping-ai-chat-vs-retailer.md",
+          "publishAt": "2026-12-07T12:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b160535e64ea5ccb4fc17f5",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-07T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-07T01:00:00.000Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-07T01:00:00.227Z",
+      "updatedAt": "2026-12-07T01:00:00.000Z",
+      "series": "v2-stock"
+    },
+    {
+      "slug": "meta-muse-charm-beyond-the-browser",
+      "articleUrl": "https://readiness.coaretail.com/insights/meta-muse-charm-beyond-the-browser/",
+      "status": "buffer_queued",
+      "articlePublishAt": "2026-12-08T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-08T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/meta-muse-charm-beyond-the-browser.md",
+          "publishAt": "2026-12-08T11:30:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1756b5429d6af6aa1696a6",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-08T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-08T01:00:00.000Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/meta-muse-charm-beyond-the-browser.md",
+          "publishAt": "2026-12-08T11:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1756b70fb5237c3f130abd",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-08T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-08T01:00:00.000Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/meta-muse-charm-beyond-the-browser.md",
+          "publishAt": "2026-12-08T12:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b1756b9429d6af6aa169bc1",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-08T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-08T01:00:00.000Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-08T01:00:01.823Z",
+      "updatedAt": "2026-12-08T01:00:00.000Z",
+      "series": "v2-stock"
+    },
+    {
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "articleUrl": "https://readiness.coaretail.com/insights/apple-watch-ai-agent-wrist-approval/",
+      "status": "buffer_queued",
+      "articlePublishAt": "2026-12-09T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-09T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/apple-watch-ai-agent-wrist-approval.md",
+          "publishAt": "2026-12-09T11:30:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b18a8362c5eb5bf0d996650",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-09T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-09T01:00:00.000Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/apple-watch-ai-agent-wrist-approval.md",
+          "publishAt": "2026-12-09T11:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b18a837ee4647a4ea40eec9",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-09T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-09T01:00:00.000Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/apple-watch-ai-agent-wrist-approval.md",
+          "publishAt": "2026-12-09T12:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b18a839ee4647a4ea40f755",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-09T01:00:00.000Z",
+          "lastError": null,
+          "updatedAt": "2026-12-09T01:00:00.000Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-09T01:00:00.239Z",
+      "updatedAt": "2026-12-09T01:00:00.000Z",
+      "series": "v2-stock"
+    },
+    {
       "slug": "ai-search-52-percent",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-search-52-percent/",
       "status": "buffer_queued",

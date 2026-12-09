@@ -75,6 +75,7 @@ const JOURNEY_ORDER = ['visibility', 'aiSearch', 'authority', 'actionability', '
 
 /** Explicit overrides — filtered by availability at runtime. */
 export const RELATED_INSIGHTS_OVERRIDES = {
+  'apple-watch-ai-agent-wrist-approval': ['meta-muse-charm-beyond-the-browser', 'agent-experience', 'agent-handoff'],
   'llms-txt': ['schema', 'blind', 'files'],
   schema: ['llms-txt', 'files'],
   files: ['llms-txt', 'schema'],
