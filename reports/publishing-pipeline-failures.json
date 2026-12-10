@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T15:08:39.515Z",
+  "updatedAt": "2026-12-10T19:01:55.642Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -32,10 +32,10 @@
     "predicting-answer-engine-cite-share": {
       "slug": "predicting-answer-engine-cite-share",
       "stage": "publish",
-      "attemptedAt": "2026-12-10T15:08:39.515Z",
+      "attemptedAt": "2026-12-10T19:01:55.642Z",
       "failureReason": "quality_gate:predicting-answer-engine-cite-share",
       "retryable": true,
-      "attemptCount": 2,
+      "attemptCount": 3,
       "lastSuccessStage": null
     }
   },

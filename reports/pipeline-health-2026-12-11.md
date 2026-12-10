@@ -1,6 +1,6 @@
 # Pipeline Health — 2026-12-11
 
-> Reconciliation run: 2026-12-10T15:08:38.812Z
+> Reconciliation run: 2026-12-10T19:01:55.232Z
 
 ## TODAY
 

@@ -3822,8 +3822,8 @@
       "publicationId": "PUB-20261210-DAILY-001",
       "activatedAt": "2026-11-02T02:00:00.000Z",
       "heroReadyAt": "2026-11-19T01:29:48.307Z",
-      "publishAttemptedAt": "2026-12-10T15:08:38.812Z",
-      "publishAttemptCount": 2,
+      "publishAttemptedAt": "2026-12-10T19:01:55.232Z",
+      "publishAttemptCount": 3,
       "lastPublishFailure": "quality_gate"
     },
     {
