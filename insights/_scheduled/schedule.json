@@ -3821,7 +3821,10 @@
       "publicationState": "SCHEDULED",
       "publicationId": "PUB-20261210-DAILY-001",
       "activatedAt": "2026-11-02T02:00:00.000Z",
-      "heroReadyAt": "2026-11-19T01:29:48.307Z"
+      "heroReadyAt": "2026-11-19T01:29:48.307Z",
+      "publishAttemptedAt": "2026-12-10T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "lastPublishFailure": "quality_gate"
     },
     {
       "slug": "search-referrals-fall-ai-visits-still-small",
