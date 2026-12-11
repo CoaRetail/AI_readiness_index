@@ -3829,7 +3829,7 @@
     {
       "slug": "search-referrals-fall-ai-visits-still-small",
       "publishAt": "2026-12-11T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "検索流入はどこまで減り、AIはどこまで埋めているか——決算と54,863サイト",
       "cardSummary": "Ziff Davis Q3はGoogle自然リファラル前年比約37%減。Reddit株主レターもmeaningfully減。diib 54,863サイトでAIは検索の約38分の1。SEOcrawl・SE Rankingは自社パネル。",
       "llmsLabel": "検索とAI流入",
@@ -3865,10 +3865,13 @@
       "scheduledPublishAt": "2026-12-11T10:00:00+09:00",
       "slotDate": "2026-12-11",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261211-DAILY-001",
       "activatedAt": "2026-11-20T02:00:00.000Z",
-      "heroReadyAt": "2026-11-20T01:26:52.577Z"
+      "heroReadyAt": "2026-11-20T01:26:52.577Z",
+      "publishAttemptedAt": "2026-12-11T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-11T01:00:00.000Z"
     },
     {
       "slug": "ai-mode-restaurant-booking-japan",

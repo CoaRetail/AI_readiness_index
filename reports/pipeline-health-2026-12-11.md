@@ -1,18 +1,21 @@
 # Pipeline Health — 2026-12-11
 
-> Reconciliation run: 2026-12-10T19:01:55.232Z
+> Reconciliation run: 2026-12-11T01:00:00.000Z
 
 ## TODAY
 
-slug: predicting-answer-engine-cite-share
+slug: search-referrals-fall-ai-visits-still-small
 
 ## WEB
 scheduled: 10:00
-published: false
+published: true
 productionVerified: false
 
 ## BUFFER
-(no buffer entry)
+linkedin: scheduled
+facebook: scheduled
+x: scheduled
 
 ## PIPELINE
 status: RECOVERING
+publish: search-referrals-fall-ai-visits-still-small
