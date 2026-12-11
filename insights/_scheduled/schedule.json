@@ -3792,15 +3792,15 @@
       "searchIntentClass": "B",
       "primarySearchIntent": "回答エンジン 引用 予測 GEO",
       "editorialIntent": "EVIDENCE",
-      "editorialReviewedAt": "2026-11-02T02:00:00.000Z",
-      "freshnessReviewedAt": "2026-11-02T02:00:00.000Z",
+      "editorialReviewedAt": "2026-12-11T02:00:00.000Z",
+      "freshnessReviewedAt": "2026-12-11T02:00:00.000Z",
       "eirId": "EIR-20261210-001",
       "holdReady": false,
       "packageReadiness": "PACKAGE_READY",
       "sourceMetadata": {
         "type": "primary_source",
         "url": "https://arxiv.org/abs/2610.38090",
-        "verifiedAt": "2026-11-02T02:00:00.000Z",
+        "verifiedAt": "2026-12-11T02:00:00.000Z",
         "verification": {
           "verified": true,
           "status": "SOURCE_VERIFIED",
