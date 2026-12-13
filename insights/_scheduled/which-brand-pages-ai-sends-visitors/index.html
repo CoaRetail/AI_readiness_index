@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="/assets/ga4.js" async></script>
+  <script src="/assets/analytics.js" defer></script>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック | Agent Readiness Insights</title>
+<meta name="description" content="Search Engine Land 52サイト分析、Searchable・Prefer自社データ。AI検索の表示とクリックの行き先差。事業者は行き先ページを要約代替できない価値で設計。">
+<link rel="canonical" href="https://readiness.coaretail.com/insights/which-brand-pages-ai-sends-visitors/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック">
+<meta property="og:description" content="Search Engine Land 52サイト分析、Searchable・Prefer自社データ。AI検索の表示とクリックの行き先差。事業者は行き先ページを要約代替できない価値で設計。">
+<meta property="og:url" content="https://readiness.coaretail.com/insights/which-brand-pages-ai-sends-visitors/">
+<meta property="og:site_name" content="Agent Readiness Research Hub">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://readiness.coaretail.com/assets/insights/which-brand-pages-ai-sends-visitors/hero.webp">
+<meta name="twitter:image" content="https://readiness.coaretail.com/assets/insights/which-brand-pages-ai-sends-visitors/hero.webp">
+
+<meta name="twitter:title" content="AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック">
+<meta name="twitter:description" content="Search Engine Land 52サイト分析、Searchable・Prefer自社データ。AI検索の表示とクリックの行き先差。事業者は行き先ページを要約代替できない価値で設計。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック",
+  "description": "Search Engine Land 52サイト分析、Searchable・Prefer自社データ。AI検索の表示とクリックの行き先差。事業者は行き先ページを要約代替できない価値で設計。",
+  "datePublished": "2027-01-08",
+  "dateModified": "2027-01-08",
+  "author": { "@type": "Organization", "name": "合同会社コア・リテール", "url": "https://www.coaretail.com" },
+  "publisher": { "@type": "Organization", "name": "合同会社コア・リテール", "url": "https://www.coaretail.com" },
+  "mainEntityOfPage": "https://readiness.coaretail.com/insights/which-brand-pages-ai-sends-visitors/",
+  "inLanguage": "ja"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Agent Readiness", "item": "https://readiness.coaretail.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://readiness.coaretail.com/insights/" },
+    { "@type": "ListItem", "position": 3, "name": "AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック", "item": "https://readiness.coaretail.com/insights/which-brand-pages-ai-sends-visitors/" }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/hub-animations.css">
+<link rel="stylesheet" href="../../assets/insights/hero.css">
+<style>
+:root {
+  --bg: #FFFFFF; --bg-elevated: #FAFAFA; --bg-card: #F4F4F5;
+  --border: rgba(0,0,0,0.08);
+  --text: #09090B; --text-secondary: #52525B; --text-muted: #71717A;
+  --cta: #09090B; --cta-text: #FFFFFF;
+  --radius: 12px; --max: 720px; --max-wide: 1120px; --nav-h: 64px;
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: var(--font); font-size: 17px; line-height: 1.8; -webkit-font-smoothing: antialiased; }
+.container { max-width: var(--max-wide); margin: 0 auto; padding: 0 24px; }
+.article-container { max-width: var(--max); margin: 0 auto; }
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: var(--nav-h); background: rgba(255,255,255,0.9); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); }
+.nav-inner { max-width: var(--max-wide); margin: 0 auto; padding: 0 24px; height: 100%; display: flex; align-items: center; justify-content: space-between; }
+.nav-logo { font-size: 15px; font-weight: 600; color: var(--text); text-decoration: none; }
+.nav-logo span { color: var(--text-muted); font-weight: 400; }
+.nav-links { display: flex; align-items: center; gap: 20px; list-style: none; }
+.nav-links a { font-size: 14px; color: var(--text-secondary); text-decoration: none; }
+.nav-links a:hover, .nav-links a.active { color: var(--text); }
+.nav-cta { background: var(--cta); color: var(--cta-text) !important; padding: 8px 14px; border-radius: 8px; font-size: 13px !important; font-weight: 500 !important; }
+.nav-toggle { display: none; background: none; border: none; cursor: pointer; }
+.article-header { padding: calc(var(--nav-h) + 56px) 0 40px; }
+.breadcrumb { font-size: 13px; color: var(--text-muted); margin-bottom: 20px; display: flex; gap: 8px; flex-wrap: wrap; }
+.breadcrumb a { color: var(--text-muted); text-decoration: none; }
+.article-meta { font-size: 14px; color: var(--text-muted); margin-bottom: 16px; }
+.article-meta time { font-weight: 600; }
+.article-tag { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; background: var(--bg-card); padding: 2px 8px; border-radius: 4px; margin-left: 10px; }
+h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.25; margin-bottom: 20px; }
+.lead { font-size: 1.125rem; color: var(--text-secondary); line-height: 1.75; margin-bottom: 40px; }
+.article-body h2 { font-size: 1.375rem; font-weight: 600; margin: 48px 0 16px; letter-spacing: -0.02em; color: var(--text); }
+.article-body h3 { font-size: 1.125rem; font-weight: 600; margin: 32px 0 12px; color: var(--text); }
+.article-body p { margin-bottom: 1.25em; color: var(--text-secondary); }
+.article-body ul { margin: 0 0 1.25em 1.25em; color: var(--text-secondary); }
+.article-body li { margin-bottom: 0.5em; }
+.article-body strong { color: var(--text); font-weight: 600; }
+.article-body a { color: var(--text); }
+.article-body blockquote { border-left: 3px solid var(--text); padding: 12px 20px; margin: 24px 0; background: var(--bg-elevated); font-size: 16px; color: var(--text-secondary); line-height: 1.75; }
+.article-body blockquote strong { color: var(--text); }
+.article-body .closing-lines { margin-top: 1.5em; line-height: 2; }
+.article-cta { margin: 48px 0; padding: 28px; background: var(--bg-elevated); border-radius: var(--radius); border: 1px solid var(--border); }
+.article-cta h2 { font-size: 1.125rem; margin-bottom: 8px; color: var(--text); }
+.article-cta p { font-size: 15px; color: var(--text-secondary); margin-bottom: 16px; }
+.btn { display: inline-flex; padding: 12px 20px; border-radius: 10px; font-size: 14px; font-weight: 500; text-decoration: none; background: var(--cta); color: var(--cta-text); margin-right: 8px; margin-bottom: 8px; }
+.btn-navy { background: #0D1B3E; color: #FFFFFF; }
+.btn-navy:hover { background: #162040; color: #FFFFFF; }
+.article-cta .btn-navy,
+.article-cta .btn-navy:hover { color: #FFFFFF; }
+.article-body a.btn-navy,
+.article-body a.btn-navy:hover { color: #FFFFFF; }
+.sitewide-cta { margin: 48px 0 24px; padding: 24px 28px; background: #F4F4F5; border-radius: var(--radius); border: 1px solid var(--border); }
+.sitewide-cta h2 { font-size: 1.125rem; margin-bottom: 8px; color: var(--text); }
+.sitewide-cta p { font-size: 15px; color: var(--text-secondary); margin-bottom: 16px; }
+.btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+.back-link { display: inline-block; margin: 40px 0 80px; font-size: 14px; color: var(--text-muted); text-decoration: none; }
+.back-link:hover { color: var(--text); }
+.related-insights { margin: 48px 0 0; }
+.related-insights h2 { font-size: 1.375rem; font-weight: 600; margin: 0 0 16px; letter-spacing: -0.02em; color: var(--text); }
+.related-insights ul { margin: 0 0 0 1.25em; color: var(--text-secondary); }
+.related-insights li { margin-bottom: 0.5em; }
+.related-insights a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+.research-footer { background: var(--bg-elevated); border-top: 1px solid var(--border); padding: 48px 0 32px; }
+.footer-brand { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.footer-org { font-size: 14px; color: var(--text-secondary); margin-bottom: 4px; }
+.footer-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 24px; }
+.footer-layers { display: flex; flex-wrap: wrap; gap: 16px 24px; margin-bottom: 24px; }
+.footer-layers a { font-size: 13px; color: var(--text-secondary); text-decoration: none; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 16px 24px; margin-bottom: 20px; }
+.footer-links a { font-size: 13px; color: var(--text-secondary); text-decoration: none; }
+.footer-links a:hover { color: var(--text); }
+.footer-copy { font-size: 13px; color: var(--text-muted); padding-top: 20px; border-top: 1px solid var(--border); }
+.footer-copy a { color: var(--text-muted); text-decoration: none; }
+@media (max-width: 1100px) {
+  .nav-links { display: none; }
+  .nav-links.open {
+    display: flex; flex-direction: column; position: absolute;
+    top: var(--nav-h); left: 0; right: 0; background: var(--bg);
+    border-bottom: 1px solid var(--border); padding: 20px 24px; gap: 16px; align-items: flex-start;
+  }
+  .nav-toggle { display: block; }
+  .nav { position: relative; }
+}
+</style>
+<link rel="stylesheet" href="/assets/sitewide-cta.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-logo">Agent Readiness <span>Research Hub</span></a>
+    <button class="nav-toggle" aria-label="メニュー" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <ul class="nav-links">
+      <li><a href="/framework/">Framework</a></li>
+      <li><a href="/research/">Research</a></li>
+      <li><a href="/whitepaper/">Whitepaper</a></li>
+      <li><a href="/evidence/">Evidence</a></li>
+      <li><a href="/news/">News</a></li>
+      <li><a href="/insights/" class="active">Insights</a></li>
+      <li><a href="/methodology.html">Methodology</a></li>
+      <li><a href="/report/" class="nav-cta">診断レポート</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <header class="article-header container">
+    <div class="article-container">
+      <nav class="breadcrumb" aria-label="パンくず">
+        <a href="/">Agent Readiness</a><span aria-hidden="true">/</span>
+        <a href="/insights/">Insights</a><span aria-hidden="true">/</span>
+        <span>AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック</span>
+      </nav>
+      <p class="article-meta">
+        <time datetime="2027-01-08">2027.01.08</time>
+        <span class="article-tag">Column</span>
+      </p>
+      <h1>AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック</h1>
+      <p class="lead">Search Engine Landの52サイト分析では、GoogleのAI検索は表示の16.6%を占めつつCTRは非AIより低い傾向。解説は表示が厚く、ダウンロードやログインはクリックが相対的に高い例が並びます。</p>
+    </div>
+  </header>
+
+  <figure class="insight-hero"><img src="/assets/insights/which-brand-pages-ai-sends-visitors/hero.webp" alt="which-brand-pages-ai-sends-visitors のInsight Hero" width="1672" height="941" loading="eager"></figure>
+
+  <figure class="insight-hero"><img src="/assets/insights/which-brand-pages-ai-sends-visitors/hero.webp" alt="which-brand-pages-ai-sends-visitors のInsight Hero" width="1672" height="941" loading="eager"></figure>
+
+<article class="article-body container" data-article-slug="which-brand-pages-ai-sends-visitors" data-article-title="AIはブランドのサイトのどのページへ送るか——解説は表示、行き先はクリック" data-editorial-intent="EVIDENCE">
+    <div class="article-container">
+      <h2>GoogleのAI検索は、サイト全体の表示とクリックをどの比率で占めるか？</h2>
+      <p>表示は多いがクリックは非AIより低い傾向です。<a href="https://searchengineland.com/what-new-google-ai-search-click-data-reveals-503744">Search Engine Land、Dan Lauer氏</a>（2026-12-07、報道・分析、52サイトのSearch Consoleデータ）（2026年8月31日〜11月30日）では、AI search（AI Overviews＋AI Mode）が2億7,250万ウェブ表示のうち4,530万（16.6%）、472万クリックのうち65.9万（14.0%）でした。AI CTR 1.46%対非AI 1.79%（およそ18%低い）。非AI CTRが3%未満の35サイトのうち20サイトでAI CTRが高く、3%以上の17サイトでは高いのは2サイトだけ、集合ではAI CTRは0.46倍でした。Googleはサイトの50%でAI機能由来CTRが上がると述べていますが、この標本では52のうち22（42%）でした。</p>
+      <h2>解説ページはAI表示が多くても、クリックは薄いか？</h2>
+      <p>「what is」系ガイドは表示は多い一方CTRが極端に低い例として出ています。同分析では、ある「what is」ガイドがAI表示226万・クリック743（CTR 0.03%）でした。表示が多い解説は要約で足りる場面が多く、行き先として選ばれにくい、という読み方が著者の助言と一致します。AI表示が多いのにCTRがおおよそ0.3%未満のページには、要約で代替できない要素（ツール、テンプレート、計算機、独自データ、比較表、明確な次の一手）を足す、とLauer氏は勧めています。</p>
+      <h2>どのページタイプはAI検索から相対的にクリックされやすいか？</h2>
+      <p>行動・ツール・会員向けページがCTR上位に並びます。同データでは、ダウンロード5.1%、ビューア6.7%、レガシーサポート8.7%、契約検索6.1%、会員名簿検索7.7%、地域掲載検索は最大17%、ログイン5.7%、サービスステータス8.1%、採用（33.6万表示）9.8%、アクセサリ商品5.3%などが高CTR例として挙がっています。解説の「表示」と、ログイン・ダウンロード・検索UIの「クリック」は役割が分かれています。</p>
+      <h2>ブランド名のない質問では、AIはホームページと商品ページのどちらへリンクするか？</h2>
+      <p>ホームページへのリンクが引用より多い、というパターンです。<a href="https://www.searchable.com/data/which-brand-website-pages-do-ai-engines-link-to">Searchable「Which pages on a brand's website do AI engines link to?」</a>（更新2026-12-05、自社データ）（2026年11月20日〜12月3日、1,800万ページ超）では、ブランドサイトへリンクするChatGPT回答の57%がホームページを含み、引用は39%。ブランド名のない質問ではリンク49%対引用23%。Geminiも同様の引き（リンク43%対引用23%）。商品ページは回答の3.7%で引用・1.8%でリンク、about／legal 4.3%、ブログ3.1%です。</p>
+      <h2>SaaSカテゴリでは、最も引用されるのは誰のサイトか？</h2>
+      <p>12カテゴリすべてで、そのカテゴリで売っている企業のサイトが最多引用、という一回の実行結果です。<a href="https://tryprefer.com/data/saas-ai-visibility/">Prefer「Who AI recommends in 12 SaaS categories」</a>（2026-12-05、自社調査）は、ChatGPT・Gemini・AI Modeへ360質問＝1,080回答、4,110引用を集計し、8カテゴリで最多言及ブランドの自社サイトがトップソースでした。ChatGPTは360問中356で検索、Geminiは211です。ページ自体は一回のパターンであり因果証明ではないと明記しています。</p>
+      <h2>ページ設計として、事業者は何を変えるか？</h2>
+      <p>行き先ページの役割をはっきりさせます。タイトル・H1・冒頭数行で何ができるかに答え、解説ページには要約では足りない機能やデータを載せる。計測設定の話（別記事で扱う領域）ではなく、AIが人を送る先として「ツール・会員・商品・サポート」のどれかを一目で判別できる構造にすることが、52サイトのCTR差とSearchableのリンク比率から読み取れる共通の含意です。</p>
+      <blockquote>
+        <strong>出典：</strong> <a href="https://searchengineland.com/what-new-google-ai-search-click-data-reveals-503744">Search Engine Land — Google AI search click data</a>（報道・分析）／<a href="https://www.searchable.com/data/which-brand-website-pages-do-ai-engines-link-to">Searchable — brand website pages</a>（自社データ）／<a href="https://tryprefer.com/data/saas-ai-visibility/">Prefer — SaaS AI visibility</a>（自社調査）
+      </blockquote>
+
+      <div class="sitewide-cta" data-cta-profile="which-brand-pages-ai-sends-visitors" data-editorial-intent="EVIDENCE">
+        <h2>次のリソース</h2>
+        <p>Research Hubの知見を、自社の理解・比較・推薦・行動準備へつなげます。</p>
+<a href="/#company-check" class="btn btn-navy" data-funnel-cta data-cta-id="insight_which-brand-pages-ai-sends-visitors_check_1" data-cta-type="CHECK" data-placement="end" data-source-page="/insights/which-brand-pages-ai-sends-visitors/" data-editorial-intent="EVIDENCE">自社サイトを無料で確認する</a>
+<a href="/report/" class="btn btn-secondary" data-funnel-cta data-cta-id="insight_which-brand-pages-ai-sends-visitors_report_2" data-cta-type="REPORT" data-placement="end" data-source-page="/insights/which-brand-pages-ai-sends-visitors/" data-editorial-intent="EVIDENCE">Company Reportで詳しく調べる</a>
+      </div>
+
+            <section class="related-insights">
+        <h2>関連Insights</h2>
+        <ul>
+        <li>
+          <a href="/insights/gsc-ai-impressions-how-to-read/">GSCのAIインプレッションをどう読むか——クリックがない指標の使い方</a>
+        </li>
+        <li>
+          <a href="/insights/iab-ai-visibility/">IAB「Measuring Visibility in the AI Era」をどう読むか——AI可視性を事業判断につなぐ</a>
+        </li>
+        <li>
+          <a href="/insights/cloudflare-aeo/">Cloudflareが「順位」から「AI推薦」へ：企業サイトは何を変えるべきか</a>
+        </li>
+        </ul>
+      </section>
+
+      <div class="article-cta">
+        <h2>関連リソース</h2>
+        <p>Agent Readiness Framework は、AIが企業を理解・比較・推薦・実行するまでの状態を評価する基準です。個別技術を点ではなく仕組みとしてつなぐ視点を Research Hub で公開しています。</p>
+        <a href="/framework/" class="btn btn-navy" data-ga-insight-cta="framework">Framework</a>
+        <a href="/research/" class="btn btn-secondary" data-ga-insight-cta="research">Research Hub</a>
+        <a href="/report/" class="btn btn-secondary" data-ga-insight-cta="report">ARI診断</a>
+      </div>
+
+      <a href="/insights/" class="back-link">← Insights 一覧に戻る</a>
+    </div>
+  </article>
+</main>
+
+<footer class="research-footer">
+  <div class="container">
+    <p class="footer-brand">Agent Readiness Research Hub</p>
+    <p class="footer-org">Insights · Coa Retail</p>
+    <p class="footer-meta">Version 1.0 · Last Updated 2027-01-08</p>
+    <nav class="footer-links" aria-label="Site">
+      <a href="/">トップ</a>
+      <a href="/framework/">Framework</a>
+      <a href="/research/">Research</a>
+      <a href="/whitepaper/">Whitepaper</a>
+      <a href="/evidence/">Evidence</a>
+      <a href="/news/">News</a>
+      <a href="/insights/">Insights</a>
+      <a href="/methodology.html">Methodology</a>
+      <a href="/dental.html">Benchmarks</a>
+      <a href="/report/">診断レポート</a>
+      <a href="https://www.coaretail.com" target="_blank" rel="noopener">Coa Retail</a>
+    </nav>
+    <nav class="footer-layers" aria-label="Research">
+      <a href="/research/#principles">Principles</a>
+      <a href="/research/#updates">Updates</a>
+      <a href="/research/#citation">Citation Policy</a>
+      <a href="/research/#faq">FAQ</a>
+    </nav>
+    <p class="footer-copy">© 2026 <a href="https://www.coaretail.com/" target="_blank" rel="noopener">合同会社コア・リテール</a></p>
+  </div>
+</footer>
+<script src="/assets/sitewide-cta-tracking.js" defer></script>
+</body>
+</html>

@@ -154,7 +154,17 @@ export const RELATED_INSIGHTS_OVERRIDES = {
   'ai-mode-restaurant-booking-japan': ['vendor-selection', 'booking', 'ai-mode-information-monitoring'],
   'popular-brands-third-party-citations': ['mentioned-is-not-recommended', 'industry-ai-citation-source-mix', 'within-domain-citation-features'],
   'ai-citations-change-daily-and-seasonally': ['how-many-runs-before-ai-visibility', 'predicting-answer-engine-cite-share', 'chatgpt-primary-cites'],
+  'ai-agents-visit-stores-not-buying-yet': ['shopping-agents-fail-before-payment', 'agent-handoff', 'purchase-path-design'],
+  'japan-consumers-buy-from-ai-recommendations': ['recommendation-logic', 'citation-vs-action', 'ai-search-shift'],
+  'which-brand-pages-ai-sends-visitors': ['gsc-ai-impressions-how-to-read', 'iab-ai-visibility', 'cloudflare-aeo'],
+  'where-ai-picks-local-businesses': ['seo-meo-ai-recommendation-gap', 'entity-consistency', 'reviews'],
+  'ai-citation-failures-substance-and-tech': ['within-domain-citation-features', 'schema-not-ai-citation-cheat-code', 'fabricated-citation-watch'],
   'ai-impact-invisible-web-analytics': ['gsc-ai-impressions-how-to-read', 'gemini-utm-and-st-source', 'ai-referral-volume-and-conversion'],
+  'google-gen-ai-citation-stages-controls': ['usage-ai-training-robots-token', 'predicting-answer-engine-cite-share', 'industry-ai-citation-source-mix'],
+  'agents-choose-price-reviews-stock': ['shopping-agents-fail-before-payment', 'mckinsey-shopping-ai-chat-vs-retailer', 'merchant-ucp-agentic-performance-api'],
+  'welcome-verified-agents-readable-entry': ['cloudflare-openai-chatgpt-index', 'deepseek-authority-tiers', 'ai-referral-volume-and-conversion'],
+  'microsoft-web-iq-publisher-grounding': ['usage-ai-training-robots-token', 'bing-edge-ai-mode-naming', 'geo-location-changes-cited-sources'],
+  'holiday-ai-traffic-three-different-metrics': ['ai-referral-volume-and-conversion', 'ai-impact-invisible-web-analytics', 'search-referrals-fall-ai-visits-still-small'],
   'openai-businesses-chatgpt': ['mentioned-is-not-recommended', 'shopping-agents-fail-before-payment', 'cloudflare-openai-chatgpt-index'],
 };
 
