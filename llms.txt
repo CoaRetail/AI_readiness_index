@@ -142,6 +142,7 @@
 - [McKinsey買い物AI](https://readiness.coaretail.com/insights/mckinsey-shopping-ai-chat-vs-retailer/): Insights Column（2026-12-07）
 - [Muse画面外取引](https://readiness.coaretail.com/insights/meta-muse-charm-beyond-the-browser/): Insights Column（2026-12-08）
 - [手首エージェント](https://readiness.coaretail.com/insights/apple-watch-ai-agent-wrist-approval/): Insights Column（2026-12-09）
+- [検索とAI流入](https://readiness.coaretail.com/insights/search-referrals-fall-ai-visits-still-small/): Insights Column（2026-12-11）
 
 - [Methodology](https://readiness.coaretail.com/methodology.html): 評価手法
 - [ARI Diagnosis](https://readiness.coaretail.com/report/): 約3分診断

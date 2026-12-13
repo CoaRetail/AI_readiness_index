@@ -1630,6 +1630,23 @@
       "createdAt": "2026-12-09T01:00:00.239Z",
       "updatedAt": "2026-12-09T01:00:41.341Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-search-referrals-fall-ai-visits-still-small-2026-12-11",
+      "slug": "search-referrals-fall-ai-visits-still-small",
+      "articlePublishAt": "2026-12-11T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-11T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-11T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/search-referrals-fall-ai-visits-still-small/",
+      "contentFile": "insights/_social/linkedin/posts/search-referrals-fall-ai-visits-still-small.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-11T01:00:00.235Z",
+      "updatedAt": "2026-12-11T01:00:00.235Z",
+      "series": "v2-stock"
     }
   ]
 }
