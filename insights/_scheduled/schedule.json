@@ -4140,7 +4140,9 @@
       "heroReadyAt": "2026-11-20T01:27:57.978Z",
       "publishAttemptedAt": "2026-12-14T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-14T01:00:00.000Z"
+      "publishedAt": "2026-12-14T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-14T20:12:11.512Z",
+      "verificationAttemptCount": 1
     },
     {
       "slug": "popular-brands-third-party-citations",

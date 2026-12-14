@@ -2384,7 +2384,34 @@
       "publishAt": "2026-12-15T01:15:00+09:00",
       "dueAtUtc": "2026-12-14T16:15:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-14T20:12:10.685Z",
+      "slug": "ai-mode-restaurant-booking-japan",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b204d9dd8d1226e4bdbe28a",
+      "publishAt": "2026-12-15T05:45:00+09:00",
+      "dueAtUtc": "2026-12-14T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T20:12:10.685Z",
+      "slug": "ai-mode-restaurant-booking-japan",
+      "channel": "facebook",
+      "bufferUpdateId": "6b204d9ed8d1226e4bdbe2ed",
+      "publishAt": "2026-12-15T05:45:00+09:00",
+      "dueAtUtc": "2026-12-14T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T20:12:10.685Z",
+      "slug": "ai-mode-restaurant-booking-japan",
+      "channel": "x",
+      "bufferUpdateId": "6b204d9eb27f954c3b07b3f6",
+      "publishAt": "2026-12-15T06:00:00+09:00",
+      "dueAtUtc": "2026-12-14T21:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-14T15:22:41.517Z"
+  "updatedAt": "2026-12-14T20:12:15.207Z"
 }

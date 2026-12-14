@@ -1673,13 +1673,13 @@
       "linkedinPublishAt": "2026-12-14T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-mode-restaurant-booking-japan/",
       "contentFile": "insights/_social/linkedin/posts/ai-mode-restaurant-booking-japan.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b204d9dd8d1226e4bdbe28a",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-14T01:00:00.342Z",
-      "updatedAt": "2026-12-14T01:00:00.342Z",
+      "updatedAt": "2026-12-14T20:12:15.209Z",
       "series": "v2-stock"
     }
   ]

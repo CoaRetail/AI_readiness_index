@@ -1,10 +1,10 @@
 # Pipeline Health — 2026-12-15
 
-> Reconciliation run: 2026-12-14T15:22:08.153Z
+> Reconciliation run: 2026-12-14T20:12:10.685Z
 
 ## TODAY
 
-slug: predicting-answer-engine-cite-share
+slug: ai-mode-restaurant-booking-japan
 
 ## WEB
 scheduled: 10:00
@@ -18,7 +18,7 @@ x: queued
 
 ## PIPELINE
 status: COMPLETE
-verify: ok (2 attempts)
+verify: ok (1 attempts)
 buffer actions:
 - linkedin: queued
 - facebook: queued

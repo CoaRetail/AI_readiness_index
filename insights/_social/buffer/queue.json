@@ -4759,49 +4759,49 @@
     {
       "slug": "ai-mode-restaurant-booking-japan",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-mode-restaurant-booking-japan/",
-      "status": "scheduled",
+      "status": "buffer_queued",
       "articlePublishAt": "2026-12-14T10:00:00+09:00",
       "bufferTransferAt": "2026-12-14T10:30:00+09:00",
       "channels": {
         "linkedin": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
           "contentFile": "insights/_social/linkedin/posts/ai-mode-restaurant-booking-japan.md",
-          "publishAt": "2026-12-14T11:30:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "publishAt": "2026-12-15T05:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b204d9dd8d1226e4bdbe28a",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-14T20:12:10.685Z",
           "lastError": null,
-          "updatedAt": "2026-12-14T01:00:00.343Z"
+          "updatedAt": "2026-12-14T20:12:10.685Z"
         },
         "facebook": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
           "contentFile": "insights/_social/facebook/posts/ai-mode-restaurant-booking-japan.md",
-          "publishAt": "2026-12-14T11:45:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "publishAt": "2026-12-15T05:45:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b204d9ed8d1226e4bdbe2ed",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-14T20:12:10.685Z",
           "lastError": null,
-          "updatedAt": "2026-12-14T01:00:00.343Z"
+          "updatedAt": "2026-12-14T20:12:10.685Z"
         },
         "x": {
           "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
           "contentFile": "insights/_social/x/posts/ai-mode-restaurant-booking-japan.md",
-          "publishAt": "2026-12-14T12:00:00+09:00",
-          "status": "scheduled",
-          "bufferUpdateId": null,
-          "attempts": 0,
-          "lastAttemptAt": null,
+          "publishAt": "2026-12-15T06:00:00+09:00",
+          "status": "buffer_queued",
+          "bufferUpdateId": "6b204d9eb27f954c3b07b3f6",
+          "attempts": 1,
+          "lastAttemptAt": "2026-12-14T20:12:10.685Z",
           "lastError": null,
-          "updatedAt": "2026-12-14T01:00:00.343Z"
+          "updatedAt": "2026-12-14T20:12:10.685Z"
         }
       },
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-14T01:00:00.342Z",
-      "updatedAt": "2026-12-14T01:00:00.342Z",
+      "updatedAt": "2026-12-14T20:12:10.685Z",
       "series": "v2-stock"
     },
     {
