@@ -4002,7 +4002,7 @@
     {
       "slug": "predicting-answer-engine-cite-share",
       "publishAt": "2026-12-10T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "引用シェアは予測できるか——10エンジンと4Bモデル",
       "cardSummary": "Citead所属著者のarXiv 2610.38090。10エンジン一致0.704、GEO Citation Ranker 4B約0.54。229クエリ・5候補固定。査読前論文。",
       "llmsLabel": "引用予測",
@@ -4038,13 +4038,13 @@
       "scheduledPublishAt": "2026-12-10T10:00:00+09:00",
       "slotDate": "2026-12-10",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261210-DAILY-001",
       "activatedAt": "2026-11-02T02:00:00.000Z",
       "heroReadyAt": "2026-11-19T01:29:48.307Z",
-      "publishAttemptedAt": "2026-12-10T19:01:55.232Z",
-      "publishAttemptCount": 3,
-      "lastPublishFailure": "quality_gate"
+      "publishAttemptedAt": "2026-12-14T15:22:04.818Z",
+      "publishAttemptCount": 4,
+      "publishedAt": "2026-12-14T15:22:04.818Z"
     },
     {
       "slug": "search-referrals-fall-ai-visits-still-small",
