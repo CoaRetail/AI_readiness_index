@@ -1639,13 +1639,13 @@
       "linkedinPublishAt": "2026-12-10T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/predicting-answer-engine-cite-share/",
       "contentFile": "insights/_social/linkedin/posts/predicting-answer-engine-cite-share.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b2009bfa92651ca445244bc",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-14T15:22:05.045Z",
-      "updatedAt": "2026-12-14T15:22:05.045Z",
+      "updatedAt": "2026-12-14T15:22:41.520Z",
       "series": "v2-stock"
     },
     {

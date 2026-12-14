@@ -2357,7 +2357,34 @@
       "publishAt": "2026-12-09T12:00:00+09:00",
       "dueAtUtc": "2026-12-09T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-14T15:22:08.153Z",
+      "slug": "predicting-answer-engine-cite-share",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b2009bfa92651ca445244bc",
+      "publishAt": "2026-12-15T01:00:00+09:00",
+      "dueAtUtc": "2026-12-14T16:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T15:22:08.153Z",
+      "slug": "predicting-answer-engine-cite-share",
+      "channel": "facebook",
+      "bufferUpdateId": "6b2009c01bacbf95aed4be71",
+      "publishAt": "2026-12-15T01:00:00+09:00",
+      "dueAtUtc": "2026-12-14T16:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T15:22:08.153Z",
+      "slug": "predicting-answer-engine-cite-share",
+      "channel": "x",
+      "bufferUpdateId": "6b2009c17183951da0d5db42",
+      "publishAt": "2026-12-15T01:15:00+09:00",
+      "dueAtUtc": "2026-12-14T16:15:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-09T01:00:41.338Z"
+  "updatedAt": "2026-12-14T15:22:41.517Z"
 }

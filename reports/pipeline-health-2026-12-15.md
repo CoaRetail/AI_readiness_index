@@ -1,6 +1,6 @@
 # Pipeline Health — 2026-12-15
 
-> Reconciliation run: 2026-12-14T15:22:04.818Z
+> Reconciliation run: 2026-12-14T15:22:08.153Z
 
 ## TODAY
 
@@ -9,13 +9,17 @@ slug: predicting-answer-engine-cite-share
 ## WEB
 scheduled: 10:00
 published: true
-productionVerified: false
+productionVerified: true
 
 ## BUFFER
-linkedin: scheduled
-facebook: scheduled
-x: scheduled
+linkedin: queued
+facebook: queued
+x: queued
 
 ## PIPELINE
-status: RECOVERING
-publish: predicting-answer-engine-cite-share
+status: COMPLETE
+verify: ok (2 attempts)
+buffer actions:
+- linkedin: queued
+- facebook: queued
+- x: queued

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T19:01:55.642Z",
+  "updatedAt": "2026-12-14T15:22:41.522Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -28,20 +28,11 @@
       "retryable": true,
       "attemptCount": 1,
       "lastSuccessStage": null
-    },
-    "predicting-answer-engine-cite-share": {
-      "slug": "predicting-answer-engine-cite-share",
-      "stage": "publish",
-      "attemptedAt": "2026-12-10T19:01:55.642Z",
-      "failureReason": "quality_gate:predicting-answer-engine-cite-share",
-      "retryable": true,
-      "attemptCount": 3,
-      "lastSuccessStage": null
     }
   },
   "lastSuccess": {
-    "slug": "apple-watch-ai-agent-wrist-approval",
+    "slug": "predicting-answer-engine-cite-share",
     "stage": "buffer_queued",
-    "at": "2026-12-09T01:00:41.343Z"
+    "at": "2026-12-14T15:22:41.522Z"
   }
 }
