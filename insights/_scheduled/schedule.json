@@ -4096,7 +4096,7 @@
     {
       "slug": "ai-mode-restaurant-booking-japan",
       "publishAt": "2026-12-14T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "AIモードが空席を探して予約先を並べる——日本のレストラン予約と店側データ",
       "cardSummary": "Google Japan 2026-11-06、AIモードのレストラン予約検索を順次提供。カンリー2,000名調査でAIモード利用23%→44%、65%が情報不足で店を外す。オファー表示はGoogle未確認。",
       "llmsLabel": "AIモード予約",
@@ -4132,10 +4132,13 @@
       "scheduledPublishAt": "2026-12-14T10:00:00+09:00",
       "slotDate": "2026-12-14",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261214-DAILY-001",
       "activatedAt": "2026-11-20T02:00:00.000Z",
-      "heroReadyAt": "2026-11-20T01:27:57.978Z"
+      "heroReadyAt": "2026-11-20T01:27:57.978Z",
+      "publishAttemptedAt": "2026-12-14T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-14T01:00:00.000Z"
     },
     {
       "slug": "popular-brands-third-party-citations",
