@@ -1690,13 +1690,13 @@
       "linkedinPublishAt": "2026-12-15T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/popular-brands-third-party-citations/",
       "contentFile": "insights/_social/linkedin/posts/popular-brands-third-party-citations.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b209133ac21d036a8cba9dc",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-15T01:00:00.178Z",
-      "updatedAt": "2026-12-15T01:00:00.178Z",
+      "updatedAt": "2026-12-15T01:00:38.625Z",
       "series": "v2-stock"
     }
   ]

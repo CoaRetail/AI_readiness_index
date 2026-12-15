@@ -2411,7 +2411,34 @@
       "publishAt": "2026-12-15T06:00:00+09:00",
       "dueAtUtc": "2026-12-14T21:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-15T01:00:00.000Z",
+      "slug": "popular-brands-third-party-citations",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b209133ac21d036a8cba9dc",
+      "publishAt": "2026-12-15T11:30:00+09:00",
+      "dueAtUtc": "2026-12-15T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T01:00:00.000Z",
+      "slug": "popular-brands-third-party-citations",
+      "channel": "facebook",
+      "bufferUpdateId": "6b209135cc963722843e85aa",
+      "publishAt": "2026-12-15T11:45:00+09:00",
+      "dueAtUtc": "2026-12-15T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T01:00:00.000Z",
+      "slug": "popular-brands-third-party-citations",
+      "channel": "x",
+      "bufferUpdateId": "6b2091368f61f5c2da437785",
+      "publishAt": "2026-12-15T12:00:00+09:00",
+      "dueAtUtc": "2026-12-15T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-14T20:12:15.207Z"
+  "updatedAt": "2026-12-15T01:00:38.623Z"
 }
