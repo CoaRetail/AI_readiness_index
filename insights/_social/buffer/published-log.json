@@ -2438,7 +2438,34 @@
       "publishAt": "2026-12-15T12:00:00+09:00",
       "dueAtUtc": "2026-12-15T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-15T20:04:19.556Z",
+      "slug": "search-referrals-fall-ai-visits-still-small",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b219d454a64895771ec6865",
+      "publishAt": "2026-12-16T05:45:00+09:00",
+      "dueAtUtc": "2026-12-15T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T20:04:19.556Z",
+      "slug": "search-referrals-fall-ai-visits-still-small",
+      "channel": "facebook",
+      "bufferUpdateId": "6b219d45c91e8ca82242bfcf",
+      "publishAt": "2026-12-16T05:45:00+09:00",
+      "dueAtUtc": "2026-12-15T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T20:04:19.556Z",
+      "slug": "search-referrals-fall-ai-visits-still-small",
+      "channel": "x",
+      "bufferUpdateId": "6b219d47c91e8ca82242bfdd",
+      "publishAt": "2026-12-16T06:00:00+09:00",
+      "dueAtUtc": "2026-12-15T21:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-15T01:00:38.623Z"
+  "updatedAt": "2026-12-15T20:04:23.520Z"
 }

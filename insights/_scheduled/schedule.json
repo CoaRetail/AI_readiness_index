@@ -4093,7 +4093,9 @@
       "heroReadyAt": "2026-11-20T01:26:52.577Z",
       "publishAttemptedAt": "2026-12-11T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-11T01:00:00.000Z"
+      "publishedAt": "2026-12-11T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-15T20:04:20.019Z",
+      "verificationAttemptCount": 1
     },
     {
       "slug": "ai-mode-restaurant-booking-japan",
