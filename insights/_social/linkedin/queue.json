@@ -1681,6 +1681,23 @@
       "createdAt": "2026-12-14T01:00:00.342Z",
       "updatedAt": "2026-12-14T20:12:15.209Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-popular-brands-third-party-citations-2026-12-15",
+      "slug": "popular-brands-third-party-citations",
+      "articlePublishAt": "2026-12-15T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-15T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-15T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/popular-brands-third-party-citations/",
+      "contentFile": "insights/_social/linkedin/posts/popular-brands-third-party-citations.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-15T01:00:00.178Z",
+      "updatedAt": "2026-12-15T01:00:00.178Z",
+      "series": "v2-stock"
     }
   ]
 }

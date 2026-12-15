@@ -145,6 +145,7 @@
 - [引用予測](https://readiness.coaretail.com/insights/predicting-answer-engine-cite-share/): Insights Column（2026-12-10）
 - [検索とAI流入](https://readiness.coaretail.com/insights/search-referrals-fall-ai-visits-still-small/): Insights Column（2026-12-11）
 - [AIモード予約](https://readiness.coaretail.com/insights/ai-mode-restaurant-booking-japan/): Insights Column（2026-12-14）
+- [ブランド偏り](https://readiness.coaretail.com/insights/popular-brands-third-party-citations/): Insights Column（2026-12-15）
 
 - [Methodology](https://readiness.coaretail.com/methodology.html): 評価手法
 - [ARI Diagnosis](https://readiness.coaretail.com/report/): 約3分診断

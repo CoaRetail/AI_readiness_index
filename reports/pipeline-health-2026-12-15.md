@@ -1,25 +1,21 @@
 # Pipeline Health — 2026-12-15
 
-> Reconciliation run: 2026-12-14T20:12:10.685Z
+> Reconciliation run: 2026-12-15T01:00:00.000Z
 
 ## TODAY
 
-slug: ai-mode-restaurant-booking-japan
+slug: popular-brands-third-party-citations
 
 ## WEB
 scheduled: 10:00
 published: true
-productionVerified: true
+productionVerified: false
 
 ## BUFFER
-linkedin: queued
-facebook: queued
-x: queued
+linkedin: scheduled
+facebook: scheduled
+x: scheduled
 
 ## PIPELINE
-status: COMPLETE
-verify: ok (1 attempts)
-buffer actions:
-- linkedin: queued
-- facebook: queued
-- x: queued
+status: RECOVERING
+publish: popular-brands-third-party-citations

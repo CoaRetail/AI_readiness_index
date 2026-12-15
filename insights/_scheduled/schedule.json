@@ -4147,7 +4147,7 @@
     {
       "slug": "popular-brands-third-party-citations",
       "publishAt": "2026-12-15T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "AIはよく知られたブランドを、他人のページを根拠に勧める",
       "cardSummary": "arXiv 2611.07614は人気ブランド1.4–2.8倍、36.2%言及が第三者ページのみ。Babel42自社調査で推薦の15%のみ自社引用。LIVE-GEOはChatGPT Top-1が順序で73.8–93.8%。",
       "llmsLabel": "ブランド偏り",
@@ -4183,10 +4183,13 @@
       "scheduledPublishAt": "2026-12-15T10:00:00+09:00",
       "slotDate": "2026-12-15",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261215-DAILY-001",
       "activatedAt": "2026-11-20T02:00:00.000Z",
-      "heroReadyAt": "2026-11-20T01:29:01.733Z"
+      "heroReadyAt": "2026-11-20T01:29:01.733Z",
+      "publishAttemptedAt": "2026-12-15T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-15T01:00:00.000Z"
     },
     {
       "slug": "ai-citations-change-daily-and-seasonally",
