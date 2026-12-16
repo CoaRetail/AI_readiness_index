@@ -4198,7 +4198,7 @@
     {
       "slug": "ai-citations-change-daily-and-seasonally",
       "publishAt": "2026-12-16T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "AIの引用は毎日、そして季節ごとに入れ替わる",
       "cardSummary": "Ahrefs自社データで37,500引用を20日追跡、翌日半分消える。PageSpeed Mattersで6–11か月後に残るのは25.9%（2,585ページ）。グラッドキューブ・CiteCurrent・Hasmord報道で補強。",
       "llmsLabel": "引用の変動",
@@ -4234,10 +4234,13 @@
       "scheduledPublishAt": "2026-12-16T10:00:00+09:00",
       "slotDate": "2026-12-16",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261216-DAILY-001",
       "activatedAt": "2026-11-20T02:00:00.000Z",
-      "heroReadyAt": "2026-11-20T01:30:23.986Z"
+      "heroReadyAt": "2026-11-20T01:30:23.986Z",
+      "publishAttemptedAt": "2026-12-16T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-16T01:00:00.000Z"
     },
     {
       "slug": "ai-impact-invisible-web-analytics",

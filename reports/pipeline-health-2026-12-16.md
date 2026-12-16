@@ -1,25 +1,21 @@
 # Pipeline Health — 2026-12-16
 
-> Reconciliation run: 2026-12-15T20:04:19.556Z
+> Reconciliation run: 2026-12-16T01:00:00.000Z
 
 ## TODAY
 
-slug: search-referrals-fall-ai-visits-still-small
+slug: ai-citations-change-daily-and-seasonally
 
 ## WEB
 scheduled: 10:00
 published: true
-productionVerified: true
+productionVerified: false
 
 ## BUFFER
-linkedin: queued
-facebook: queued
-x: queued
+linkedin: scheduled
+facebook: scheduled
+x: scheduled
 
 ## PIPELINE
-status: COMPLETE
-verify: ok (1 attempts)
-buffer actions:
-- linkedin: queued
-- facebook: queued
-- x: queued
+status: RECOVERING
+publish: ai-citations-change-daily-and-seasonally
