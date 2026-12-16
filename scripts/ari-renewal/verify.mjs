@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync,existsSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { cleanResources,textOnly } from './shared.mjs';
+import { cleanResources,textOnly,classify,resolveInsightCover } from './shared.mjs';
 
 const preview = process.argv.includes('--preview');
 const folder = preview ? 'dist' : 'public_build';
@@ -20,10 +20,36 @@ if(!preview){
   const source=readFileSync('insights/index.html','utf8');
   assert.deepEqual(new Set(links),new Set([...source.matchAll(/data-insight-slug="([^"]+)"/g)].map(m=>m[1])));
 }
+const assetsRoot=resolve(folder,'assets');
+const coverStats={articleCover:0,categoryFallback:0,genericFallback:0};
+function assertBuiltImageAsset(assetPath){
+  if(assetPath.startsWith('/assets/ari-hub/'))assert(existsSync(resolve(folder,'.'+assetPath)),assetPath);
+  else if(/^\/assets\/insights\/[a-z0-9-]+\/cover\.webp$/.test(assetPath))assert(existsSync(resolve(folder,'.'+assetPath)),assetPath);
+  else assert.fail('Unexpected insight image asset: '+assetPath);
+}
+const listMeta=Object.fromEntries([...list.matchAll(/<a\b[^>]*\bdata-insight-slug="([a-z0-9-]+)"[^>]*>[\s\S]*?<\/a>/g)].map(m=>{
+  const slug=m[1];
+  const title=textOnly(m[0].match(/<h3>([\s\S]*?)<\/h3>/)?.[1]);
+  return [slug,{title,topic:classify(slug,title)}];
+}));
 const targets={};
 for(const slug of links){
   const file='insights/'+slug+'/index.html',page=out(file);
   assert(page.includes('class="insight-hero ar-photo"'),'Missing visual: '+slug);
+  assert.match(page,/property="og:image"[^>]+hero\.webp/,slug+' og:image');
+  assert.match(page,/name="twitter:image"[^>]+hero\.webp/,slug+' twitter:image');
+  const heroBlock=page.match(/<figure class="insight-hero ar-photo">[\s\S]*?<\/figure>/)?.[0]||'';
+  assert(!heroBlock.includes('/hero.webp'),slug+' web hero must not use hero.webp');
+  const img=heroBlock.match(/<img [^>]*>/)?.[0]||'';
+  const src=img.match(/src="([^"]+)"/)?.[1];
+  const sourceType=img.match(/data-cover-source="([^"]+)"/)?.[1];
+  assert(src&&sourceType,slug+' cover metadata');
+  const topic=listMeta[slug]?.topic||classify(slug,textOnly(page.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]));
+  const expected=resolveInsightCover(slug,topic,assetsRoot);
+  assert.equal(src,expected.src,slug+' cover src');
+  assert.equal(sourceType,expected.sourceType,slug+' cover source');
+  coverStats[expected.sourceType==='article-cover'?'articleCover':expected.sourceType==='category-fallback'?'categoryFallback':'genericFallback']++;
+  assertBuiltImageAsset(src);
   assert.equal((page.match(/data-ari-implementation/g)||[]).length,1,slug);
   assert(page.indexOf('data-ari-implementation')<page.indexOf('<section class="related-insights">'));
   const call=page.match(/<aside data-ari-implementation[\s\S]*?<\/aside>/)[0];
@@ -48,7 +74,7 @@ for(const file of hubShell){
   assert(body.includes('id="hub-nav"')&&body.includes('© Coa Retail G.K.'),file);
   assert.equal((body.match(/<h1\b/g)||[]).length,1,file);
   if(preview)assert(body.includes('noindex')&&!body.includes('/assets/ga4.js')&&!body.includes('data-public-check-form'));
-  for(const [,asset] of body.matchAll(/(?:src|href|srcset)="(\/assets\/ari-hub\/[^"]+)"/g))assert(existsSync(resolve(folder,'.'+asset)),asset);
+  for(const [,asset] of body.matchAll(/(?:src|href|srcset)="(\/assets\/(?:ari-hub\/[^"]+|insights\/[a-z0-9-]+\/cover\.webp))"/g))assertBuiltImageAsset(asset);
 }
 for(const file of hubFooter){
   if(!existsSync(resolve(folder,file)))continue;
@@ -56,4 +82,4 @@ for(const file of hubFooter){
   assert(body.includes('id="hub-nav"')&&body.includes('© Coa Retail G.K.')&&!/<footer class="(?:research|site)-footer">/.test(body)&&!/<footer class="footer">/.test(body),file);
   assert(body.includes('ari-hub/hub.css'),file);
 }
-console.log('PASS', {folder, articles:links.length,topics:topics.size,targets});
+console.log('PASS', {folder, articles:links.length,topics:topics.size,targets,coverStats});

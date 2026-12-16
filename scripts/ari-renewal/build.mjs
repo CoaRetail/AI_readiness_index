@@ -2,11 +2,12 @@
 import {readFileSync,writeFileSync,existsSync,mkdirSync,cpSync,readdirSync} from 'node:fs';
 import {dirname,resolve,join} from 'node:path';
 import assert from 'node:assert/strict';
-import {live,root,cleanResources,icons,fill,textOnly,abis,practice,header,footer,topics,classify,cover} from './shared.mjs';
+import {live,root,cleanResources,icons,fill,textOnly,abis,practice,header,footer,topics,classify,resolveInsightCover,photoImg} from './shared.mjs';
 
 const preview=process.argv[2]==='--preview';
 const src=resolve(preview ? process.argv[3] : 'public_build');
 const dest=resolve(preview?'dist':'public_build');
+const assetsRoot=join(src,'assets');
 const read=path=>readFileSync(join(src,path),'utf8');
 const template=file=>readFileSync(new URL(file,import.meta.url),'utf8');
 const home=read('index.html'), archive=read('insights/index.html'), news=read('news/index.html');
@@ -26,7 +27,7 @@ for(const [block,slug] of archive.matchAll(/<a\b[^>]*\bdata-insight-slug="([a-z0
   assert(body && html.includes('rel="canonical"') && !/name="robots"[^>]*noindex/i.test(html),'Check publication status: '+slug);
   const topic=classify(slug,title);
   const length=textOnly(body.split('<section class="related-insights">')[0]).replace(/\s+/g,'').length;
-  items.push({file,html,href,date,title,topic,slug,minutes:Math.max(1,Math.ceil(length/500)),art:cover(slug,topic)});
+  items.push({file,html,href,date,title,topic,slug,minutes:Math.max(1,Math.ceil(length/500)),visual:resolveInsightCover(slug,topic,assetsRoot)});
 }
 assert(items.length>=3 && items.length===(archive.match(/data-insight-slug="/g)||[]).length && new Set(items.map(c=>c.slug)).size===items.length,'Insights index changed — check card markup');
 items.sort((a,b)=>b.date.localeCompare(a.date));
@@ -96,11 +97,11 @@ function listHtml(dir=''){
   }
   return out;
 }
-function photo(key){return '<img alt="" loading="lazy" decoding="async" width="832" height="466" src="'+root+key+'.webp">'}
+function hubPhoto(key){return '<img alt="" loading="lazy" decoding="async" width="832" height="466" src="'+root+key+'.webp">'}
 function card(item,index) {
-  const {date,title,href,topic,minutes,art,slug}=item;
+  const {date,title,href,topic,minutes,visual,slug}=item;
   return `<a class="ar-story" href="${href}" data-topic="${topic}" data-insight-slug="${slug}">
-  ${index<3?'<div class="ar-thumbnail">'+photo(art).replace('loading="lazy"','loading="eager"')+'</div>':''}
+  ${index<3?'<div class="ar-thumbnail">'+photoImg(visual,{eager:true})+'</div>':''}
   <div class="ar-storyline"><span class="ar-storymeta"><b>${topic}</b><time datetime="${date}">${date.replaceAll('-','.')}</time></span>
   <h3>${title}</h3></div>
   <span class="ar-length">${icons.time}約${minutes}分</span>
@@ -115,7 +116,7 @@ const newsList=[...news.matchAll(/<time datetime="([0-9-]+)">[^<]+<\/time>[\s\S]
 assert(newsList,'News format changed');
 const top=fill(template('home.html'),{
   ...icons,latest:items.slice(0,3).map(card).join(''),check,news:newsList,
-  stills:['discovery-small','recommendation-small','action-small'].map(photo).join(''),
+  stills:['discovery-small','recommendation-small','action-small'].map(hubPhoto).join(''),
   official:abis('ABIS公式サイトを見る','','implementation','ar-btn ar-ink'),
   options:abis('<span>Foundation<small>店舗情報をAIに公開する</small></span>','/ja/download','implementation','ar-option')+
     abis('<span>Sandbox<small>依頼と実行結果の照合を検証する</small></span>','/sandbox/v3/','implementation','ar-option')
@@ -137,14 +138,14 @@ const listing=`<main id="main" class="ar-page ar-wrap ar-index">
 </main>`;
 changes.set('insights/index.html',shell(archive,'Insights',listing));
 for(const item of items){
-  const {html,topic,minutes,file,art}=item;
+  const {html,topic,minutes,file,visual}=item;
   let page=adapt(html,'Insights');
   page=page.replace(/(<figure class="insight-hero"[^>]*>\s*<img [^>]*>\s*<\/figure>)\s*\1/g,"$1");
   const marker='<section class="related-insights">';
   assert(page.includes(marker),'Check related articles '+file);
   page=page.replace(marker,()=>practice(topic)+marker)
     .replace('<span class="article-tag">Column</span>',`<span class="article-tag">${topic}</span>　約${minutes}分`)
-    .replace(/<figure class="insight-hero"[^>]*>[\s\S]*?<\/figure>/,()=>'<figure class="insight-hero ar-photo">'+photo(art).replace('loading="lazy"','loading="eager"')+'</figure>')
+    .replace(/<figure class="insight-hero"[^>]*>[\s\S]*?<\/figure>/,()=>'<figure class="insight-hero ar-photo">'+photoImg(visual,{eager:true})+'</figure>')
     .replace('← Insights 一覧に戻る','Insights 一覧に戻る');
   let n=0;
   const toc=[];
