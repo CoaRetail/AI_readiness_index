@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T20:04:23.524Z",
+  "updatedAt": "2026-12-16T01:00:38.302Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "search-referrals-fall-ai-visits-still-small",
+    "slug": "ai-citations-change-daily-and-seasonally",
     "stage": "buffer_queued",
-    "at": "2026-12-15T20:04:23.524Z"
+    "at": "2026-12-16T01:00:38.302Z"
   }
 }

@@ -4240,7 +4240,9 @@
       "heroReadyAt": "2026-11-20T01:30:23.986Z",
       "publishAttemptedAt": "2026-12-16T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-16T01:00:00.000Z"
+      "publishedAt": "2026-12-16T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-16T01:00:34.775Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "ai-impact-invisible-web-analytics",

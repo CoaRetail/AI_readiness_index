@@ -1707,13 +1707,13 @@
       "linkedinPublishAt": "2026-12-16T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-citations-change-daily-and-seasonally/",
       "contentFile": "insights/_social/linkedin/posts/ai-citations-change-daily-and-seasonally.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b21e2b48e9c89beb3a5c396",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-16T01:00:00.315Z",
-      "updatedAt": "2026-12-16T01:00:00.315Z",
+      "updatedAt": "2026-12-16T01:00:38.301Z",
       "series": "v2-stock"
     }
   ]
