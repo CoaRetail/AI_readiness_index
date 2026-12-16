@@ -600,8 +600,10 @@ const SITE_FOOTER_LINKS = [
   { href: "/insights/", label: "Insights" },
   { href: "/methodology.html", label: "Methodology" },
   { href: "/dental.html", label: "Benchmarks" },
-  { href: "/report/", label: "診断レポート" },
-  { href: "https://www.coaretail.com", label: "Coa Retail", external: true },
+  { href: "/report/", label: "Company Report" },
+  { href: "/services/", label: "Services" },
+  { href: "/improve.html", label: "Advisory" },
+  { href: "https://abis.coaretail.com/", label: "ABIS", external: true },
 ];
 
 function CtaBtn({ onClick, variant = "ink", children }) {
@@ -931,7 +933,12 @@ function LandingPage({ onStart }) {
           <button type="button" onClick={() => setLegal("terms")}>利用規約</button>
           <button type="button" onClick={() => setLegal("privacy")}>プライバシーポリシー</button>
         </div>
-        <div style={{ fontSize: 12, color: "#8a93a6" }}>© 2026 合同会社コア・リテール（Coa Retail G.K.） All rights reserved.</div>
+        <div style={{ fontSize: 12, color: "#8a93a6", display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
+          <a href="https://www.coaretail.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#8a93a6", textDecoration: "none" }}>© Coa Retail G.K.</a>
+          <a href="/research/#principles" style={{ color: "#8a93a6", textDecoration: "none" }}>Principles</a>
+          <a href="/research/#citation" style={{ color: "#8a93a6", textDecoration: "none" }}>Citation Policy</a>
+          <a href="/research/#faq" style={{ color: "#8a93a6", textDecoration: "none" }}>FAQ</a>
+        </div>
       </footer>
       <LegalModal doc={legal} onClose={() => setLegal(null)} />
     </div>

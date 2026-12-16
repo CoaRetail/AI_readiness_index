@@ -1,0 +1,114 @@
+<main id="main" class="ar-page">
+  <section class="ar-film" aria-labelledby="hero-title" data-cinema>
+    <div class="ar-screens" aria-hidden="true">
+      <div class="ar-frame is-visible">
+        <picture><source media="(max-width: 680px)" srcset="/assets/ari-hub/discovery-small.webp"><img width="1962" height="801" fetchpriority="high" alt="" src="/assets/ari-hub/discovery.webp"></picture>
+        <svg class="ar-lights" viewBox="0 0 1962 801" preserveAspectRatio="xMidYMid slice" fill="none">
+          <path pathLength="100" d="M1047 694Q1276 333 1597 440"/>
+          <path pathLength="100" d="M1518 387 Q1756 228 1965 205"/>
+          <path pathLength="100" d="M924 486 Q995 415 1086 517 T1210 405"/>
+          <path pathLength="100" d="M1303 572Q1433 465 1720 551"/>
+          <circle cx="1047" cy="694" r="5"/><circle cx="1209" cy="405" r="3"/><circle cx="1597" cy="440" r="3"/><circle cx="1380" cy="440" r="2.6"/><circle cx="924" cy="486" r="2.6"/>
+        </svg>
+      </div>
+      <div class="ar-frame">
+        <picture><source media="(max-width: 680px)" srcset="/assets/ari-hub/recommendation-small.webp"><img width="1962" height="801" fetchpriority="low" alt="" src="/assets/ari-hub/recommendation.webp"></picture>
+      </div>
+      <div class="ar-frame">
+        <picture><source media="(max-width: 680px)" srcset="/assets/ari-hub/action-small.webp"><img width="1962" height="801" fetchpriority="low" alt="" src="/assets/ari-hub/action.webp"></picture>
+      </div>
+    </div>
+    <div class="ar-wrap ar-stage">
+      <div class="ar-copy">
+        <p class="ar-overline"><i></i>Agent Readiness Index™</p>
+        <h1 id="hero-title">AIに見つかり、<br>選ばれる企業へ。</h1>
+        <p class="ar-deck">AIは、あなたの会社をどう理解し、誰に推薦するのか。<br>発見から予約・購入まで、企業の準備度を研究します。</p>
+        <div class="ar-actions">
+          <a class="ar-btn ar-solid" href="#company-check" data-funnel-cta data-cta-id="hero_check" data-placement="homepage_hero" data-cta-type="CHECK">{{search}}<span><span class="ar-long">自社サイトを</span>無料チェック</span></a>
+          <a class="ar-btn ar-clear" href="#framework">{{book}}評価基準を見る</a>
+        </div>
+      </div>
+      <div class="ar-transport" aria-label="背景の切り替え" role="group">
+        <button type="button" class="ar-play" aria-label="背景を一時停止">{{pause}}{{play}}</button>
+        <div class="ar-tracks">
+          <button aria-label="発見・東京の街並み" aria-pressed="true"><i></i></button>
+          <button aria-label="推薦・スマートグラス" aria-pressed="false"><i></i></button>
+          <button aria-label="行動・レストランの席" aria-pressed="false"><i></i></button>
+        </div>
+        <span class="ar-chapter">Discovery</span>
+      </div>
+      <a href="#latest" class="ar-scroll" aria-label="最新記事へ">Scroll<i></i></a>
+    </div>
+  </section>
+
+  <section class="ar-wrap ar-section ar-latest" id="latest">
+    <div class="ar-row">
+      <div class="ar-section-title"><h2>Latest Insights</h2><span>最新の考察</span></div>
+      <a class="ar-link" href="/insights/">{{grid}}記事一覧を見る</a>
+    </div>
+    <div class="ar-grid">{{latest}}</div>
+  </section>
+
+  <section class="ar-tint" id="company-check" data-public-check>
+    <div class="ar-wrap ar-section ar-two">
+      <div><p class="ar-kicker">Free Check</p><h2>あなたの会社は、<br>AIからどう見えている？</h2></div>
+      <div class="ar-check"><p>公式サイトの公開情報から、AIが事業内容やサービスを読み取る手がかりを簡易チェックします。</p>
+        {{check}}
+      </div>
+    </div>
+  </section>
+
+  <section class="ar-wrap ar-section" id="framework">
+    <div class="ar-two" id="about">
+      <div><p class="ar-kicker">Framework</p><h2>Agent Readinessとは</h2></div>
+      <div><p>AIが企業を見つけ、他の候補と比較し、利用者の希望に沿った行動につなげられるか。その準備状況を3段階で捉えるのが、Agent ReadinessのDRAモデルです。</p></div>
+    </div>
+    <div class="ar-dra" data-dra>
+      <div class="ar-choices" aria-label="評価する段階">
+        <button aria-expanded="true" aria-controls="dra-discovery"><b>Discovery</b><span>発見・理解</span>{{plus}}</button>
+        <div id="dra-discovery"><p>「駅の近くで、夜も営業しているお店は？」</p>店舗の所在地や営業時間、提供するサービスをAIが正しく特定できるかを確認します。</div>
+        <button aria-expanded="false" aria-controls="dra-recommendation"><b>Recommendation</b><span>比較・推薦</span>{{plus}}</button>
+        <div id="dra-recommendation"><p>「この中で、静かに話せるのはどのお店？」</p>席の種類や利用条件、価格など、AIが利用者の希望と照らし合わせて推薦できる情報を確認します。</div>
+        <button aria-expanded="false" aria-controls="dra-action"><b>Action</b><span>行動・実行</span>{{plus}}</button>
+        <div id="dra-action"><p>「では、今夜19時に2名で予約して」</p>空席情報や予約方法、利用者の承認、予約内容を最後に確かめる手段まで、行動の流れを確認します。</div>
+      </div>
+      <div class="ar-dra-art" aria-hidden="true">{{stills}}</div>
+    </div>
+    <a class="ar-link" href="/framework/">{{book}}Frameworkの詳細を読む</a>
+  </section>
+
+  <section class="ar-tint" id="research-hub">
+    <div class="ar-wrap ar-section" id="publications">
+      <div class="ar-two">
+        <div><p class="ar-kicker">Research Hub</p><h2>研究と調査資料</h2></div>
+        <p>ChatGPT、Claude、Gemini、Perplexity、Grokの5つのAIに、同じ100問を尋ねました。評価基準のもとになった調査と、その手法を公開しています。</p>
+      </div>
+      <nav class="ar-resources" aria-label="研究資料">
+        <a href="/research/">{{research}}<span>Research<small>独自調査の結果</small></span></a>
+        <a href="/methodology.html">{{method}}<span>Methodology<small>設問と調査の手法</small></span></a>
+        <a href="/evidence/">{{database}}<span>Evidence<small>研究の根拠と検証資料</small></span></a>
+        <a href="/whitepaper/">{{book}}<span>Whitepaper<small>ホワイトペーパー</small></span></a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="ar-wrap ar-section ar-two ar-assess" id="index">
+    <div id="framework-vs-index"><p class="ar-kicker">Assessment</p><h2>自社の課題と、<br>改善の優先順位を知る。</h2></div>
+    <div>
+      <p>Agent Readiness Index™（ARI）は、DRAモデルに基づく100点満点の評価指標です。Company Reportでは、自社がどこで候補から外れやすいか、どの情報を先に整えるべきかを確認できます。</p>
+      <div class="ar-actions"><a class="ar-btn ar-ink" href="/report/" data-funnel-cta data-cta-id="home_report" data-cta-type="REPORT" data-placement="assessment">{{report}}診断レポートを見る</a><a class="ar-link" href="/services/">料金と支援内容を見る</a></div>
+    </div>
+  </section>
+  <section class="ar-wrap" id="implementation">
+    <div class="ar-implementation">
+      <div><p class="ar-kicker">Implementation</p><h2>評価から、実装へ。</h2>
+      <p>AIが正しい店舗情報を参照できるようにするには、どこから始めればよいのでしょうか。コア・リテールが開発するABISでは、無料のWordPressプラグインで店舗情報をAIに公開できます。</p>
+      {{official}}</div>
+      <div class="ar-options">{{options}}</div>
+    </div>
+  </section>
+  <section class="ar-wrap ar-section ar-news">
+    <div class="ar-row"><div class="ar-section-title"><h2>News</h2><span>お知らせ</span></div><a href="/news/" class="ar-link">{{grid}}ニュース一覧</a></div>
+    {{news}}
+  </section>
+</main>

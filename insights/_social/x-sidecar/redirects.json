@@ -921,6 +921,894 @@
       "date": "2026-10-20",
       "slot": "18:00",
       "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261021c",
+      "destination": "https://readiness.coaretail.com/insights/geo-social-citation-authority/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261021_0800",
+      "article_slug": "geo-social-citation-authority",
+      "date": "2026-10-21",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261021d",
+      "destination": "https://readiness.coaretail.com/insights/cloudflare-ai-traffic-search-agent-training/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261021_1500",
+      "article_slug": "cloudflare-ai-traffic-search-agent-training",
+      "date": "2026-10-21",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261021e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261021_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-10-21",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261022c",
+      "destination": "https://readiness.coaretail.com/insights/cloudflare-pay-per-use/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261022_0800",
+      "article_slug": "cloudflare-pay-per-use",
+      "date": "2026-10-22",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261022d",
+      "destination": "https://readiness.coaretail.com/insights/recommendation-logic/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261022_1500",
+      "article_slug": "recommendation-logic",
+      "date": "2026-10-22",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261022e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261022_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-10-22",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261023c",
+      "destination": "https://readiness.coaretail.com/insights/execution-readiness/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261023_0800",
+      "article_slug": "execution-readiness",
+      "date": "2026-10-23",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261023d",
+      "destination": "https://readiness.coaretail.com/insights/readiness-baseline/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261023_1500",
+      "article_slug": "readiness-baseline",
+      "date": "2026-10-23",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261023e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261023_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-10-23",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261024c",
+      "destination": "https://readiness.coaretail.com/insights/mcp-business-api/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261024_0800",
+      "article_slug": "mcp-business-api",
+      "date": "2026-10-24",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261024d",
+      "destination": "https://readiness.coaretail.com/insights/wrong/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261024_1500",
+      "article_slug": "wrong",
+      "date": "2026-10-24",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261024e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261024_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-10-24",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261025c",
+      "destination": "https://readiness.coaretail.com/insights/agent-handoff/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261025_0800",
+      "article_slug": "agent-handoff",
+      "date": "2026-10-25",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261025d",
+      "destination": "https://readiness.coaretail.com/insights/policy-clarity/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261025_1500",
+      "article_slug": "policy-clarity",
+      "date": "2026-10-25",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261025e",
+      "destination": "https://readiness.coaretail.com/insights/trust/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261025_1800",
+      "article_slug": "trust",
+      "date": "2026-10-25",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261026c",
+      "destination": "https://readiness.coaretail.com/insights/content-ops-ai/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261026_0800",
+      "article_slug": "content-ops-ai",
+      "date": "2026-10-26",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261026d",
+      "destination": "https://readiness.coaretail.com/insights/purchase-path-design/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261026_1500",
+      "article_slug": "purchase-path-design",
+      "date": "2026-10-26",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261026e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261026_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-10-26",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261027d",
+      "destination": "https://readiness.coaretail.com/insights/availability-signals/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261027_1500",
+      "article_slug": "availability-signals",
+      "date": "2026-10-27",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261027e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261027_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-10-27",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261028d",
+      "destination": "https://readiness.coaretail.com/insights/hiring-readiness/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261028_1500",
+      "article_slug": "hiring-readiness",
+      "date": "2026-10-28",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261028e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261028_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-10-28",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261029d",
+      "destination": "https://readiness.coaretail.com/insights/search-departure-ai/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261029_1500",
+      "article_slug": "search-departure-ai",
+      "date": "2026-10-29",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261029e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261029_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-10-29",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261030d",
+      "destination": "https://readiness.coaretail.com/insights/agent-experience/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261030_1500",
+      "article_slug": "agent-experience",
+      "date": "2026-10-30",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261030e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261030_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-10-30",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261031d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261031_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-10-31",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261031e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261031_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-10-31",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261101c",
+      "destination": "https://readiness.coaretail.com/insights/ai-best-for-product-labels/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261101_0800",
+      "article_slug": "ai-best-for-product-labels",
+      "date": "2026-11-01",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261101d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261101_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-01",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261101e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261101_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-01",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261102d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261102_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-02",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261102e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261102_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-02",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261103d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261103_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-03",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261103e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261103_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-03",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261104d",
+      "destination": "https://readiness.coaretail.com/insights/geo-social-citation-authority/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261104_1500",
+      "article_slug": "geo-social-citation-authority",
+      "date": "2026-11-04",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261104e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261104_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-04",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261105d",
+      "destination": "https://readiness.coaretail.com/insights/recommendation-logic/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261105_1500",
+      "article_slug": "recommendation-logic",
+      "date": "2026-11-05",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261105e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261105_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-05",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261106d",
+      "destination": "https://readiness.coaretail.com/insights/readiness-baseline/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261106_1500",
+      "article_slug": "readiness-baseline",
+      "date": "2026-11-06",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261106e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261106_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-06",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261107d",
+      "destination": "https://readiness.coaretail.com/insights/wrong/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261107_1500",
+      "article_slug": "wrong",
+      "date": "2026-11-07",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261107e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261107_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-07",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261108d",
+      "destination": "https://readiness.coaretail.com/insights/agent-handoff/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261108_1500",
+      "article_slug": "agent-handoff",
+      "date": "2026-11-08",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261108e",
+      "destination": "https://readiness.coaretail.com/insights/trust/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261108_1800",
+      "article_slug": "trust",
+      "date": "2026-11-08",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261109d",
+      "destination": "https://readiness.coaretail.com/insights/content-ops-ai/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261109_1500",
+      "article_slug": "content-ops-ai",
+      "date": "2026-11-09",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261109e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261109_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-09",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261110d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261110_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-10",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261110e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261110_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-10",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261111d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261111_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-11",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261111e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261111_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-11",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261112d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261112_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-12",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261112e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261112_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-12",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261113d",
+      "destination": "https://readiness.coaretail.com/insights/agent-experience/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261113_1500",
+      "article_slug": "agent-experience",
+      "date": "2026-11-13",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261113e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261113_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-13",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261114d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261114_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-14",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261114e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261114_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-14",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261115d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261115_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-15",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261115e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261115_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-15",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261116d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261116_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-16",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261116e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261116_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-16",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261117d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261117_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-17",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261117e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261117_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-17",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261118d",
+      "destination": "https://readiness.coaretail.com/insights/geo-social-citation-authority/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261118_1500",
+      "article_slug": "geo-social-citation-authority",
+      "date": "2026-11-18",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261118e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261118_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-18",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261119d",
+      "destination": "https://readiness.coaretail.com/insights/recommendation-logic/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261119_1500",
+      "article_slug": "recommendation-logic",
+      "date": "2026-11-19",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261119e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261119_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-19",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261120d",
+      "destination": "https://readiness.coaretail.com/insights/readiness-baseline/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261120_1500",
+      "article_slug": "readiness-baseline",
+      "date": "2026-11-20",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261120e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261120_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-20",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261121d",
+      "destination": "https://readiness.coaretail.com/insights/wrong/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261121_1500",
+      "article_slug": "wrong",
+      "date": "2026-11-21",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261121e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261121_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-21",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261122d",
+      "destination": "https://readiness.coaretail.com/insights/agent-handoff/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261122_1500",
+      "article_slug": "agent-handoff",
+      "date": "2026-11-22",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261122e",
+      "destination": "https://readiness.coaretail.com/insights/trust/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261122_1800",
+      "article_slug": "trust",
+      "date": "2026-11-22",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261123d",
+      "destination": "https://readiness.coaretail.com/insights/content-ops-ai/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261123_1500",
+      "article_slug": "content-ops-ai",
+      "date": "2026-11-23",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261123e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261123_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-23",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261124d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261124_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-24",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261124e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261124_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-24",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261125d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261125_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-25",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261125e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261125_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-25",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261126d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261126_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-26",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261126e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261126_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-26",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261127d",
+      "destination": "https://readiness.coaretail.com/insights/agent-experience/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261127_1500",
+      "article_slug": "agent-experience",
+      "date": "2026-11-27",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261127e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261127_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-27",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261128d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261128_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-28",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261128e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261128_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-28",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261129d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261129_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-29",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261129e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261129_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-29",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261130d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261130_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-11-30",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261130e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261130_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-11-30",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261203a",
+      "destination": "https://readiness.coaretail.com/insights/merchant-ucp-agentic-performance-api/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261203_0600",
+      "article_slug": "merchant-ucp-agentic-performance-api",
+      "date": "2026-12-03",
+      "slot": "06:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261203b",
+      "destination": "https://readiness.coaretail.com/insights/ai-mode-global-ads-product-links/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261203_0700",
+      "article_slug": "ai-mode-global-ads-product-links",
+      "date": "2026-12-03",
+      "slot": "07:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261203c",
+      "destination": "https://readiness.coaretail.com/insights/cloudflare-openai-chatgpt-index/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261203_0800",
+      "article_slug": "cloudflare-openai-chatgpt-index",
+      "date": "2026-12-03",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261203d",
+      "destination": "https://readiness.coaretail.com/insights/geo-social-citation-authority/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261203_1500",
+      "article_slug": "geo-social-citation-authority",
+      "date": "2026-12-03",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261203e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261203_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-12-03",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204a",
+      "destination": "https://readiness.coaretail.com/insights/industry-ai-citation-source-mix/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_0600",
+      "article_slug": "industry-ai-citation-source-mix",
+      "date": "2026-12-04",
+      "slot": "06:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204b",
+      "destination": "https://readiness.coaretail.com/insights/shopping-agents-fail-before-payment/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_0700",
+      "article_slug": "shopping-agents-fail-before-payment",
+      "date": "2026-12-04",
+      "slot": "07:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204c",
+      "destination": "https://readiness.coaretail.com/insights/deepseek-authority-tiers/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_0800",
+      "article_slug": "deepseek-authority-tiers",
+      "date": "2026-12-04",
+      "slot": "08:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204d",
+      "destination": "https://readiness.coaretail.com/insights/readiness-baseline/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_1500",
+      "article_slug": "readiness-baseline",
+      "date": "2026-12-04",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261204e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261204_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-12-04",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261205d",
+      "destination": "https://readiness.coaretail.com/insights/recommendation-logic/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261205_1500",
+      "article_slug": "recommendation-logic",
+      "date": "2026-12-05",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261205e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261205_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-12-05",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261206d",
+      "destination": "https://readiness.coaretail.com/insights/agent-handoff/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261206_1500",
+      "article_slug": "agent-handoff",
+      "date": "2026-12-06",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261206e",
+      "destination": "https://readiness.coaretail.com/insights/wrong/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261206_1800",
+      "article_slug": "wrong",
+      "date": "2026-12-06",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261207d",
+      "destination": "https://readiness.coaretail.com/insights/content-ops-ai/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261207_1500",
+      "article_slug": "content-ops-ai",
+      "date": "2026-12-07",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261207e",
+      "destination": "https://readiness.coaretail.com/insights/trust/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261207_1800",
+      "article_slug": "trust",
+      "date": "2026-12-07",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261208e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261208_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-12-08",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261209d",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261209_1500",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-12-09",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261209e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261209_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-12-09",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261210e",
+      "destination": "https://readiness.coaretail.com/insights/gsc-ai-impressions-how-to-read/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261210_1800",
+      "article_slug": "gsc-ai-impressions-how-to-read",
+      "date": "2026-12-10",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261213e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261213_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-12-13",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261214e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261214_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-12-14",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
     }
   ]
 }

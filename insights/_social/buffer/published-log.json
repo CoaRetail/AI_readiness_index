@@ -1439,7 +1439,1033 @@
       "publishAt": "2026-10-20T12:00:00+09:00",
       "dueAtUtc": "2026-10-20T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-10-21T01:00:00.000Z",
+      "slug": "court-record-on-clicks",
+      "channel": "linkedin",
+      "bufferUpdateId": "6ad80eb3d894396f66bc3e1a",
+      "publishAt": "2026-10-21T11:30:00+09:00",
+      "dueAtUtc": "2026-10-21T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-21T01:00:00.000Z",
+      "slug": "court-record-on-clicks",
+      "channel": "facebook",
+      "bufferUpdateId": "6ad80eb3aff466fe09f55566",
+      "publishAt": "2026-10-21T11:45:00+09:00",
+      "dueAtUtc": "2026-10-21T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-21T01:00:00.000Z",
+      "slug": "court-record-on-clicks",
+      "channel": "x",
+      "bufferUpdateId": "6ad80eb4db7d8198213b1db6",
+      "publishAt": "2026-10-21T12:00:00+09:00",
+      "dueAtUtc": "2026-10-21T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-22T01:00:00.000Z",
+      "slug": "ai-crawler-discovery-paths",
+      "channel": "linkedin",
+      "bufferUpdateId": "6ad96032282deeeeb2c1bda3",
+      "publishAt": "2026-10-22T11:30:00+09:00",
+      "dueAtUtc": "2026-10-22T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-22T01:00:00.000Z",
+      "slug": "ai-crawler-discovery-paths",
+      "channel": "facebook",
+      "bufferUpdateId": "6ad960321093844846d53d06",
+      "publishAt": "2026-10-22T11:45:00+09:00",
+      "dueAtUtc": "2026-10-22T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-22T01:00:00.000Z",
+      "slug": "ai-crawler-discovery-paths",
+      "channel": "x",
+      "bufferUpdateId": "6ad96033b086d40f5728d797",
+      "publishAt": "2026-10-22T12:00:00+09:00",
+      "dueAtUtc": "2026-10-22T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-23T01:00:00.000Z",
+      "slug": "security-patch-week-ai-trust",
+      "channel": "linkedin",
+      "bufferUpdateId": "6adab1b3d447d56a646d178d",
+      "publishAt": "2026-10-23T11:30:00+09:00",
+      "dueAtUtc": "2026-10-23T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-23T01:00:00.000Z",
+      "slug": "security-patch-week-ai-trust",
+      "channel": "facebook",
+      "bufferUpdateId": "6adab1b49ef33e7811ae9740",
+      "publishAt": "2026-10-23T11:45:00+09:00",
+      "dueAtUtc": "2026-10-23T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-23T01:00:00.000Z",
+      "slug": "security-patch-week-ai-trust",
+      "channel": "x",
+      "bufferUpdateId": "6adab1b58d2197cb2a0b14d6",
+      "publishAt": "2026-10-23T12:00:00+09:00",
+      "dueAtUtc": "2026-10-23T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-26T01:00:00.000Z",
+      "slug": "barcelona-ai-features-on-seo",
+      "channel": "linkedin",
+      "bufferUpdateId": "6adea635e4be8a4d86d6d446",
+      "publishAt": "2026-10-26T11:30:00+09:00",
+      "dueAtUtc": "2026-10-26T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-26T01:00:00.000Z",
+      "slug": "barcelona-ai-features-on-seo",
+      "channel": "facebook",
+      "bufferUpdateId": "6adea635bd33ce99c39e160c",
+      "publishAt": "2026-10-26T11:45:00+09:00",
+      "dueAtUtc": "2026-10-26T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-26T01:00:00.000Z",
+      "slug": "barcelona-ai-features-on-seo",
+      "channel": "x",
+      "bufferUpdateId": "6adea6360b5343d070ff38b3",
+      "publishAt": "2026-10-26T12:00:00+09:00",
+      "dueAtUtc": "2026-10-26T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-27T01:00:00.000Z",
+      "slug": "preferred-source-counts-and-ai-include",
+      "channel": "linkedin",
+      "bufferUpdateId": "6adff7b2f266a5f7e107f33b",
+      "publishAt": "2026-10-27T11:30:00+09:00",
+      "dueAtUtc": "2026-10-27T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-27T01:00:00.000Z",
+      "slug": "preferred-source-counts-and-ai-include",
+      "channel": "facebook",
+      "bufferUpdateId": "6adff7b34a3f2ecb1bb0631d",
+      "publishAt": "2026-10-27T11:45:00+09:00",
+      "dueAtUtc": "2026-10-27T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-27T01:00:00.000Z",
+      "slug": "preferred-source-counts-and-ai-include",
+      "channel": "x",
+      "bufferUpdateId": "6adff7b4588892178143c296",
+      "publishAt": "2026-10-27T12:00:00+09:00",
+      "dueAtUtc": "2026-10-27T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-28T01:00:00.000Z",
+      "slug": "ai-best-for-product-labels",
+      "channel": "linkedin",
+      "bufferUpdateId": "6ae14933ed0a3f2cb414db4f",
+      "publishAt": "2026-10-28T11:30:00+09:00",
+      "dueAtUtc": "2026-10-28T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-28T01:00:00.000Z",
+      "slug": "ai-best-for-product-labels",
+      "channel": "facebook",
+      "bufferUpdateId": "6ae14934f6d6782c599fc227",
+      "publishAt": "2026-10-28T11:45:00+09:00",
+      "dueAtUtc": "2026-10-28T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-28T01:00:00.000Z",
+      "slug": "ai-best-for-product-labels",
+      "channel": "x",
+      "bufferUpdateId": "6ae14934b24fed5fb49363f4",
+      "publishAt": "2026-10-28T12:00:00+09:00",
+      "dueAtUtc": "2026-10-28T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-29T01:00:00.000Z",
+      "slug": "shopify-agentic-holiday-legibility",
+      "channel": "linkedin",
+      "bufferUpdateId": "6ae29ab47a72c9efac0bfdd5",
+      "publishAt": "2026-10-29T11:30:00+09:00",
+      "dueAtUtc": "2026-10-29T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-29T01:00:00.000Z",
+      "slug": "shopify-agentic-holiday-legibility",
+      "channel": "facebook",
+      "bufferUpdateId": "6ae29ab57d94db46db28bd58",
+      "publishAt": "2026-10-29T11:45:00+09:00",
+      "dueAtUtc": "2026-10-29T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-29T01:00:00.000Z",
+      "slug": "shopify-agentic-holiday-legibility",
+      "channel": "x",
+      "bufferUpdateId": "6ae29ab57d94db46db28bdc7",
+      "publishAt": "2026-10-29T12:00:00+09:00",
+      "dueAtUtc": "2026-10-29T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-30T01:00:00.000Z",
+      "slug": "business-panel-ai-overview-study",
+      "channel": "linkedin",
+      "bufferUpdateId": "6ae3ec34a83a7fb63c883c3b",
+      "publishAt": "2026-10-30T11:30:00+09:00",
+      "dueAtUtc": "2026-10-30T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-30T01:00:00.000Z",
+      "slug": "business-panel-ai-overview-study",
+      "channel": "facebook",
+      "bufferUpdateId": "6ae3ec34ba1ca51fd3e9e48e",
+      "publishAt": "2026-10-30T11:45:00+09:00",
+      "dueAtUtc": "2026-10-30T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-10-30T01:00:00.000Z",
+      "slug": "business-panel-ai-overview-study",
+      "channel": "x",
+      "bufferUpdateId": "6ae3ec3556e01b97637bd39d",
+      "publishAt": "2026-10-30T12:00:00+09:00",
+      "dueAtUtc": "2026-10-30T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-02T01:00:00.000Z",
+      "slug": "chatgpt-ads-measurement-so-far",
+      "channel": "linkedin",
+      "bufferUpdateId": "6ae7e0b2902c3fb1dec891b4",
+      "publishAt": "2026-11-02T11:30:00+09:00",
+      "dueAtUtc": "2026-11-02T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-02T01:00:00.000Z",
+      "slug": "chatgpt-ads-measurement-so-far",
+      "channel": "facebook",
+      "bufferUpdateId": "6ae7e0b2902c3fb1dec891e8",
+      "publishAt": "2026-11-02T11:45:00+09:00",
+      "dueAtUtc": "2026-11-02T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-02T01:00:00.000Z",
+      "slug": "chatgpt-ads-measurement-so-far",
+      "channel": "x",
+      "bufferUpdateId": "6ae7e0b32da2578c18905295",
+      "publishAt": "2026-11-02T12:00:00+09:00",
+      "dueAtUtc": "2026-11-02T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-04T01:00:00.000Z",
+      "slug": "chatgpt-as-direct",
+      "channel": "linkedin",
+      "bufferUpdateId": "6aea83b3ff887f055cdd8ef0",
+      "publishAt": "2026-11-04T11:30:00+09:00",
+      "dueAtUtc": "2026-11-04T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-04T01:00:00.000Z",
+      "slug": "chatgpt-as-direct",
+      "channel": "facebook",
+      "bufferUpdateId": "6aea83b4ff887f055cdd8f7f",
+      "publishAt": "2026-11-04T11:45:00+09:00",
+      "dueAtUtc": "2026-11-04T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-04T01:00:00.000Z",
+      "slug": "chatgpt-as-direct",
+      "channel": "x",
+      "bufferUpdateId": "6aea83b54c41ba80aa4c3dba",
+      "publishAt": "2026-11-04T12:00:00+09:00",
+      "dueAtUtc": "2026-11-04T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-05T01:00:00.000Z",
+      "slug": "chatgpt-primary-cites",
+      "channel": "linkedin",
+      "bufferUpdateId": "6aebd534f283c8dd45aefe68",
+      "publishAt": "2026-11-05T11:30:00+09:00",
+      "dueAtUtc": "2026-11-05T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-05T01:00:00.000Z",
+      "slug": "chatgpt-primary-cites",
+      "channel": "facebook",
+      "bufferUpdateId": "6aebd535e95790cd46ab5c30",
+      "publishAt": "2026-11-05T11:45:00+09:00",
+      "dueAtUtc": "2026-11-05T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-05T01:00:00.000Z",
+      "slug": "chatgpt-primary-cites",
+      "channel": "x",
+      "bufferUpdateId": "6aebd536bc551efdea34cd14",
+      "publishAt": "2026-11-05T12:00:00+09:00",
+      "dueAtUtc": "2026-11-05T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-06T01:00:00.000Z",
+      "slug": "bing-topics-portfolio",
+      "channel": "linkedin",
+      "bufferUpdateId": "6aed26b4c1e74b84e5ba1318",
+      "publishAt": "2026-11-06T11:30:00+09:00",
+      "dueAtUtc": "2026-11-06T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-06T01:00:00.000Z",
+      "slug": "bing-topics-portfolio",
+      "channel": "facebook",
+      "bufferUpdateId": "6aed26b5c1e74b84e5ba137e",
+      "publishAt": "2026-11-06T11:45:00+09:00",
+      "dueAtUtc": "2026-11-06T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-06T01:00:00.000Z",
+      "slug": "bing-topics-portfolio",
+      "channel": "x",
+      "bufferUpdateId": "6aed26b607f945cca93154c6",
+      "publishAt": "2026-11-06T12:00:00+09:00",
+      "dueAtUtc": "2026-11-06T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-09T01:00:00.000Z",
+      "slug": "gpt6-intelligent-ui",
+      "channel": "linkedin",
+      "bufferUpdateId": "6af11b33229bf05dafe57a48",
+      "publishAt": "2026-11-09T11:30:00+09:00",
+      "dueAtUtc": "2026-11-09T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-09T01:00:00.000Z",
+      "slug": "gpt6-intelligent-ui",
+      "channel": "facebook",
+      "bufferUpdateId": "6af11b35004e4879a7eeb02f",
+      "publishAt": "2026-11-09T11:45:00+09:00",
+      "dueAtUtc": "2026-11-09T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-09T01:00:00.000Z",
+      "slug": "gpt6-intelligent-ui",
+      "channel": "x",
+      "bufferUpdateId": "6af11b35229bf05dafe57bf1",
+      "publishAt": "2026-11-09T12:00:00+09:00",
+      "dueAtUtc": "2026-11-09T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-10T01:00:00.000Z",
+      "slug": "chatgpt-seller-rank",
+      "channel": "linkedin",
+      "bufferUpdateId": "6af26cb205af22d726f92a1e",
+      "publishAt": "2026-11-10T11:30:00+09:00",
+      "dueAtUtc": "2026-11-10T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-10T01:00:00.000Z",
+      "slug": "chatgpt-seller-rank",
+      "channel": "facebook",
+      "bufferUpdateId": "6af26cb3223aa16048dd55da",
+      "publishAt": "2026-11-10T11:45:00+09:00",
+      "dueAtUtc": "2026-11-10T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-10T01:00:00.000Z",
+      "slug": "chatgpt-seller-rank",
+      "channel": "x",
+      "bufferUpdateId": "6af26cb426f9e6aeead5c487",
+      "publishAt": "2026-11-10T12:00:00+09:00",
+      "dueAtUtc": "2026-11-10T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-11T01:00:00.000Z",
+      "slug": "cited-or-remembered",
+      "channel": "linkedin",
+      "bufferUpdateId": "6af3be340b5acab5862669eb",
+      "publishAt": "2026-11-11T11:30:00+09:00",
+      "dueAtUtc": "2026-11-11T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-11T01:00:00.000Z",
+      "slug": "cited-or-remembered",
+      "channel": "facebook",
+      "bufferUpdateId": "6af3be356a689e197d1579d8",
+      "publishAt": "2026-11-11T11:45:00+09:00",
+      "dueAtUtc": "2026-11-11T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-11T01:00:00.000Z",
+      "slug": "cited-or-remembered",
+      "channel": "x",
+      "bufferUpdateId": "6af3be365e53322cd570eb13",
+      "publishAt": "2026-11-11T12:00:00+09:00",
+      "dueAtUtc": "2026-11-11T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-12T01:00:00.000Z",
+      "slug": "openai-businesses-chatgpt",
+      "channel": "linkedin",
+      "bufferUpdateId": "6af50fb4cb4c7286fd047398",
+      "publishAt": "2026-11-12T11:30:00+09:00",
+      "dueAtUtc": "2026-11-12T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-12T01:00:00.000Z",
+      "slug": "openai-businesses-chatgpt",
+      "channel": "facebook",
+      "bufferUpdateId": "6af50fb43d8c751bfd05cc27",
+      "publishAt": "2026-11-12T11:45:00+09:00",
+      "dueAtUtc": "2026-11-12T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-12T01:00:00.000Z",
+      "slug": "openai-businesses-chatgpt",
+      "channel": "x",
+      "bufferUpdateId": "6af50fb5bc9f3773a1af74de",
+      "publishAt": "2026-11-12T12:00:00+09:00",
+      "dueAtUtc": "2026-11-12T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-13T01:00:00.000Z",
+      "slug": "google-official-link-slot",
+      "channel": "linkedin",
+      "bufferUpdateId": "6af661335ec1c9d5be4f091f",
+      "publishAt": "2026-11-13T11:30:00+09:00",
+      "dueAtUtc": "2026-11-13T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-13T01:00:00.000Z",
+      "slug": "google-official-link-slot",
+      "channel": "facebook",
+      "bufferUpdateId": "6af66134fb90ccefdd0e01dd",
+      "publishAt": "2026-11-13T11:45:00+09:00",
+      "dueAtUtc": "2026-11-13T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-13T01:00:00.000Z",
+      "slug": "google-official-link-slot",
+      "channel": "x",
+      "bufferUpdateId": "6af661345ec1c9d5be4f099a",
+      "publishAt": "2026-11-13T12:00:00+09:00",
+      "dueAtUtc": "2026-11-13T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-16T01:00:00.000Z",
+      "slug": "fabricated-citation-watch",
+      "channel": "linkedin",
+      "bufferUpdateId": "6afa55b260a910801c5c5323",
+      "publishAt": "2026-11-16T11:30:00+09:00",
+      "dueAtUtc": "2026-11-16T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-16T01:00:00.000Z",
+      "slug": "fabricated-citation-watch",
+      "channel": "facebook",
+      "bufferUpdateId": "6afa55b260a910801c5c5380",
+      "publishAt": "2026-11-16T11:45:00+09:00",
+      "dueAtUtc": "2026-11-16T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-16T01:00:00.000Z",
+      "slug": "fabricated-citation-watch",
+      "channel": "x",
+      "bufferUpdateId": "6afa55b3ff465c57dac382fe",
+      "publishAt": "2026-11-16T12:00:00+09:00",
+      "dueAtUtc": "2026-11-16T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-17T01:00:00.000Z",
+      "slug": "anthropic-source-origin-policy",
+      "channel": "linkedin",
+      "bufferUpdateId": "6afba731f83aaca8f39cba6a",
+      "publishAt": "2026-11-17T11:30:00+09:00",
+      "dueAtUtc": "2026-11-17T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-17T01:00:00.000Z",
+      "slug": "anthropic-source-origin-policy",
+      "channel": "facebook",
+      "bufferUpdateId": "6afba7323e42cd001e416f42",
+      "publishAt": "2026-11-17T11:45:00+09:00",
+      "dueAtUtc": "2026-11-17T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-17T01:00:00.000Z",
+      "slug": "anthropic-source-origin-policy",
+      "channel": "x",
+      "bufferUpdateId": "6afba733797935b975d10873",
+      "publishAt": "2026-11-17T12:00:00+09:00",
+      "dueAtUtc": "2026-11-17T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-18T01:00:00.000Z",
+      "slug": "mentioned-is-not-recommended",
+      "channel": "linkedin",
+      "bufferUpdateId": "6afcf8b2bb12698d1588d97f",
+      "publishAt": "2026-11-18T11:30:00+09:00",
+      "dueAtUtc": "2026-11-18T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-18T01:00:00.000Z",
+      "slug": "mentioned-is-not-recommended",
+      "channel": "facebook",
+      "bufferUpdateId": "6afcf8b29f3765f6ab1f9a36",
+      "publishAt": "2026-11-18T11:45:00+09:00",
+      "dueAtUtc": "2026-11-18T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-18T01:00:00.000Z",
+      "slug": "mentioned-is-not-recommended",
+      "channel": "x",
+      "bufferUpdateId": "6afcf8b3ab47737bddb927d8",
+      "publishAt": "2026-11-18T12:00:00+09:00",
+      "dueAtUtc": "2026-11-18T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-19T01:37:11.151Z",
+      "slug": "answers-without-opening-sources",
+      "channel": "linkedin",
+      "bufferUpdateId": "6afe52e746636f319e7b4882",
+      "publishAt": "2026-11-19T11:30:00+09:00",
+      "dueAtUtc": "2026-11-19T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-19T01:37:11.151Z",
+      "slug": "answers-without-opening-sources",
+      "channel": "facebook",
+      "bufferUpdateId": "6afe52e7749099bdc7ff6905",
+      "publishAt": "2026-11-19T11:45:00+09:00",
+      "dueAtUtc": "2026-11-19T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-19T01:37:11.151Z",
+      "slug": "answers-without-opening-sources",
+      "channel": "x",
+      "bufferUpdateId": "6afe52e83802f5b9fc5b1d1b",
+      "publishAt": "2026-11-19T12:00:00+09:00",
+      "dueAtUtc": "2026-11-19T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-20T01:00:00.000Z",
+      "slug": "within-domain-citation-features",
+      "channel": "linkedin",
+      "bufferUpdateId": "6aff9bb34c1afd05dede5444",
+      "publishAt": "2026-11-20T11:30:00+09:00",
+      "dueAtUtc": "2026-11-20T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-20T01:00:00.000Z",
+      "slug": "within-domain-citation-features",
+      "channel": "facebook",
+      "bufferUpdateId": "6aff9bb30f5eda1a57ad4fdc",
+      "publishAt": "2026-11-20T11:45:00+09:00",
+      "dueAtUtc": "2026-11-20T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-20T01:00:00.000Z",
+      "slug": "within-domain-citation-features",
+      "channel": "x",
+      "bufferUpdateId": "6aff9bb50f5eda1a57ad511c",
+      "publishAt": "2026-11-20T12:00:00+09:00",
+      "dueAtUtc": "2026-11-20T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-24T01:00:00.000Z",
+      "slug": "deepseek-authority-tiers",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b04e1b26734c08a269d259b",
+      "publishAt": "2026-11-24T11:30:00+09:00",
+      "dueAtUtc": "2026-11-24T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-24T01:00:00.000Z",
+      "slug": "deepseek-authority-tiers",
+      "channel": "facebook",
+      "bufferUpdateId": "6b04e1b39a4bd32ca3e0d6d6",
+      "publishAt": "2026-11-24T11:45:00+09:00",
+      "dueAtUtc": "2026-11-24T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-24T01:00:00.000Z",
+      "slug": "deepseek-authority-tiers",
+      "channel": "x",
+      "bufferUpdateId": "6b04e1b4db52b449cf126707",
+      "publishAt": "2026-11-24T12:00:00+09:00",
+      "dueAtUtc": "2026-11-24T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-25T01:00:00.000Z",
+      "slug": "ai-referral-volume-and-conversion",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b063335f0b405190acaa894",
+      "publishAt": "2026-11-25T11:30:00+09:00",
+      "dueAtUtc": "2026-11-25T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-25T01:00:00.000Z",
+      "slug": "ai-referral-volume-and-conversion",
+      "channel": "facebook",
+      "bufferUpdateId": "6b063336f0b405190acaa95a",
+      "publishAt": "2026-11-25T11:45:00+09:00",
+      "dueAtUtc": "2026-11-25T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-25T01:00:00.000Z",
+      "slug": "ai-referral-volume-and-conversion",
+      "channel": "x",
+      "bufferUpdateId": "6b063337615ec212af76ee37",
+      "publishAt": "2026-11-25T12:00:00+09:00",
+      "dueAtUtc": "2026-11-25T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-26T01:00:00.000Z",
+      "slug": "how-many-runs-before-ai-visibility",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0784b3b8e2338b85798f37",
+      "publishAt": "2026-11-26T11:30:00+09:00",
+      "dueAtUtc": "2026-11-26T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-26T01:00:00.000Z",
+      "slug": "how-many-runs-before-ai-visibility",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0784b3a791bea1b23f5102",
+      "publishAt": "2026-11-26T11:45:00+09:00",
+      "dueAtUtc": "2026-11-26T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-26T01:00:00.000Z",
+      "slug": "how-many-runs-before-ai-visibility",
+      "channel": "x",
+      "bufferUpdateId": "6b0784b4b96dd8d35177f6a9",
+      "publishAt": "2026-11-26T12:00:00+09:00",
+      "dueAtUtc": "2026-11-26T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-27T01:00:00.000Z",
+      "slug": "shopping-agents-fail-before-payment",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b08d633548b6e180d4a49d2",
+      "publishAt": "2026-11-27T11:30:00+09:00",
+      "dueAtUtc": "2026-11-27T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-27T01:00:00.000Z",
+      "slug": "shopping-agents-fail-before-payment",
+      "channel": "facebook",
+      "bufferUpdateId": "6b08d633548b6e180d4a4a69",
+      "publishAt": "2026-11-27T11:45:00+09:00",
+      "dueAtUtc": "2026-11-27T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-27T01:00:00.000Z",
+      "slug": "shopping-agents-fail-before-payment",
+      "channel": "x",
+      "bufferUpdateId": "6b08d63470e2a88e2ce4af16",
+      "publishAt": "2026-11-27T12:00:00+09:00",
+      "dueAtUtc": "2026-11-27T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-30T01:00:00.000Z",
+      "slug": "cloudflare-openai-chatgpt-index",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0ccab3fdca5b48941cdec2",
+      "publishAt": "2026-11-30T11:30:00+09:00",
+      "dueAtUtc": "2026-11-30T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-30T01:00:00.000Z",
+      "slug": "cloudflare-openai-chatgpt-index",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0ccab329c771e720f3a846",
+      "publishAt": "2026-11-30T11:45:00+09:00",
+      "dueAtUtc": "2026-11-30T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-11-30T01:00:00.000Z",
+      "slug": "cloudflare-openai-chatgpt-index",
+      "channel": "x",
+      "bufferUpdateId": "6b0ccab4f3fb62025683195d",
+      "publishAt": "2026-11-30T12:00:00+09:00",
+      "dueAtUtc": "2026-11-30T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-01T01:00:00.000Z",
+      "slug": "ai-mode-global-ads-product-links",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0e1c34ec6227c37e10c9c9",
+      "publishAt": "2026-12-01T11:30:00+09:00",
+      "dueAtUtc": "2026-12-01T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-01T01:00:00.000Z",
+      "slug": "ai-mode-global-ads-product-links",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0e1c36ec6227c37e10cf5c",
+      "publishAt": "2026-12-01T11:45:00+09:00",
+      "dueAtUtc": "2026-12-01T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-01T01:00:00.000Z",
+      "slug": "ai-mode-global-ads-product-links",
+      "channel": "x",
+      "bufferUpdateId": "6b0e1c375bfeac8b3a0b75f3",
+      "publishAt": "2026-12-01T12:00:00+09:00",
+      "dueAtUtc": "2026-12-01T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b0f6db44d8d8b8a734ef65c",
+      "publishAt": "2026-12-02T11:30:00+09:00",
+      "dueAtUtc": "2026-12-02T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "facebook",
+      "bufferUpdateId": "6b0f6db5a547c92df82b094e",
+      "publishAt": "2026-12-02T11:45:00+09:00",
+      "dueAtUtc": "2026-12-02T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-02T01:00:00.000Z",
+      "slug": "merchant-ucp-agentic-performance-api",
+      "channel": "x",
+      "bufferUpdateId": "6b0f6db6667b9591ecf93f3f",
+      "publishAt": "2026-12-02T12:00:00+09:00",
+      "dueAtUtc": "2026-12-02T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b10bf35f2ff418fa897d93f",
+      "publishAt": "2026-12-03T11:30:00+09:00",
+      "dueAtUtc": "2026-12-03T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "facebook",
+      "bufferUpdateId": "6b10bf3729c7a3183cb7cfcd",
+      "publishAt": "2026-12-03T11:45:00+09:00",
+      "dueAtUtc": "2026-12-03T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-03T01:00:00.000Z",
+      "slug": "industry-ai-citation-source-mix",
+      "channel": "x",
+      "bufferUpdateId": "6b10bf386393f7b525c88134",
+      "publishAt": "2026-12-03T12:00:00+09:00",
+      "dueAtUtc": "2026-12-03T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b1210b3714919c4a853dcaf",
+      "publishAt": "2026-12-04T11:30:00+09:00",
+      "dueAtUtc": "2026-12-04T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "facebook",
+      "bufferUpdateId": "6b1210b5a1170022f5a8033a",
+      "publishAt": "2026-12-04T11:45:00+09:00",
+      "dueAtUtc": "2026-12-04T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-04T01:00:00.000Z",
+      "slug": "usage-ai-training-robots-token",
+      "channel": "x",
+      "bufferUpdateId": "6b1210b75d26d3b54cee2ffa",
+      "publishAt": "2026-12-04T12:00:00+09:00",
+      "dueAtUtc": "2026-12-04T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b160534ae5ec0475a827ac6",
+      "publishAt": "2026-12-07T11:30:00+09:00",
+      "dueAtUtc": "2026-12-07T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "facebook",
+      "bufferUpdateId": "6b16053468318216fac217f0",
+      "publishAt": "2026-12-07T11:45:00+09:00",
+      "dueAtUtc": "2026-12-07T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-07T01:00:00.000Z",
+      "slug": "mckinsey-shopping-ai-chat-vs-retailer",
+      "channel": "x",
+      "bufferUpdateId": "6b160535e64ea5ccb4fc17f5",
+      "publishAt": "2026-12-07T12:00:00+09:00",
+      "dueAtUtc": "2026-12-07T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-08T01:00:00.000Z",
+      "slug": "meta-muse-charm-beyond-the-browser",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b1756b5429d6af6aa1696a6",
+      "publishAt": "2026-12-08T11:30:00+09:00",
+      "dueAtUtc": "2026-12-08T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-08T01:00:00.000Z",
+      "slug": "meta-muse-charm-beyond-the-browser",
+      "channel": "facebook",
+      "bufferUpdateId": "6b1756b70fb5237c3f130abd",
+      "publishAt": "2026-12-08T11:45:00+09:00",
+      "dueAtUtc": "2026-12-08T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-08T01:00:00.000Z",
+      "slug": "meta-muse-charm-beyond-the-browser",
+      "channel": "x",
+      "bufferUpdateId": "6b1756b9429d6af6aa169bc1",
+      "publishAt": "2026-12-08T12:00:00+09:00",
+      "dueAtUtc": "2026-12-08T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b18a8362c5eb5bf0d996650",
+      "publishAt": "2026-12-09T11:30:00+09:00",
+      "dueAtUtc": "2026-12-09T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "facebook",
+      "bufferUpdateId": "6b18a837ee4647a4ea40eec9",
+      "publishAt": "2026-12-09T11:45:00+09:00",
+      "dueAtUtc": "2026-12-09T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-09T01:00:00.000Z",
+      "slug": "apple-watch-ai-agent-wrist-approval",
+      "channel": "x",
+      "bufferUpdateId": "6b18a839ee4647a4ea40f755",
+      "publishAt": "2026-12-09T12:00:00+09:00",
+      "dueAtUtc": "2026-12-09T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T15:22:08.153Z",
+      "slug": "predicting-answer-engine-cite-share",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b2009bfa92651ca445244bc",
+      "publishAt": "2026-12-15T01:00:00+09:00",
+      "dueAtUtc": "2026-12-14T16:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T15:22:08.153Z",
+      "slug": "predicting-answer-engine-cite-share",
+      "channel": "facebook",
+      "bufferUpdateId": "6b2009c01bacbf95aed4be71",
+      "publishAt": "2026-12-15T01:00:00+09:00",
+      "dueAtUtc": "2026-12-14T16:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T15:22:08.153Z",
+      "slug": "predicting-answer-engine-cite-share",
+      "channel": "x",
+      "bufferUpdateId": "6b2009c17183951da0d5db42",
+      "publishAt": "2026-12-15T01:15:00+09:00",
+      "dueAtUtc": "2026-12-14T16:15:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T20:12:10.685Z",
+      "slug": "ai-mode-restaurant-booking-japan",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b204d9dd8d1226e4bdbe28a",
+      "publishAt": "2026-12-15T05:45:00+09:00",
+      "dueAtUtc": "2026-12-14T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T20:12:10.685Z",
+      "slug": "ai-mode-restaurant-booking-japan",
+      "channel": "facebook",
+      "bufferUpdateId": "6b204d9ed8d1226e4bdbe2ed",
+      "publishAt": "2026-12-15T05:45:00+09:00",
+      "dueAtUtc": "2026-12-14T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-14T20:12:10.685Z",
+      "slug": "ai-mode-restaurant-booking-japan",
+      "channel": "x",
+      "bufferUpdateId": "6b204d9eb27f954c3b07b3f6",
+      "publishAt": "2026-12-15T06:00:00+09:00",
+      "dueAtUtc": "2026-12-14T21:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T01:00:00.000Z",
+      "slug": "popular-brands-third-party-citations",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b209133ac21d036a8cba9dc",
+      "publishAt": "2026-12-15T11:30:00+09:00",
+      "dueAtUtc": "2026-12-15T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T01:00:00.000Z",
+      "slug": "popular-brands-third-party-citations",
+      "channel": "facebook",
+      "bufferUpdateId": "6b209135cc963722843e85aa",
+      "publishAt": "2026-12-15T11:45:00+09:00",
+      "dueAtUtc": "2026-12-15T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T01:00:00.000Z",
+      "slug": "popular-brands-third-party-citations",
+      "channel": "x",
+      "bufferUpdateId": "6b2091368f61f5c2da437785",
+      "publishAt": "2026-12-15T12:00:00+09:00",
+      "dueAtUtc": "2026-12-15T03:00:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T20:04:19.556Z",
+      "slug": "search-referrals-fall-ai-visits-still-small",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b219d454a64895771ec6865",
+      "publishAt": "2026-12-16T05:45:00+09:00",
+      "dueAtUtc": "2026-12-15T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T20:04:19.556Z",
+      "slug": "search-referrals-fall-ai-visits-still-small",
+      "channel": "facebook",
+      "bufferUpdateId": "6b219d45c91e8ca82242bfcf",
+      "publishAt": "2026-12-16T05:45:00+09:00",
+      "dueAtUtc": "2026-12-15T20:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-15T20:04:19.556Z",
+      "slug": "search-referrals-fall-ai-visits-still-small",
+      "channel": "x",
+      "bufferUpdateId": "6b219d47c91e8ca82242bfdd",
+      "publishAt": "2026-12-16T06:00:00+09:00",
+      "dueAtUtc": "2026-12-15T21:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-10-20T01:00:35.680Z"
+  "updatedAt": "2026-12-15T20:04:23.520Z"
 }
