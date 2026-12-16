@@ -48,6 +48,8 @@ for(const slug of links){
   const expected=resolveInsightCover(slug,topic,assetsRoot);
   assert.equal(src,expected.src,slug+' cover src');
   assert.equal(sourceType,expected.sourceType,slug+' cover source');
+  assert.equal(Number(img.match(/width="(\d+)"/)?.[1]),expected.width,slug+' width');
+  assert.equal(Number(img.match(/height="(\d+)"/)?.[1]),expected.height,slug+' height');
   coverStats[expected.sourceType==='article-cover'?'articleCover':expected.sourceType==='category-fallback'?'categoryFallback':'genericFallback']++;
   assertBuiltImageAsset(src);
   assert.equal((page.match(/data-ari-implementation/g)||[]).length,1,slug);

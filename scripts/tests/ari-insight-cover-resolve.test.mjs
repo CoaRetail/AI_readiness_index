@@ -14,6 +14,7 @@ import {
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const hubSample = path.join(repoRoot, 'scripts/ari-renewal/assets/discovery-small.webp');
+const hero1672 = path.join(repoRoot, 'assets/insights/ai-citations-change-daily-and-seasonally/hero.webp');
 
 function tempAssets() {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-cover-'));
@@ -30,7 +31,7 @@ function writeWebp(dir, name, bytes) {
 test('TEST 01 cover.webp present → article-cover', () => {
   const { assetsRoot } = tempAssets();
   const slug = 'fixture-article-cover';
-  writeWebp(path.join(assetsRoot, 'insights', slug), 'cover.webp', fs.readFileSync(hubSample));
+  writeWebp(path.join(assetsRoot, 'insights', slug), 'cover.webp', fs.readFileSync(hero1672));
   const visual = resolveInsightCover(slug, 'AI Search', assetsRoot);
   assert.equal(visual.sourceType, 'article-cover');
   assert.equal(visual.src, `/assets/insights/${slug}/cover.webp`);
@@ -58,7 +59,7 @@ test('TEST 04 cover and hero coexist → web uses cover path only', () => {
   const { assetsRoot } = tempAssets();
   const slug = 'dual-asset-fixture';
   const dir = path.join(assetsRoot, 'insights', slug);
-  const bytes = fs.readFileSync(hubSample);
+  const bytes = fs.readFileSync(hero1672);
   writeWebp(dir, 'cover.webp', bytes);
   writeWebp(dir, 'hero.webp', bytes);
   const visual = resolveInsightCover(slug, 'Research', assetsRoot);
