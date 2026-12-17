@@ -4247,7 +4247,7 @@
     {
       "slug": "ai-impact-invisible-web-analytics",
       "publishAt": "2026-12-17T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "AIの影響はアクセス解析に残らない",
       "cardSummary": "Google Refererドキュメント（2026-11-12）はドメインのみ・AIモード未記載。Scrunchプレスで完結型40.8%・訪問増の約91%が参照元なし。BingのAI回答オフとAPI指名分類は代理指標。",
       "llmsLabel": "計測の死角",
@@ -4283,10 +4283,13 @@
       "scheduledPublishAt": "2026-12-17T10:00:00+09:00",
       "slotDate": "2026-12-17",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261217-DAILY-001",
       "activatedAt": "2026-11-20T02:00:00.000Z",
-      "heroReadyAt": "2026-11-20T01:31:48.085Z"
+      "heroReadyAt": "2026-11-20T01:31:48.085Z",
+      "publishAttemptedAt": "2026-12-17T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-17T01:00:00.000Z"
     },
     {
       "slug": "google-gen-ai-citation-stages-controls",

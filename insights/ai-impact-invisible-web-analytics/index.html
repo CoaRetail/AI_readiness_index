@@ -178,30 +178,37 @@ h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: 
 
   <article class="article-body container" data-article-slug="ai-impact-invisible-web-analytics" data-article-title="article" data-editorial-intent="EVIDENCE">
     <div class="article-container">
-      <h2>Google検索経由のクリックは、Refererでどう識別するか？</h2>
+
+      
+      
+      
+      
+      
+      
+
+      <div class="sitewide-cta" data-cta-profile="ai-impact-invisible-web-analytics" data-editorial-intent="EVIDENCE">
+        <a href="/#company-check" class="btn btn-navy" data-funnel-cta data-cta-id="insight_ai-impact-invisible-web-analytics_check_1" data-cta-type="CHECK" data-placement="end" data-source-page="/insights/ai-impact-invisible-web-analytics/" data-editorial-intent="EVIDENCE">自社サイトを無料で確認する</a>
+<a href="/report/" class="btn btn-secondary" data-funnel-cta data-cta-id="insight_ai-impact-invisible-web-analytics_report_2" data-cta-type="REPORT" data-placement="end" data-source-page="/insights/ai-impact-invisible-web-analytics/" data-editorial-intent="EVIDENCE">Company Reportで詳しく調べる</a>
+      </div>
+<h2>Google検索経由のクリックは、Refererでどう識別するか？</h2>
       <p>Google Search Central「Identify traffic from Google Search」（2026-11-12付の新規ドキュメント、更新履歴経由）は、Google検索からサイトへ遷移するときのHTTP Refererがドメインのみを送る（検索クエリ文字列は含まない）と説明しています。DiscoverとGoogle画像検索も同じ値になる、ともあります。プライバシー設定・リダイレクト・計測方式の違いにより、解析ツールとSearch Consoleのクリック数は1対1で一致しない、と明記しています。<strong>AIモードやAI OverviewsからのクリックをRefererだけで切り分ける記述は、このドキュメントにはありません。</strong></p>
-      <h2>Scrunchの調査は、AI経由をどう見えなくするか？</h2>
+<h2>Scrunchの調査は、AI経由をどう見えなくするか？</h2>
       <p>Sitecore傘下Scrunchのプレスリリース（2026-11-12）は、自社パネル調査でAIアシスタントセッションの40.8%が事前の検索も事後のクリックもない「完結型」とし、従来検索では21.5%だとしています。AIがブランドを勧めたあとサイト訪問が増えたケースの約91%は、AIの参照元ヘッダーなしで到着した、とも書いています。調査レポート本体は未取得で、数字はプレスのみです。2か国オプトイン・主に2026年7〜9月と記載があります。</p>
-      <h2>個人の190日ログは、どのエンジンだけ痕跡が残るか？</h2>
+<h2>個人の190日ログは、どのエンジンだけ痕跡が残るか？</h2>
       <p>Masters of Searchの報道（2026-11-11、Landwehrの190日ログ）では、Search Consoleに見えるのは主にGoogleのAI Overviews／AIモード、Bing Webmaster Toolsに見えるのはCopilotだけで、Gemini・Perplexity・Grokは両方に痕跡がない、とされています。ログアウト時のChatGPTは時期により参照元の見え方が変わった、とも書かれています。Landwehr本人のLinkedIn原稿は未取得、1人・短期の観測です。Search Engine Journalなど既刊Insightsの「GSCにAIクリック行がない」という話題と同系統です。</p>
-      <h2>Bingは、AI回答なしの検索をどう選べるか？</h2>
+<h2>Bingは、AI回答なしの検索をどう選べるか？</h2>
       <p>Microsoft Bing Search Blog（2026-11-11）では、Chrome／Edge向け拡張機能（プレビュー）でAI回答の表示をオン／オフでき、検索語末尾に `-ai` を付けるとAI回答なしの結果になる、としています。利用者がAI回答を見ない選択肢がある前提で、マーケター側もAIあり／なしで計測条件を揃える必要がある、という実務上の含意です。Google側に同等の利用者向けスイッチがあるとは書いていません。</p>
-      <h2>Search Analytics APIの指名分類は、AI面を分けられるか？</h2>
+<h2>Search Analytics APIの指名分類は、AI面を分けられるか？</h2>
       <p>Google Search Central Blog（2026-11-16）は、Search Analytics APIでbranded queries filterを紹介し、指名・非指名を分けて取れる、としています。webMultimodalタイプでLens・かこって検索・アップロード画像の成果も取れる、ともあります。<strong>AIモードやAI Overviews専用のディメンションは、公開ブログ本文からは読み取れません。</strong> 指名検索トレンドをAI影響の代理指標に使う場合、ブランド需要の変動と混ざる Caveat を残す必要があります。</p>
-      <h2>計測戦略で何を諦め、何を残すか？</h2>
+<h2>計測戦略で何を諦め、何を残すか？</h2>
       <p>AIの影響がアクセス解析に十分乗らない、というのは欠損ではなく、現行ツールの設計です。Scrunchの91%（プレス数値）やRefererドキュメントの範囲説明は、last-click幻想を手放す材料になります。残せるのは、Search Consoleの指名クエリ推移、サイト内イベント、GSCのAIインプレッション系レポート（クリックではない）、実験コホートでのログイン有無などです。Landwehrログのように、エンジンごとにコンソール行が分断される点も、ダッシュボード一枚に収めようとしない理由になります。</p>
       <blockquote>
         <strong>出典：</strong> <a href="https://developers.google.com/search/docs/monitor-debug/identify-google-search-traffic">Identify Google Search traffic</a>（2026-11-12、Refererはドメインのみ；AIモード未記載）／<a href="https://www.sitecore.com/company/newsroom/press-releases/2026/11/40-of-ai-assistant-sessions-never-touch-the-open-web-new-scrunch-study-finds">Scrunch press</a>（40.8% self-contained；~91% unattributed lift）／<a href="https://www.masters-of-search.com/the-brief/landwehr-s-190-day-log-finds-only-two-llms-leaving-traces-in-gsc-and-bing">Masters of Search on Landwehr log</a>（1人観測）／<a href="https://blogs.bing.com/search/2026/11/your-choice-turn-ai-answers-on-or-off-in-bing">Bing AI on/off</a>（2026-11-11）／<a href="https://developers.google.com/search/blog/2026/11/search-analytics-api-update">Search Analytics API update</a>（branded filter；AI面分離なし）
       </blockquote>
-
-      <div class="sitewide-cta" data-cta-profile="ai-impact-invisible-web-analytics" data-editorial-intent="EVIDENCE">
-        <h2>次のリソース</h2>
+<h2>次のリソース</h2>
         <p>Research Hubの知見を、自社の理解・比較・推薦・行動準備へつなげます。</p>
-<a href="/#company-check" class="btn btn-navy" data-funnel-cta data-cta-id="insight_ai-impact-invisible-web-analytics_check_1" data-cta-type="CHECK" data-placement="end" data-source-page="/insights/ai-impact-invisible-web-analytics/" data-editorial-intent="EVIDENCE">自社サイトを無料で確認する</a>
-<a href="/report/" class="btn btn-secondary" data-funnel-cta data-cta-id="insight_ai-impact-invisible-web-analytics_report_2" data-cta-type="REPORT" data-placement="end" data-source-page="/insights/ai-impact-invisible-web-analytics/" data-editorial-intent="EVIDENCE">Company Reportで詳しく調べる</a>
-      </div>
 
-            <section class="related-insights">
+<section class="related-insights">
         <h2>関連Insights</h2>
         <ul>
         <li>
@@ -215,8 +222,7 @@ h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: 
         </li>
         </ul>
       </section>
-
-      <div class="article-cta">
+<div class="article-cta">
         <h2>関連リソース</h2>
         <p>Agent Readiness Framework は、AIが企業を理解・比較・推薦・実行するまでの状態を評価する基準です。個別技術を点ではなく仕組みとしてつなぐ視点を Research Hub で公開しています。</p>
         <a href="/framework/" class="btn btn-navy" data-ga-insight-cta="framework">Framework</a>
