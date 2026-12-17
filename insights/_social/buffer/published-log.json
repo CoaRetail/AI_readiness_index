@@ -2492,7 +2492,34 @@
       "publishAt": "2026-12-16T12:00:00+09:00",
       "dueAtUtc": "2026-12-16T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-17T01:00:00.000Z",
+      "slug": "ai-impact-invisible-web-analytics",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b23343355ab2eb5f030c229",
+      "publishAt": "2026-12-17T11:30:00+09:00",
+      "dueAtUtc": "2026-12-17T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-17T01:00:00.000Z",
+      "slug": "ai-impact-invisible-web-analytics",
+      "channel": "facebook",
+      "bufferUpdateId": "6b2334345124c03760f3350c",
+      "publishAt": "2026-12-17T11:45:00+09:00",
+      "dueAtUtc": "2026-12-17T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-17T01:00:00.000Z",
+      "slug": "ai-impact-invisible-web-analytics",
+      "channel": "x",
+      "bufferUpdateId": "6b23343555ab2eb5f030c346",
+      "publishAt": "2026-12-17T12:00:00+09:00",
+      "dueAtUtc": "2026-12-17T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-16T01:00:38.298Z"
+  "updatedAt": "2026-12-17T01:00:38.141Z"
 }

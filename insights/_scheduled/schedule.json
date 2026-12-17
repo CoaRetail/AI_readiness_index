@@ -4289,7 +4289,9 @@
       "heroReadyAt": "2026-11-20T01:31:48.085Z",
       "publishAttemptedAt": "2026-12-17T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-17T01:00:00.000Z"
+      "publishedAt": "2026-12-17T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-17T01:00:34.404Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "google-gen-ai-citation-stages-controls",

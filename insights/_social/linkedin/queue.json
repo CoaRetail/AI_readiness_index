@@ -1724,13 +1724,13 @@
       "linkedinPublishAt": "2026-12-17T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-impact-invisible-web-analytics/",
       "contentFile": "insights/_social/linkedin/posts/ai-impact-invisible-web-analytics.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b23343355ab2eb5f030c229",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-17T01:00:00.513Z",
-      "updatedAt": "2026-12-17T01:00:00.513Z",
+      "updatedAt": "2026-12-17T01:00:38.143Z",
       "series": "v2-stock"
     }
   ]
