@@ -1809,6 +1809,22 @@
       "date": "2026-12-14",
       "slot": "18:00",
       "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261217d",
+      "destination": "https://readiness.coaretail.com/insights/geo-social-citation-authority/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261217_1500",
+      "article_slug": "geo-social-citation-authority",
+      "date": "2026-12-17",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261217e",
+      "destination": "https://readiness.coaretail.com/insights/agent-experience/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261217_1800",
+      "article_slug": "agent-experience",
+      "date": "2026-12-17",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
     }
   ]
 }
