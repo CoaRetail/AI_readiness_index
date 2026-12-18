@@ -178,32 +178,40 @@ h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: 
 
   <article class="article-body container" data-article-slug="google-gen-ai-citation-stages-controls" data-article-title="Google公式が説明する「AIが引用元を選ぶ4段階」と5つの制御">
     <div class="article-container">
-      <h2>Googleは、AI回答の引用元をどの4段階で選ぶか？</h2>
+
+      
+      
+      
+      
+      
+      
+      
+
+      <div class="sitewide-cta" data-cta-profile="google-gen-ai-citation-stages-controls" data-editorial-intent="RESEARCH">
+        <a href="/whitepaper/2026/free/" class="btn btn-navy" data-funnel-cta data-cta-id="insight_google-gen-ai-citation-stages-controls_learn_1" data-cta-type="LEARN" data-placement="end" data-source-page="/insights/google-gen-ai-citation-stages-controls/" data-editorial-intent="RESEARCH">無料ガイドを見る</a>
+<a href="/#company-check" class="btn btn-secondary" data-funnel-cta data-cta-id="insight_google-gen-ai-citation-stages-controls_check_2" data-cta-type="CHECK" data-placement="end" data-source-page="/insights/google-gen-ai-citation-stages-controls/" data-editorial-intent="RESEARCH">自社サイトを無料で確認する</a>
+      </div>
+<h2>Googleは、AI回答の引用元をどの4段階で選ぶか？</h2>
       <p>Google Search Central「Attribution and factuality in Search generative AI features」（最終更新2026-11-24 UTC）は、AI OverviewsとAI Modeがリンクするページの選び方を4段階で説明しています。①Google Searchインデックスのランク付き結果——Web検索のAI Overviewsでは、まずクエリに関連するランク結果を確認し、スニペットをモデルに渡す。Discoverでは利用者の関心に合う新鮮な情報を下敷きにする。②関連検索（query fan-out）——モデルが追加の関連検索をインデックス上で実行し、質問の各部分に対応するページを取る。③グラウンディングと裏付け（corroboration）——見つけたWeb結果で回答を組み立て、支持するページを引用・リンクする。④表示——関連性と品質シグナルとレイアウト・多様な出典のバランスで、インラインアイコン、ソースカード、カルーセルなどの形でリンクを示す。検索ランキングと品質システムと統合されたGeminiモデルが、訓練データだけではなくインデックスの最新情報に基づく、とドキュメントは述べています。掲載前には安全・政策ガードレールと上位Web結果との裏付けチェックが走る、ともあります。</p>
-      <h2>Search Consoleの「生成AI」設定は何を制御するか？</h2>
+<h2>Search Consoleの「生成AI」設定は何を制御するか？</h2>
       <p>「Control how your content is used for generative AI at Google」（2026-11-24 UTC）は、Search Consoleの<strong>Search generative AI control</strong>が、<strong>Google SearchとDiscover上の</strong>生成AI機能（AI Overviews、AI Modeなど）でのグラウンディングやリンク表示を管理し、<strong>モデル訓練には影響しない</strong>、<strong>通常のGoogle検索のランキングや掲載シグナルにも使われない</strong>と明記しています。設定場所はSearch Consoleです。訓練を止めたいだけの場合は別コントロールが必要です。</p>
-      <h2>Google-Extendedは何に効き、検索には効かないか？</h2>
+<h2>Google-Extendedは何に効き、検索には効かないか？</h2>
       <p>同ドキュメントの表では、`Google-Extended`のrobots.txtトークンは、説明どおりの一部の商用生成AI製品・サービスにおける<strong>訓練とグラウンディング</strong>を制限し、<strong>Searchのランキングシグナルではなく、Searchへの掲載も変えない</strong>と書かれています。Searchの生成AI面を止める目的ではなく、Geminiアプリなど非Search製品側の利用境界です。</p>
-      <h2>GoogleOtherは何を止め、検索クロールはどうなるか？</h2>
+<h2>GoogleOtherは何を止め、検索クロールはどうなるか？</h2>
       <p>`GoogleOther`は、Search以外の一回限りの研究開発クロールなど<strong>非Search用途</strong>の汎用クローラーをブロックし、<strong>Searchには影響しない</strong>、とGoogleは書いています。訓練拒否やSearch生成AIオプトアウトの代わりにはなりません。</p>
-      <h2>nosnippet・data-nosnippet・max-snippetはAI面で何をするか？</h2>
+<h2>nosnippet・data-nosnippet・max-snippetはAI面で何をするか？</h2>
       <p>ページレベルの`nosnippet`、`data-nosnippet`、`max-snippet`（HTMLのrobotsメタまたは`X-Robots-Tag`）は、通常の検索結果プレビューに加え、<strong>AI OverviewsとAI Modeでの表示テキスト</strong>を制御します。ドキュメントは、`nosnippet`と`max-snippet`が<strong>AI OverviewsとAI Modeへの直接入力</strong>を防ぐ選択肢にもなる、と述べています。グラウンディングそのものをページ単位で完全オフにする専用トークンではなく、スニペット・抜粋の境界です。12/04予約記事の学習用`__usage_ai-training`トークンやBingのグラウンディング選好とはレイヤーが異なります。</p>
-      <h2>インデックス拒否は生成AI面までどう効くか？</h2>
+<h2>インデックス拒否は生成AI面までどう効くか？</h2>
       <p>Google文書のインデックス拒否ルールは、ページをGoogle検索結果に載せず、<strong>Searchの生成AI機能にも載らない</strong>、と説明されています。完全にSearchから外す最強の手段ですが、引用・流入も失います。有料壁の構造化データと`data-nosnippet`／`max-snippet`の組み合わせで、スニペットだけ許す例も表にあります。</p>
-      <h2>誤帰属や表示の不整合はどう報告するか？</h2>
+<h2>誤帰属や表示の不整合はどう報告するか？</h2>
       <p>Attributionドキュメントは、AI Overview／AI Mode上の<strong>誤った帰属</strong>は検索結果ページの生成AI回答下のFeedbackから送れる、自社ページの文言問題は更新と再クロール、他サイトへの誤クレジットは正規化・DMCAなど状況別、と整理しています。制御を変えても即時反映ではなく、クロールと評価のタイムラグがあります。</p>
       <blockquote>
         <strong>出典：</strong> <a href="https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality">Attribution and factuality</a>（4段階・裏付けチェック・2026-11-24更新）／<a href="https://developers.google.com/search/docs/fundamentals/gen-ai-controls">Control generative AI at Google</a>（5制御の範囲と非範囲・2026-11-24）／Search Consoleの生成AIレポートは「可視性の把握」としてベストプラクティスに言及（同一Attributionページ）
       </blockquote>
-
-      <div class="sitewide-cta" data-cta-profile="google-gen-ai-citation-stages-controls" data-editorial-intent="RESEARCH">
-        <h2>次のリソース</h2>
+<h2>次のリソース</h2>
         <p>Research Hubの知見を、自社の理解・比較・推薦・行動準備へつなげます。</p>
-<a href="/whitepaper/2026/free/" class="btn btn-navy" data-funnel-cta data-cta-id="insight_google-gen-ai-citation-stages-controls_learn_1" data-cta-type="LEARN" data-placement="end" data-source-page="/insights/google-gen-ai-citation-stages-controls/" data-editorial-intent="RESEARCH">無料ガイドを見る</a>
-<a href="/#company-check" class="btn btn-secondary" data-funnel-cta data-cta-id="insight_google-gen-ai-citation-stages-controls_check_2" data-cta-type="CHECK" data-placement="end" data-source-page="/insights/google-gen-ai-citation-stages-controls/" data-editorial-intent="RESEARCH">自社サイトを無料で確認する</a>
-      </div>
 
-            <section class="related-insights">
+<section class="related-insights">
         <h2>関連Insights</h2>
         <ul>
         <li>
@@ -217,8 +225,7 @@ h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: 
         </li>
         </ul>
       </section>
-
-      <div class="article-cta">
+<div class="article-cta">
         <h2>関連リソース</h2>
         <p>Agent Readiness Framework は、AIが企業を理解・比較・推薦・実行するまでの状態を評価する基準です。個別技術を点ではなく仕組みとしてつなぐ視点を Research Hub で公開しています。</p>
         <a href="/framework/" class="btn btn-navy" data-ga-insight-cta="framework">Framework</a>
