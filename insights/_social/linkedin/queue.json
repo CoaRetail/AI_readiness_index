@@ -1741,13 +1741,13 @@
       "linkedinPublishAt": "2026-12-18T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/google-gen-ai-citation-stages-controls/",
       "contentFile": "insights/_social/linkedin/posts/google-gen-ai-citation-stages-controls.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b2485b5fe56bf747cdb4449",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-18T01:00:00.217Z",
-      "updatedAt": "2026-12-18T01:00:00.217Z",
+      "updatedAt": "2026-12-18T01:00:39.687Z",
       "series": "v2-stock"
     }
   ]

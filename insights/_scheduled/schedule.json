@@ -4338,7 +4338,9 @@
       "heroReadyAt": "2026-12-09T15:27:06.327Z",
       "publishAttemptedAt": "2026-12-18T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-18T01:00:00.000Z"
+      "publishedAt": "2026-12-18T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-18T01:00:34.107Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "agents-choose-price-reviews-stock",
