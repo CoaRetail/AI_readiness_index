@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://readiness.coaretail.com/insights/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
@@ -872,6 +872,13 @@
   <url>
     <loc>https://readiness.coaretail.com/insights/google-gen-ai-citation-stages-controls/</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://readiness.coaretail.com/insights/agents-choose-price-reviews-stock/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

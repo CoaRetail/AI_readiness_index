@@ -4345,7 +4345,7 @@
     {
       "slug": "agents-choose-price-reviews-stock",
       "publishAt": "2026-12-21T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "エージェントは価格・レビュー・在庫・返品条件で選ぶ",
       "cardSummary": "Prompting Company 11,307 runs：理由価格43%・レビュー30%・在庫15%。Forter自社Cyber Week 197×・$220対$98（11/30）。CNBCは店舗ブロックを報道。",
       "llmsLabel": "エージェントの選定",
@@ -4381,10 +4381,13 @@
       "scheduledPublishAt": "2026-12-21T10:00:00+09:00",
       "slotDate": "2026-12-21",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261221-DAILY-001",
       "activatedAt": "2026-12-01T02:00:00.000Z",
-      "heroReadyAt": "2026-12-09T15:25:19.898Z"
+      "heroReadyAt": "2026-12-09T15:25:19.898Z",
+      "publishAttemptedAt": "2026-12-21T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-21T01:00:00.000Z"
     },
     {
       "slug": "welcome-verified-agents-readable-entry",

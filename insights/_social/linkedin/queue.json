@@ -1749,6 +1749,23 @@
       "createdAt": "2026-12-18T01:00:00.217Z",
       "updatedAt": "2026-12-18T01:00:39.687Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-agents-choose-price-reviews-stock-2026-12-21",
+      "slug": "agents-choose-price-reviews-stock",
+      "articlePublishAt": "2026-12-21T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-21T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-21T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/agents-choose-price-reviews-stock/",
+      "contentFile": "insights/_social/linkedin/posts/agents-choose-price-reviews-stock.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-21T01:00:00.267Z",
+      "updatedAt": "2026-12-21T01:00:00.267Z",
+      "series": "v2-stock"
     }
   ]
 }
