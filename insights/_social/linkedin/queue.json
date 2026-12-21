@@ -1758,13 +1758,13 @@
       "linkedinPublishAt": "2026-12-21T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/agents-choose-price-reviews-stock/",
       "contentFile": "insights/_social/linkedin/posts/agents-choose-price-reviews-stock.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b287a360a2e7b2b42ac95a6",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-21T01:00:00.267Z",
-      "updatedAt": "2026-12-21T01:00:00.267Z",
+      "updatedAt": "2026-12-21T01:00:41.003Z",
       "series": "v2-stock"
     }
   ]

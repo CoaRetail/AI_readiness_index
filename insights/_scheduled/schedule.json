@@ -4387,7 +4387,9 @@
       "heroReadyAt": "2026-12-09T15:25:19.898Z",
       "publishAttemptedAt": "2026-12-21T01:00:00.000Z",
       "publishAttemptCount": 1,
-      "publishedAt": "2026-12-21T01:00:00.000Z"
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "productionVerifiedAt": "2026-12-21T01:00:35.181Z",
+      "verificationAttemptCount": 2
     },
     {
       "slug": "welcome-verified-agents-readable-entry",
