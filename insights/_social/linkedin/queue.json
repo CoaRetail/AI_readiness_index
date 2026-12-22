@@ -1775,13 +1775,13 @@
       "linkedinPublishAt": "2026-12-22T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/welcome-verified-agents-readable-entry/",
       "contentFile": "insights/_social/linkedin/posts/welcome-verified-agents-readable-entry.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b29cbb4b73269c5660dfa15",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-22T01:00:00.189Z",
-      "updatedAt": "2026-12-22T01:00:00.189Z",
+      "updatedAt": "2026-12-22T01:00:40.861Z",
       "series": "v2-stock"
     }
   ]
