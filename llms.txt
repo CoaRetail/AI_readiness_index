@@ -150,6 +150,7 @@
 - [計測の死角](https://readiness.coaretail.com/insights/ai-impact-invisible-web-analytics/): Insights Column（2026-12-17）
 - [生成AI引用と制御](https://readiness.coaretail.com/insights/google-gen-ai-citation-stages-controls/): Insights Column（2026-12-18）
 - [エージェントの選定](https://readiness.coaretail.com/insights/agents-choose-price-reviews-stock/): Insights Column（2026-12-21）
+- [検証済みエージェント](https://readiness.coaretail.com/insights/welcome-verified-agents-readable-entry/): Insights Column（2026-12-22）
 
 - [Methodology](https://readiness.coaretail.com/methodology.html): 評価手法
 - [ARI Diagnosis](https://readiness.coaretail.com/report/): 約3分診断

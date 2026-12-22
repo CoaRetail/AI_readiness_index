@@ -178,28 +178,34 @@ h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: 
 
   <article class="article-body container" data-article-slug="welcome-verified-agents-readable-entry" data-article-title="エージェントを止めずに迎える——検証と読み取り口">
     <div class="article-container">
-      <h2>なぜGoogle-AgentをWAFで止めると、正規の依頼まで失うか？</h2>
+
+      
+      
+      
+      
+      
+
+      <div class="sitewide-cta" data-cta-profile="welcome-verified-agents-readable-entry" data-editorial-intent="RESEARCH">
+        <a href="/whitepaper/2026/free/" class="btn btn-navy" data-funnel-cta data-cta-id="insight_welcome-verified-agents-readable-entry_learn_1" data-cta-type="LEARN" data-placement="end" data-source-page="/insights/welcome-verified-agents-readable-entry/" data-editorial-intent="RESEARCH">無料ガイドを見る</a>
+<a href="/#company-check" class="btn btn-secondary" data-funnel-cta data-cta-id="insight_welcome-verified-agents-readable-entry_check_2" data-cta-type="CHECK" data-placement="end" data-source-page="/insights/welcome-verified-agents-readable-entry/" data-editorial-intent="RESEARCH">自社サイトを無料で確認する</a>
+      </div>
+<h2>なぜGoogle-AgentをWAFで止めると、正規の依頼まで失うか？</h2>
       <p>Google「Allow Google-Agent traffic」（最終更新2026-11-17 UTC）は、`Google-Agent`が利用者依頼でGoogleインフラからWebを操作する際のUser-Agentであり、<strong>user-triggered-agents.json</strong>のIPレンジとセットで検証すべきだと述べています。実験として<strong>Web Bot Auth</strong>（`Signature-Agent: g=&quot;https://agent.bot.goog&quot;`）でHTTP Message Signatures（RFC 9421）署名付きリクエストもあり、公開鍵は`https://agent.bot.goog/.well-known/http-message-signatures-directory`です。CDN・WAF・ボット対策でこれらを<strong>検証したうえで許可</strong>し、広いデータセンターASNブロックやAIエージェント一括拒否より<strong>優先度の高いAllowルール</strong>を置くべきだ、とトラブルシュート項が列挙しています。CAPTCHAやレート制限、カート・APIまで含む導線も対象です。11/30予約のCloudflare×OpenAIディスカバリー記事がインデックス登録の話なら、本稿は<strong>検証済みエージェントを生かす運用</strong>に焦点を当てます。</p>
-      <h2>Cloudflare Search for Agentsは何を自動で公開するか？</h2>
+<h2>Cloudflare Search for Agentsは何を自動で公開するか？</h2>
       <p>Cloudflareブログ「Introducing Search for Agents」（2026-11-25）は、ゾーンのトグルでAI Searchインスタンスを作り、クロール・インデックスし、<strong>`agent:endpoint`メタ</strong>と<strong>`/.well-known/search`</strong>で検索APIを各HTMLページに告知する、と説明しています。HTML例では`agent:instructions`・`agent:method`・`agent:documentation`も付き、Markdown for Agents有効時はYAML front matterにも同内容が載ります。返却は<strong>生成回答ではなくMarkdownの検索結果</strong>で、エージェント側モデルが会話内で使う前提です。QUERYメソッド（RFC 10008）もサポート、とあります。Bot管理・AI Crawl Control・WAFがそのまま効くため、Search for Agentsをオンにしても<strong>ブロック設定は別途</strong>です。</p>
-      <h2>Parseの300サイト実測は、読み取り口で何が足りないか？</h2>
+<h2>Parseの300サイト実測は、読み取り口で何が足りないか？</h2>
       <p>Parseの自社研究（2026-11-20公開、<strong>Parse自社インデックス</strong>）は、2026-09-01〜11-19にAI検索で多く引用された<strong>300ホスト</strong>を2026-11-20に生プローブしました。<strong>46.00%</strong>が有効な`/llms.txt`、<strong>15.00%</strong>が`Accept: text/markdown`に応答。62組のペアでネイティブMarkdownは中央値<strong>25.41×</strong>のトークン削減。plain HTTPで取得できない上位引用URLは<strong>19.67%</strong>、OAI-SearchBotを非OpenAIベンチIPで拒否するのは<strong>23.67%</strong>です。カテゴリ別ではE-commerceの生HTMLブロート中央値<strong>78.62×</strong>など。引用されるサイトでも、エージェント向けの軽い取り出し口が未整備な例が多い、という<strong>サイト側Readiness</strong>の話です。</p>
-      <h2>SagBotの6,486サイトは、ブロックは少ないが準備は不足か？</h2>
+<h2>SagBotの6,486サイトは、ブロックは少ないが準備は不足か？</h2>
       <p>SagBotの自社スキャン「AI readiness of 6,486 websites」（2026-11-24公開、11-29更新、<strong>CC BY 4.0・SagBotデータ</strong>）は、Agent-readyスコア中央値<strong>65</strong>対SEO部分<strong>100</strong>。Markdown未提供<strong>90%</strong>、Content Signals未公開<strong>85%</strong>、`llms.txt`なし<strong>40%</strong>。<strong>6,486中37サイトだけ</strong>が検索クローラーまたはuser-triggered agentをブロック（`Google-Agent`は9サイト、`&lt;1%`）。学習用クローラー拒否は11%に及ぶが、<strong>回答用・依頼型ボットの拒否は稀</strong>、と表にまとめています。母集団はローンチディレクトリ由来が多く全Webの代表ではありません。</p>
-      <h2>運用で先に揃えるのは何か？</h2>
+<h2>運用で先に揃えるのは何か？</h2>
       <p>一次情報を並べると、<strong>(1) verified bot許可（Google-Agent＋署名、Forterも署名付きエージェント言及）</strong>、<strong>(2) サイト内検索エンドポイントやMarkdown/llms.txtなどエージェント可読の取り出し口</strong>、<strong>(3) 訓練拒否と混同しないボット区分</strong>、の3層が独立しています。SagBotが示す「ブロックは少ないがファイルがない」状態では、止めずに迎えても<strong>読める情報が薄い</strong>ままです。Parseが示すチャレンジ・403は、許可リスト以前の壁になり得ます。</p>
       <blockquote>
         <strong>出典：</strong> <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/allow-google-agent">Allow Google-Agent</a>（2026-11-17・IP/署名検証）／<a href="https://blog.cloudflare.com/search-for-agents/">Cloudflare Search for Agents</a>（2026-11-25・agent:endpoint・/.well-known/search）／<a href="https://parse.gl/research/agent-readability-html-vs-markdown-and-llms-txt">Parse agent readability</a>（300サイト・2026-11-20・自社）／<a href="https://sagbot.app/research/ai-readiness-2026">SagBot AI readiness</a>（6,486サイト・37が検索/UTAブロック・自社）
       </blockquote>
-
-      <div class="sitewide-cta" data-cta-profile="welcome-verified-agents-readable-entry" data-editorial-intent="RESEARCH">
-        <h2>次のリソース</h2>
+<h2>次のリソース</h2>
         <p>Research Hubの知見を、自社の理解・比較・推薦・行動準備へつなげます。</p>
-<a href="/whitepaper/2026/free/" class="btn btn-navy" data-funnel-cta data-cta-id="insight_welcome-verified-agents-readable-entry_learn_1" data-cta-type="LEARN" data-placement="end" data-source-page="/insights/welcome-verified-agents-readable-entry/" data-editorial-intent="RESEARCH">無料ガイドを見る</a>
-<a href="/#company-check" class="btn btn-secondary" data-funnel-cta data-cta-id="insight_welcome-verified-agents-readable-entry_check_2" data-cta-type="CHECK" data-placement="end" data-source-page="/insights/welcome-verified-agents-readable-entry/" data-editorial-intent="RESEARCH">自社サイトを無料で確認する</a>
-      </div>
 
-            <section class="related-insights">
+<section class="related-insights">
         <h2>関連Insights</h2>
         <ul>
         <li>
@@ -213,8 +219,7 @@ h1 { font-size: clamp(1.75rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: 
         </li>
         </ul>
       </section>
-
-      <div class="article-cta">
+<div class="article-cta">
         <h2>関連リソース</h2>
         <p>Agent Readiness Framework は、AIが企業を理解・比較・推薦・実行するまでの状態を評価する基準です。個別技術を点ではなく仕組みとしてつなぐ視点を Research Hub で公開しています。</p>
         <a href="/framework/" class="btn btn-navy" data-ga-insight-cta="framework">Framework</a>

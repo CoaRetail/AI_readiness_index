@@ -4394,7 +4394,7 @@
     {
       "slug": "welcome-verified-agents-readable-entry",
       "publishAt": "2026-12-22T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "エージェントを止めずに迎える——検証と読み取り口",
       "cardSummary": "Google-Agent許可ガイド（11/17）とCloudflare Search for Agents（11/25）。Parse 300サイト・SagBot 6,486サイト自社データ。11/30 Cloudflare索引記事とは迎入運用で分離。",
       "llmsLabel": "検証済みエージェント",
@@ -4430,10 +4430,13 @@
       "scheduledPublishAt": "2026-12-22T10:00:00+09:00",
       "slotDate": "2026-12-22",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261222-DAILY-001",
       "activatedAt": "2026-12-01T02:00:00.000Z",
-      "heroReadyAt": "2026-12-09T15:21:15.071Z"
+      "heroReadyAt": "2026-12-09T15:21:15.071Z",
+      "publishAttemptedAt": "2026-12-22T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-22T01:00:00.000Z"
     },
     {
       "slug": "microsoft-web-iq-publisher-grounding",
