@@ -1913,6 +1913,22 @@
       "date": "2026-12-22",
       "slot": "18:00",
       "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261223d",
+      "destination": "https://readiness.coaretail.com/insights/predicting-answer-engine-cite-share/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261223_1500",
+      "article_slug": "predicting-answer-engine-cite-share",
+      "date": "2026-12-23",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261223e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261223_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-12-23",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
     }
   ]
 }
