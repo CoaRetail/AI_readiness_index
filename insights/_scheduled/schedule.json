@@ -4443,7 +4443,7 @@
     {
       "slug": "microsoft-web-iq-publisher-grounding",
       "publishAt": "2026-12-23T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "Microsoft Web IQ一般提供——エージェントが読む「Webの取り出し口」と出版社の3つの制御",
       "cardSummary": "Web IQ GA（11/17）Auto・Places・Commerce PV。Bingbot共有。10/30のグラウンディング選好・robots・noindex。57%は内部評価のみ。",
       "llmsLabel": "Web IQと出版社制御",
@@ -4479,10 +4479,13 @@
       "scheduledPublishAt": "2026-12-23T10:00:00+09:00",
       "slotDate": "2026-12-23",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261223-DAILY-001",
       "activatedAt": "2026-12-01T02:00:00.000Z",
-      "heroReadyAt": "2026-12-09T15:22:17.165Z"
+      "heroReadyAt": "2026-12-09T15:22:17.165Z",
+      "publishAttemptedAt": "2026-12-23T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-23T01:00:00.000Z"
     },
     {
       "slug": "holiday-ai-traffic-three-different-metrics",

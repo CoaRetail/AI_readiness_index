@@ -1783,6 +1783,23 @@
       "createdAt": "2026-12-22T01:00:00.189Z",
       "updatedAt": "2026-12-22T01:00:40.861Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-microsoft-web-iq-publisher-grounding-2026-12-23",
+      "slug": "microsoft-web-iq-publisher-grounding",
+      "articlePublishAt": "2026-12-23T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-23T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-23T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/microsoft-web-iq-publisher-grounding/",
+      "contentFile": "insights/_social/linkedin/posts/microsoft-web-iq-publisher-grounding.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-23T01:00:00.163Z",
+      "updatedAt": "2026-12-23T01:00:00.163Z",
+      "series": "v2-stock"
     }
   ]
 }

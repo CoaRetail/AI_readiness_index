@@ -5093,6 +5093,54 @@
       "series": "v2-stock"
     },
     {
+      "slug": "microsoft-web-iq-publisher-grounding",
+      "articleUrl": "https://readiness.coaretail.com/insights/microsoft-web-iq-publisher-grounding/",
+      "status": "scheduled",
+      "articlePublishAt": "2026-12-23T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-23T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/microsoft-web-iq-publisher-grounding.md",
+          "publishAt": "2026-12-23T11:30:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-12-23T01:00:00.164Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/microsoft-web-iq-publisher-grounding.md",
+          "publishAt": "2026-12-23T11:45:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-12-23T01:00:00.164Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/microsoft-web-iq-publisher-grounding.md",
+          "publishAt": "2026-12-23T12:00:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-12-23T01:00:00.164Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-23T01:00:00.163Z",
+      "updatedAt": "2026-12-23T01:00:00.163Z",
+      "series": "v2-stock"
+    },
+    {
       "slug": "ai-search-52-percent",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-search-52-percent/",
       "status": "buffer_queued",
