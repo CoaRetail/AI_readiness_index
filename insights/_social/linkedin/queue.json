@@ -1792,13 +1792,13 @@
       "linkedinPublishAt": "2026-12-23T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/microsoft-web-iq-publisher-grounding/",
       "contentFile": "insights/_social/linkedin/posts/microsoft-web-iq-publisher-grounding.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b2b1d70e4cc67a486d49bb7",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-23T01:00:00.163Z",
-      "updatedAt": "2026-12-23T01:00:00.163Z",
+      "updatedAt": "2026-12-23T01:01:37.655Z",
       "series": "v2-stock"
     }
   ]
