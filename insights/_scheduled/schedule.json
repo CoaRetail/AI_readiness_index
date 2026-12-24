@@ -4492,7 +4492,7 @@
     {
       "slug": "holiday-ai-traffic-three-different-metrics",
       "publishAt": "2026-12-24T10:00:00+09:00",
-      "status": "scheduled",
+      "status": "published",
       "title": "年末商戦の「AI経由」は4つの別の数字——Adobe・Salesforce・Forter・Shopifyの分母と定義",
       "cardSummary": "Adobe CM $15.6B・AI流入+91%。Salesforce世界$352.4Bと$77.5B AI表記。Forter注文202×・Shopify AIチャネル6.6倍。分母定義が異なり同列比較しない。",
       "llmsLabel": "休日AI指標",
@@ -4528,10 +4528,13 @@
       "scheduledPublishAt": "2026-12-24T10:00:00+09:00",
       "slotDate": "2026-12-24",
       "slotType": "DAILY_PRIMARY",
-      "publicationState": "SCHEDULED",
+      "publicationState": "PUBLISHED",
       "publicationId": "PUB-20261224-DAILY-001",
       "activatedAt": "2026-12-01T02:00:00.000Z",
-      "heroReadyAt": "2026-12-09T15:24:48.349Z"
+      "heroReadyAt": "2026-12-09T15:24:48.349Z",
+      "publishAttemptedAt": "2026-12-24T01:00:00.000Z",
+      "publishAttemptCount": 1,
+      "publishedAt": "2026-12-24T01:00:00.000Z"
     },
     {
       "slug": "abis-ari-bridge",

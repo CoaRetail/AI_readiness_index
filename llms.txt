@@ -152,6 +152,7 @@
 - [エージェントの選定](https://readiness.coaretail.com/insights/agents-choose-price-reviews-stock/): Insights Column（2026-12-21）
 - [検証済みエージェント](https://readiness.coaretail.com/insights/welcome-verified-agents-readable-entry/): Insights Column（2026-12-22）
 - [Web IQと出版社制御](https://readiness.coaretail.com/insights/microsoft-web-iq-publisher-grounding/): Insights Column（2026-12-23）
+- [休日AI指標](https://readiness.coaretail.com/insights/holiday-ai-traffic-three-different-metrics/): Insights Column（2026-12-24）
 
 - [Methodology](https://readiness.coaretail.com/methodology.html): 評価手法
 - [ARI Diagnosis](https://readiness.coaretail.com/report/): 約3分診断

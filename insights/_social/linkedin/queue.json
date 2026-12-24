@@ -1800,6 +1800,23 @@
       "createdAt": "2026-12-23T01:00:00.163Z",
       "updatedAt": "2026-12-23T01:01:37.655Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-holiday-ai-traffic-three-different-metrics-2026-12-24",
+      "slug": "holiday-ai-traffic-three-different-metrics",
+      "articlePublishAt": "2026-12-24T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-24T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-24T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/holiday-ai-traffic-three-different-metrics/",
+      "contentFile": "insights/_social/linkedin/posts/holiday-ai-traffic-three-different-metrics.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-24T01:00:00.273Z",
+      "updatedAt": "2026-12-24T01:00:00.273Z",
+      "series": "v2-stock"
     }
   ]
 }
