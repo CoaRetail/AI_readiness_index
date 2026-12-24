@@ -2627,7 +2627,34 @@
       "publishAt": "2026-12-23T12:00:00+09:00",
       "dueAtUtc": "2026-12-23T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-24T01:00:00.000Z",
+      "slug": "holiday-ai-traffic-three-different-metrics",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b2c6eb8fd474052d2930f22",
+      "publishAt": "2026-12-24T11:30:00+09:00",
+      "dueAtUtc": "2026-12-24T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-24T01:00:00.000Z",
+      "slug": "holiday-ai-traffic-three-different-metrics",
+      "channel": "facebook",
+      "bufferUpdateId": "6b2c6ebdb187c1e57c8c461a",
+      "publishAt": "2026-12-24T11:45:00+09:00",
+      "dueAtUtc": "2026-12-24T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-24T01:00:00.000Z",
+      "slug": "holiday-ai-traffic-three-different-metrics",
+      "channel": "x",
+      "bufferUpdateId": "6b2c6ecf2880381f1925ac1f",
+      "publishAt": "2026-12-24T12:00:00+09:00",
+      "dueAtUtc": "2026-12-24T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-23T01:01:37.653Z"
+  "updatedAt": "2026-12-24T01:01:04.198Z"
 }

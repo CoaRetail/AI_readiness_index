@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T01:01:37.656Z",
+  "updatedAt": "2026-12-24T01:01:04.202Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "microsoft-web-iq-publisher-grounding",
+    "slug": "holiday-ai-traffic-three-different-metrics",
     "stage": "buffer_queued",
-    "at": "2026-12-23T01:01:37.656Z"
+    "at": "2026-12-24T01:01:04.202Z"
   }
 }
