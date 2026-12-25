@@ -1,5 +1,15 @@
+import {existsSync,readFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {analyzeWebpBuffer,isValidInsightCoverWebpBuffer,INSIGHT_COVER_WIDTH,INSIGHT_COVER_HEIGHT} from './insight-cover-webp.mjs';
+
+export {analyzeWebpBuffer,INSIGHT_COVER_WIDTH,INSIGHT_COVER_HEIGHT} from './insight-cover-webp.mjs';
+
 export const live = 'https://readiness.coaretail.com';
 export const root = '/assets/ari-hub/';
+const SLUG_RE=/^[a-z0-9-]+$/;
+const HUB_CARD={width:832,height:466};
+const ARTICLE_COVER={width:1672,height:941};
+const GENERIC_HUB_KEY='discovery-small';
 const paths = {
   search:'<circle cx="10.75" cy="10.75" r="7.5"/><path d="m16.5 16.5 5 5"/>',
   book:'<path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/>',
@@ -86,6 +96,33 @@ export function cover(slug,topic){
   if(slug==='search-referrals-fall-ai-visits-still-small')return 'glass';
   if(slug==='predicting-answer-engine-cite-share')return 'tech';
   return ['network','action-small','recommendation-small','tech','discovery-small','glass','tech'][topics.indexOf(topic)];
+}
+export function inspectInsightCoverWebp(filePath){
+  if(!filePath||!existsSync(filePath))return {ok:false,reason:'missing'};
+  try{
+    const buf=readFileSync(filePath);
+    const analysis=analyzeWebpBuffer(buf);
+    if(!analysis.ok)return analysis;
+    if(analysis.width!==INSIGHT_COVER_WIDTH||analysis.height!==INSIGHT_COVER_HEIGHT){
+      return {ok:false,reason:'dimension-mismatch',detail:{width:analysis.width,height:analysis.height,expected:{width:INSIGHT_COVER_WIDTH,height:INSIGHT_COVER_HEIGHT}}};
+    }
+    return analysis;
+  }catch(error){return {ok:false,reason:'read-failed',detail:String(error?.message||error)};}
+}
+export function isValidInsightCoverWebp(filePath){
+  return inspectInsightCoverWebp(filePath).ok===true;
+}
+export function resolveInsightCover(slug,topic,assetsRoot){
+  if(!SLUG_RE.test(slug||''))return {src:root+GENERIC_HUB_KEY+'.webp',...HUB_CARD,sourceType:'generic-fallback'};
+  const coverPath=join(assetsRoot,'insights',slug,'cover.webp');
+  const inspected=inspectInsightCoverWebp(coverPath);
+  if(inspected.ok)return {src:`/assets/insights/${slug}/cover.webp`,width:inspected.width,height:inspected.height,sourceType:'article-cover'};
+  const hubKey=topics.includes(topic)?cover(slug,topic):GENERIC_HUB_KEY;
+  return {src:root+hubKey+'.webp',...HUB_CARD,sourceType:hubKey===GENERIC_HUB_KEY?'generic-fallback':'category-fallback'};
+}
+export function photoImg(visual,{eager=false}={}){
+  const loading=eager?'eager':'lazy';
+  return `<img alt="" loading="${loading}" decoding="async" width="${visual.width}" height="${visual.height}" src="${visual.src}" data-cover-source="${visual.sourceType}">`;
 }
 export function practice(topic,placement='insight_end'){
   let [title,copy,label,page]=({
