@@ -3643,6 +3643,28 @@
       "verificationAttemptCount": 2
     },
     {
+      "slug": "ai-customer-acquisition-interface-shift-abis-reserve",
+      "title": "2027年、店舗のAI集客は「見つかる」だけでは成立しない——PC・スマホの次に来るインターフェイス変化への備え",
+      "llmsLabel": "AI集客と予約完了の備え",
+      "publishAt": "2026-12-28T10:00:00+09:00",
+      "status": "published",
+      "series": "current-event",
+      "editorialType": "current_event",
+      "seoTitle": "2027年、店舗のAI集客は「見つかる」だけでは成立しない——PC・スマホの次に来るインターフェイス変化への備え",
+      "metaDescription": "ネット接続の主役が「人間×ブラウザ」から「AI×小型デバイス・スマートグラス」へ移り始めている。2027年に加速するUI変化を見据え、AIから予約完了までをつなぐ備えとABIS Reserve Adapterのデモ動画（日英）を解説する。",
+      "editorialReviewedAt": "2026-12-27T07:55:55.781Z",
+      "freshnessReviewedAt": "2026-12-27T07:55:55.781Z",
+      "scheduledPublishAt": "2026-12-28T10:00:00+09:00",
+      "slotDate": "2026-12-28",
+      "sourceMetadata": {
+        "type": "primary_source",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+        "verifiedAt": "2026-12-27T07:55:55.781Z"
+      },
+      "publicationState": "PUBLISHED",
+      "publishedAt": "2026-12-28T10:00:00+09:00"
+    },
+    {
       "slug": "geo-location-changes-cited-sources",
       "publishAt": "2027-01-04T10:00:00+09:00",
       "status": "scheduled",

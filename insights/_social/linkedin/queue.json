@@ -1817,6 +1817,23 @@
       "createdAt": "2026-12-24T01:00:00.273Z",
       "updatedAt": "2026-12-24T01:01:04.200Z",
       "series": "v2-stock"
+    },
+    {
+      "id": "ARI-LI-CE-ai-customer-acquisition-interface-shift-abis-reserve-2026-12-28",
+      "slug": "ai-customer-acquisition-interface-shift-abis-reserve",
+      "articlePublishAt": "2026-12-28T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-28T10:30:00+09:00",
+      "linkedinPublishAt": "2026-12-28T11:30:00+09:00",
+      "articleUrl": "https://readiness.coaretail.com/insights/ai-customer-acquisition-interface-shift-abis-reserve/",
+      "contentFile": "insights/_social/linkedin/posts/ai-customer-acquisition-interface-shift-abis-reserve.md",
+      "status": "scheduled",
+      "bufferUpdateId": null,
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-27T07:55:56.986Z",
+      "updatedAt": "2026-12-27T07:55:56.986Z",
+      "series": "current-event"
     }
   ]
 }
