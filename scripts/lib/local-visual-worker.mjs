@@ -24,6 +24,13 @@ import {
   codexNativeExecArgs,
   insightsHeroToolchainError,
 } from './insights-hero-toolchain.mjs';
+import {
+  COMPOSE_ERROR_CODES,
+  VISUAL_CANON_VERSION,
+  composeInsightsCover,
+  composeInsightsHero,
+  normalizeHeadline,
+} from './insights-visual-compose.mjs';
 
 export const VISUAL_MODES = Object.freeze({
   PRIMARY_PREPUBLISH: 'PRIMARY_PREPUBLISH',
@@ -55,6 +62,7 @@ export const WORKER_INTEGRITY_PATHS = Object.freeze([
   'scripts/morning-preflight-insights.mjs',
   'scripts/lib/local-visual-worker.mjs',
   'scripts/lib/insights-hero-toolchain.mjs',
+  'scripts/lib/insights-visual-compose.mjs',
   'scripts/lib/insights-presentation.mjs',
   'scripts/lib/insights-package-readiness.mjs',
   'launchd/com.ari.insights.visual-worker.plist',
@@ -337,24 +345,34 @@ export function readOriginMainSha(root) {
   return runCommand('git', ['rev-parse', 'origin/main'], { cwd: root }).stdout.trim();
 }
 
-export function createBriefPrompt({ articleHtml, canon, slug, attempt, outputDir }) {
-  return `You are the ARI Insights Local Visual Worker. This is attempt ${attempt} for slug ${slug}.
+export const QUALITY_GATE_FLAGS = Object.freeze([
+  'NO_TEXT',
+  'NO_LOGO',
+  'PHOTOREAL_CINEMATIC',
+  'ARTICLE_RELEVANT',
+  'CENTER_SUBJECT',
+  'CROP_SAFE',
+  'NOT_REPEATING_RECENT',
+  'VISUAL_CANON_PASS',
+]);
+
+export function createBriefPrompt({ articleHtml, canon, slug, attempt, outputDir, recentVisuals = [] }) {
+  return `You are the ARI Insights Local Visual Worker (Visual Canon v${VISUAL_CANON_VERSION} Cinematic Editorial Edition). This is attempt ${attempt} for slug ${slug}.
 
 Work only inside this isolated workspace: ${outputDir}
 Do not access or modify the production repository, Buffer, SNS, Git remote, or any file outside this workspace.
 Do not use OPENAI_API_KEY. Do not use the OpenAI Images API. Use ChatGPT-login Native image generation only.
 
 Read the complete article below and the authoritative Visual Canon below. First decide and save a JSON file named visual-brief.json with exactly these fields:
-ARTICLE, PRIMARY_TOPIC, KEY_PHRASE, IMAGE_TEXT, LAYOUT, RATIONALE.
-Then make exactly one Native image-generation call. MODE is TYPOGRAPHIC ONLY.
+ARTICLE, PRIMARY_TOPIC, VISUAL_SUBJECT, COMPOSITION, HERO_HEADLINE, RATIONALE.
+HERO_HEADLINE is an array of one or two Japanese lines, at most about 18 full-width characters each, that states the article's core fact accurately as the article and its primary sources support it: no exaggeration, no sales or urgency wording, no invented numbers, and never the word "article". The worker typesets HERO_HEADLINE afterwards with sharp and Hiragino; do not draw it in the image.
+Then make exactly one Native image-generation call. MODE is CINEMATIC EDITORIAL PHOTOGRAPHY, TEXT-FREE ORIGINAL.
 Save the temporary PNG as generation-${attempt}.png in this workspace.
-The image must be a premium B2B editorial 16:9 hero: white or very light neutral background, navy/blue/subtle cyan accents, strong hierarchy, generous negative space, central safe area, thumbnail-readable.
-Do not use explanatory, conceptual, data, abstract, generic AI art, photography, people, robots, brains, AI chips, dashboards, 3D objects, sculptures, or logos.
-Use only article-supported short text. Japanese text must be exact and legible.
-Keep IMAGE_TEXT deterministic: use at most one Japanese headline of 12 characters
-and one optional Japanese subline of 12 characters; do not render body copy,
-labels, paragraphs, punctuation-heavy text, or the full article title.
-After generation, save quality.json with boolean fields: TEXT_CORRECT, JAPANESE_CORRECT, NO_GARBLED_TEXT, TYPOGRAPHIC_ONLY, ARTICLE_RELEVANT, SAFE_AREA_PASS, THUMBNAIL_READABLE, VISUAL_CANON_PASS, and numeric width and height. Set a field false if it fails.
+The image must be one cinematic, photorealistic editorial photograph for a premium Japanese AI research publication, 16:9 landscape (1672x941): a single clear subject that works as a visual metaphor for the article, frontal or calm eye-level view, kept inside the central 40% of the frame, with calm continuous texture reaching all four edges so centre crops at 16:9, 2.55:1, 1.9:1 and 1.1:1 keep the subject. Palette: deep navy shadows, cobalt ambient light, cyan highlights, at most one warm amber accent. Natural shallow depth of field, subtle film grain, restrained and intelligent mood. Keep the lower third calm and darker so a headline can sit there later.
+Absolutely no text, letters, numbers, labels, signage, stamps, logos, brand marks, watermarks, signatures, UI screens, or fake writing anywhere in the image. No people, hands, robots, humanoids, brains, AI chips, server racks, city skylines, network-particle graphics, or generic AI imagery.
+RECENT VISUALS (do not repeat their subject, composition, background, or viewpoint; the first ${TOP_VISUALS_COUNT} are on the top page and must be clearly different):
+${formatRecentVisuals(recentVisuals)}
+After generation, save quality.json with boolean fields: ${QUALITY_GATE_FLAGS.join(', ')}, and numeric width and height. Set a field false if it fails.
 If the native image tool returns a URL or writes the PNG under another filename, copy those bytes to generation-${attempt}.png before you finish and put that URL or path in the final message.
 The Native tool also saves the PNG at $CODEX_HOME/generated_images/<thread-id>/exec-*.png (CODEX_HOME defaults to ~/.codex) and does not place that file in this workspace. Copy the newest exec-*.png from this thread into generation-${attempt}.png and include that absolute path in the final message. If you leave it there, the worker copies the newest exec-*.png for this thread that is newer than this attempt, before the quality gate.
 Do not create alternate images or derivatives.
@@ -388,7 +406,7 @@ export function readQualityGate(workspace, attempt) {
     return { ok: false, reason: 'invalid_quality_json', error: error.message };
   }
   const dimensions = imageDimensions(imagePath, workspace);
-  const required = ['TEXT_CORRECT', 'JAPANESE_CORRECT', 'NO_GARBLED_TEXT', 'TYPOGRAPHIC_ONLY', 'ARTICLE_RELEVANT', 'SAFE_AREA_PASS', 'THUMBNAIL_READABLE', 'VISUAL_CANON_PASS'];
+  const required = QUALITY_GATE_FLAGS;
   const flags = Object.fromEntries(required.map((key) => [key, quality[key] === true]));
   const ok = dimensions.ok && dimensions.width === CANONICAL_HERO_SIZE.width && dimensions.height === CANONICAL_HERO_SIZE.height && required.every((key) => flags[key]);
   return { ok, imagePath, dimensions, quality: flags, brief, reason: ok ? null : 'quality_gate_failed' };
@@ -620,11 +638,12 @@ function updateScheduleHeroReadiness(workspace, slug, state) {
   fs.writeFileSync(schedulePath, JSON.stringify(schedule, null, 2) + '\n', 'utf8');
 }
 
-function allowedWorkerPaths(candidate) {
+export function allowedWorkerPaths(candidate) {
   const slug = candidate.slug;
   if (candidate.visualMode === VISUAL_MODES.PRIMARY_PREPUBLISH) {
     return new Set([
       `assets/insights/${slug}/hero.webp`,
+      `assets/insights/${slug}/cover.webp`,
       `insights/_scheduled/${slug}/index.html`,
       'insights/index.html',
       'insights/_scheduled/schedule.json',
@@ -632,9 +651,116 @@ function allowedWorkerPaths(candidate) {
   }
   return new Set([
     `assets/insights/${slug}/hero.webp`,
+    `assets/insights/${slug}/cover.webp`,
     `insights/${slug}/index.html`,
     'insights/index.html',
   ]);
+}
+
+/** Paths to stage: allowed files that exist (an optional cover.webp may be absent). */
+export function stageableWorkerPaths(workspace, allowed) {
+  return [...allowed].filter((file) => fs.existsSync(path.join(workspace, file)));
+}
+
+export const VISUAL_HISTORY_FILE = 'visual-history.jsonl';
+export const RECENT_VISUALS_LIMIT = 20;
+export const TOP_VISUALS_COUNT = 3;
+
+/** Duplicate-prevention hook: newest-first visual subjects recorded by earlier runs (log dir, outside Git). */
+export function readRecentVisuals(logDir, limit = RECENT_VISUALS_LIMIT) {
+  try {
+    const file = path.join(logDir, VISUAL_HISTORY_FILE);
+    if (!fs.existsSync(file)) return [];
+    return fs.readFileSync(file, 'utf8').split('\n').filter(Boolean)
+      .map((line) => { try { return JSON.parse(line); } catch { return null; } })
+      .filter((entry) => entry && entry.slug)
+      .reverse()
+      .slice(0, limit);
+  } catch {
+    return [];
+  }
+}
+
+export function formatRecentVisuals(entries = []) {
+  if (!entries.length) return '- none recorded';
+  return entries.map((entry, index) => {
+    const top = index < TOP_VISUALS_COUNT ? ' [TOP]' : '';
+    const composition = entry.composition ? ' / ' + entry.composition : '';
+    return '- ' + (index + 1) + top + ' ' + entry.slug + ': ' + (entry.subject || 'unknown subject') + composition;
+  }).join('\n');
+}
+
+function rememberVisual(logDir, slug, brief, log = () => {}) {
+  try {
+    fs.mkdirSync(logDir, { recursive: true });
+    const entry = { slug, subject: brief?.VISUAL_SUBJECT || null, composition: brief?.COMPOSITION || null, canon: VISUAL_CANON_VERSION, at: new Date().toISOString() };
+    fs.appendFileSync(path.join(logDir, VISUAL_HISTORY_FILE), JSON.stringify(entry) + '\n', 'utf8');
+  } catch (error) {
+    log({ stage: 'VISUAL_HISTORY_WRITE_FAILED', slug, error: error.message });
+  }
+}
+
+function readBriefIfPresent(workspace) {
+  try { return readJson(path.join(workspace, 'visual-brief.json')); } catch { return null; }
+}
+
+/** Headline for hero.webp: HERO_HEADLINE from the brief, else the article h1. Never "article". */
+export function resolveHeroHeadline({ brief, articleHtml = '' } = {}) {
+  const fromBrief = normalizeHeadline(brief?.HERO_HEADLINE ?? '');
+  if (fromBrief.ok) return { ok: true, lines: fromBrief.lines, source: 'brief' };
+  const h1 = (String(articleHtml).match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '')
+    .replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const fromTitle = normalizeHeadline(h1);
+  if (fromTitle.ok) return { ok: true, lines: fromTitle.lines, source: 'article_h1' };
+  return { ok: false, reason: 'hero_headline_missing', briefReason: fromBrief.reason, titleReason: fromTitle.reason };
+}
+
+/**
+ * Visual Canon v0.4: one text-free original -> hero.webp (required, with text)
+ * and cover.webp (optional, no text). A hero failure returns ok:false (the
+ * article stays HERO_PENDING as before); a cover failure only logs a warning.
+ */
+export async function writeCanonicalVisuals({
+  quality,
+  workspace,
+  slug,
+  heroOutput,
+  coverOutput = path.join(path.dirname(heroOutput), 'cover.webp'),
+  articleHtml = null,
+  log = () => {},
+  composeHero = composeInsightsHero,
+  composeCover = composeInsightsCover,
+} = {}) {
+  const brief = quality?.brief || readBriefIfPresent(workspace);
+  const articlePath = path.join(workspace, 'article.html');
+  const html = articleHtml ?? (fs.existsSync(articlePath) ? fs.readFileSync(articlePath, 'utf8') : '');
+  const headline = resolveHeroHeadline({ brief, articleHtml: html });
+  if (!headline.ok) {
+    log({ stage: 'HERO_HEADLINE_MISSING', slug, ...headline });
+    return { ok: false, reason: headline.reason, brief };
+  }
+  let hero;
+  try {
+    hero = await composeHero({ originalPath: quality.imagePath, heroOutput, headline: headline.lines });
+  } catch (error) {
+    fs.rmSync(heroOutput, { force: true });
+    if (error.code === COMPOSE_ERROR_CODES.SHARP_UNAVAILABLE || error.code === COMPOSE_ERROR_CODES.FONT_MISSING) {
+      throw insightsHeroToolchainError([error.code]);
+    }
+    log({ stage: 'HERO_COMPOSE_FAILED', slug, code: error.code || null, error: error.message });
+    return { ok: false, reason: error.code || 'hero_compose_failed', brief };
+  }
+  log({ stage: 'HERO_COMPOSED', slug, bytes: hero.bytes, headline: hero.headline, headlineSource: headline.source });
+  let cover;
+  try {
+    cover = await composeCover({ originalPath: quality.imagePath, coverOutput });
+    log({ stage: 'COVER_COMPOSED', slug, bytes: cover.bytes, overTarget: Boolean(cover.overTarget) });
+  } catch (error) {
+    fs.rmSync(coverOutput, { force: true });
+    cover = { ok: false, warning: 'COVER_GENERATION_FAILED', error: error.message };
+    log({ stage: 'COVER_GENERATION_WARNING', level: 'warn', slug, warning: 'COVER_GENERATION_FAILED', error: error.message });
+  }
+  return { ok: true, hero, cover, brief, headlineSource: headline.source };
 }
 
 function articleBodySnapshot(html) {
@@ -1103,6 +1229,7 @@ export function acceptRecoveredImageForConvert(quality, workspace, { dimensionsO
 export function runNativeGeneration(workspace, candidate, canon, attempt, {
   assertToolchain = assertInsightsHeroToolchain,
   run = runCommand,
+  recentVisuals = [],
 } = {}) {
   assertToolchain();
   const articlePath = path.join(workspace, 'article.html');
@@ -1112,6 +1239,7 @@ export function runNativeGeneration(workspace, candidate, canon, attempt, {
     slug: candidate.slug,
     attempt,
     outputDir: workspace,
+    recentVisuals,
   });
   const outputPath = path.join(workspace, `codex-${attempt}.final.txt`);
   const result = run('codex', codexNativeExecArgs(workspace, outputPath), {
@@ -1275,10 +1403,11 @@ async function processCandidate({ root, config, candidate, runId, log, productio
     let quality = null;
     const codexFailures = [];
     const maxAttempts = resolveMaxGenerationAttempts();
+    const recentVisuals = readRecentVisuals(config.logDir);
     for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
       const attemptStartedAt = Date.now();
       log({ stage: 'CODEX_EXEC_STARTED', slug: candidate.slug, attempt, maxAttempts, attemptStartedAt });
-      let generation = runNativeGeneration(workspace, candidate, canon, attempt);
+      let generation = runNativeGeneration(workspace, candidate, canon, attempt, { recentVisuals });
       if (!generation.ok && generation.status === 0) {
         const finalMessage = generation.finalMessagePath && fs.existsSync(generation.finalMessagePath)
           ? fs.readFileSync(generation.finalMessagePath, 'utf8')
@@ -1356,7 +1485,11 @@ async function processCandidate({ root, config, candidate, runId, log, productio
       };
     }
     const heroOutput = path.join(workspace, 'assets', 'insights', candidate.slug, 'hero.webp');
-    optimizeToWebp(quality.imagePath, heroOutput, workspace);
+    const visuals = await writeCanonicalVisuals({ quality, workspace, slug: candidate.slug, heroOutput, log });
+    if (!visuals.ok) {
+      saveHeroRecoveryArtifacts(recoveryDir, null, quality);
+      return { finalResult: 'VISUAL_WORKER_SKIPPED_QUALITY', slug: candidate.slug, reason: visuals.reason, codexFailures };
+    }
     const workspaceConfig = { ...config, root: workspace, assetsPath: path.join(workspace, 'assets/insights') };
     try {
       if (prepublish) {
@@ -1383,7 +1516,7 @@ async function processCandidate({ root, config, candidate, runId, log, productio
     const allowed = allowedWorkerPaths(candidate);
     if (diff.some((file) => !allowed.has(file))) throw new Error(`unexpected_worker_diff:${diff.join(',')}`);
     runCommand('git', ['diff', '--check'], { cwd: workspace });
-    runCommand('git', ['add', '--', ...[...allowed]], { cwd: workspace });
+    runCommand('git', ['add', '--', ...stageableWorkerPaths(workspace, allowed)], { cwd: workspace });
     const staged = runCommand('git', ['diff', '--cached', '--name-only'], { cwd: workspace }).stdout.trim().split('\n').filter(Boolean);
     if (staged.some((file) => !allowed.has(file))) throw new Error(`unexpected_staged_file:${staged.join(',')}`);
     const commitMessage = prepublish
@@ -1399,6 +1532,7 @@ async function processCandidate({ root, config, candidate, runId, log, productio
     if (base !== baseSha || parent !== baseSha) throw new Error('VISUAL_WORKER_REMOTE_DIVERGED');
     runCommand('git', ['push', 'origin', 'HEAD:main'], { cwd: workspace });
     log({ stage: 'PUSH_RESULT', slug: candidate.slug, ok: true, force: false, visualMode: candidate.visualMode });
+    rememberVisual(config.logDir, candidate.slug, visuals.brief, log);
     if (prepublish) {
       log({ stage: 'SCHEDULED_PACKAGE_VERIFY_RESULT', slug: candidate.slug, ok: true, integration });
       return { finalResult: 'SUCCESS', slug: candidate.slug, visualMode: candidate.visualMode, integration, commitSha };

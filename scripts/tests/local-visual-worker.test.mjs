@@ -29,7 +29,19 @@ import {
   shouldContinuePrepublishQueue,
   validateIntegration,
   verifyProductionReferences,
+  QUALITY_GATE_FLAGS,
+  VISUAL_HISTORY_FILE,
+  allowedWorkerPaths,
+  canonicalHeroUrl as workerCanonicalHeroUrl,
+  classifyWorkerFailure,
+  readRecentVisuals,
+  resolveHeroHeadline,
+  stageableWorkerPaths,
+  writeCanonicalVisuals,
 } from '../lib/local-visual-worker.mjs';
+import { loadSharp } from '../lib/insights-visual-compose.mjs';
+import { canonicalHeroUrl as socialCanonicalHeroUrl, verifyProductionSocialAssets } from '../lib/insights-social-media.mjs';
+import { codexNativeExecArgs } from '../lib/insights-hero-toolchain.mjs';
 import { validateOptionalHeroPresentation } from '../lib/insights-presentation.mjs';
 
 function fixture() {
@@ -406,7 +418,7 @@ test('exec-*.png from the current Codex thread is copied to generation-N.png bef
   const body = fs.readFileSync(new URL('../lib/local-visual-worker.mjs', import.meta.url), 'utf8');
   const processBody = body.slice(body.indexOf('async function processCandidate'));
   const started = processBody.indexOf('const attemptStartedAt = Date.now()');
-  const run = processBody.indexOf('runNativeGeneration(workspace, candidate, canon, attempt)');
+  const run = processBody.indexOf('runNativeGeneration(workspace, candidate, canon, attempt');
   const recover = processBody.indexOf('startedAt: attemptStartedAt');
   const gate = processBody.indexOf('readQualityGate(workspace, attempt)');
   assert.ok(started !== -1 && started < run && run < recover && recover < gate);
@@ -428,7 +440,7 @@ test('codex output with no image URL stays codex_exec_no_image', async () => {
   const body = fs.readFileSync(new URL('../lib/local-visual-worker.mjs', import.meta.url), 'utf8');
   const processBody = body.slice(body.indexOf('async function processCandidate'));
   assert.ok(processBody.indexOf('recoverCodexNativeImage') < processBody.indexOf('readQualityGate(workspace, attempt)'));
-  assert.match(processBody, /optimizeToWebp\(quality\.imagePath/);
+  assert.match(processBody, /writeCanonicalVisuals\(\{ quality/);
   fs.rmSync(dir, { recursive: true, force: true });
 });
 
@@ -772,3 +784,190 @@ test('origin-ahead is not classified as true divergence', () => {
 });
 
 test('push is explicitly non-force', () => assert.match(workerSource(), /\['push', 'origin', 'HEAD:main'\]/));
+
+
+// --- Visual Canon v0.4 (cinematic original → hero.webp + cover.webp) ---------
+
+async function tryLoadSharp() { try { return await loadSharp(); } catch { return null; } }
+
+test('v0.4 brief asks Codex for a text-free cinematic original and a separate HERO_HEADLINE', () => {
+  const prompt = createBriefPrompt({ articleHtml: '<article>本文</article>', canon: 'canon', slug: 'x', attempt: 1, outputDir: '/private/tmp/test' });
+  assert.match(prompt, /MODE is CINEMATIC EDITORIAL PHOTOGRAPHY, TEXT-FREE ORIGINAL/);
+  assert.match(prompt, /Absolutely no text, letters, numbers/);
+  assert.match(prompt, /HERO_HEADLINE/);
+  assert.match(prompt, /never the word "article"/);
+  assert.match(prompt, /2\.55:1, 1\.9:1 and 1\.1:1/);
+  assert.doesNotMatch(prompt, /TYPOGRAPHIC ONLY/);
+  for (const flag of QUALITY_GATE_FLAGS) assert.match(prompt, new RegExp(flag));
+});
+
+test('quality gate requires every v0.4 flag', () => {
+  assert.deepEqual([...QUALITY_GATE_FLAGS], ['NO_TEXT', 'NO_LOGO', 'PHOTOREAL_CINEMATIC', 'ARTICLE_RELEVANT', 'CENTER_SUBJECT', 'CROP_SAFE', 'NOT_REPEATING_RECENT', 'VISUAL_CANON_PASS']);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-quality-v04-'));
+  fs.writeFileSync(path.join(dir, 'generation-1.png'), 'not-an-image');
+  fs.writeFileSync(path.join(dir, 'visual-brief.json'), '{}');
+  fs.writeFileSync(path.join(dir, 'quality.json'), JSON.stringify({ TEXT_CORRECT: true, TYPOGRAPHIC_ONLY: true, THUMBNAIL_READABLE: true }));
+  assert.equal(readQualityGate(dir, 1).ok, false);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('quality gate passes a real 1672x941 original with all v0.4 flags', async (t) => {
+  const sharp = await tryLoadSharp();
+  if (!sharp || process.platform !== 'darwin') return t.skip('needs sharp and sips');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-quality-v04-'));
+  await sharp({ create: { width: 1672, height: 941, channels: 3, background: '#0a1424' } }).png().toFile(path.join(dir, 'generation-1.png'));
+  fs.writeFileSync(path.join(dir, 'visual-brief.json'), JSON.stringify({ HERO_HEADLINE: ['見出し'] }));
+  fs.writeFileSync(path.join(dir, 'quality.json'), JSON.stringify({ ...Object.fromEntries(QUALITY_GATE_FLAGS.map((f) => [f, true])), width: 1672, height: 941 }));
+  const gate = readQualityGate(dir, 1);
+  assert.equal(gate.ok, true);
+  assert.deepEqual(gate.brief.HERO_HEADLINE, ['見出し']);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('worker allowlist adds cover.webp and still rejects other files', () => {
+  for (const visualMode of ['PRIMARY_PREPUBLISH', 'RECOVERY_POSTPUBLISH', 'HOLD_STOCK']) {
+    const allowed = allowedWorkerPaths({ slug: 'demo', visualMode });
+    assert.ok(allowed.has('assets/insights/demo/hero.webp'));
+    assert.ok(allowed.has('assets/insights/demo/cover.webp'));
+    for (const rejected of ['assets/insights/demo/original-1.png', 'assets/insights/demo/generation-1.png', 'assets/insights/other/cover.webp', 'assets/insights/demo/social.webp', 'scripts/lib/local-visual-worker.mjs', 'reports/buffer-ledger.json']) {
+      assert.equal(allowed.has(rejected), false, rejected);
+    }
+  }
+  assert.ok(allowedWorkerPaths({ slug: 'demo', visualMode: 'PRIMARY_PREPUBLISH' }).has('insights/_scheduled/schedule.json'));
+  assert.equal(allowedWorkerPaths({ slug: 'demo', visualMode: 'RECOVERY_POSTPUBLISH' }).has('insights/_scheduled/schedule.json'), false);
+});
+
+test('staging skips an absent optional cover.webp', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-stage-'));
+  fs.mkdirSync(path.join(dir, 'assets/insights/demo'), { recursive: true });
+  fs.writeFileSync(path.join(dir, 'assets/insights/demo/hero.webp'), 'hero');
+  const allowed = allowedWorkerPaths({ slug: 'demo', visualMode: 'RECOVERY_POSTPUBLISH' });
+  assert.deepEqual(stageableWorkerPaths(dir, allowed), ['assets/insights/demo/hero.webp']);
+  fs.writeFileSync(path.join(dir, 'assets/insights/demo/cover.webp'), 'cover');
+  assert.deepEqual(stageableWorkerPaths(dir, allowed), ['assets/insights/demo/hero.webp', 'assets/insights/demo/cover.webp']);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('hero headline comes from the brief, falls back to h1, and never uses "article"', () => {
+  assert.deepEqual(resolveHeroHeadline({ brief: { HERO_HEADLINE: ['一行目', '二行目'] } }), { ok: true, lines: ['一行目', '二行目'], source: 'brief' });
+  assert.deepEqual(resolveHeroHeadline({ brief: {}, articleHtml: '<h1 class="t">見出し<span>です</span></h1>' }), { ok: true, lines: ['見出しです'], source: 'article_h1' });
+  const placeholder = resolveHeroHeadline({ brief: { HERO_HEADLINE: 'article' }, articleHtml: '<h1>article</h1>' });
+  assert.equal(placeholder.ok, false);
+  assert.equal(placeholder.reason, 'hero_headline_missing');
+});
+
+test('cover failure is non-blocking: hero stays, warning is logged, no partial cover', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-cover-fallback-'));
+  const heroOutput = path.join(dir, 'assets/insights/demo/hero.webp');
+  const logs = [];
+  const result = await writeCanonicalVisuals({
+    quality: { imagePath: path.join(dir, 'generation-1.png'), brief: { HERO_HEADLINE: ['見出し'] } },
+    workspace: dir,
+    slug: 'demo',
+    heroOutput,
+    log: (entry) => logs.push(entry),
+    composeHero: async ({ heroOutput: out }) => { fs.mkdirSync(path.dirname(out), { recursive: true }); fs.writeFileSync(out, 'hero'); return { ok: true, bytes: 4, headline: { px: 80 } }; },
+    composeCover: async ({ coverOutput }) => { fs.writeFileSync(coverOutput, 'partial'); throw new Error('cover boom'); },
+  });
+  assert.equal(result.ok, true);
+  assert.equal(result.cover.ok, false);
+  assert.equal(result.cover.warning, 'COVER_GENERATION_FAILED');
+  assert.equal(fs.readFileSync(heroOutput, 'utf8'), 'hero');
+  assert.equal(fs.existsSync(path.join(dir, 'assets/insights/demo/cover.webp')), false);
+  assert.ok(logs.some((entry) => entry.stage === 'COVER_GENERATION_WARNING' && entry.level === 'warn'));
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('hero compose failure keeps HERO_PENDING semantics; missing sharp or fonts is a toolchain stop', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-hero-fail-'));
+  const heroOutput = path.join(dir, 'assets/insights/demo/hero.webp');
+  const base = { quality: { imagePath: 'x.png', brief: { HERO_HEADLINE: ['見出し'] } }, workspace: dir, slug: 'demo', heroOutput };
+  const tooLong = Object.assign(new Error('HERO_HEADLINE_NEEDS_SHORTENING: x'), { code: 'HERO_HEADLINE_NEEDS_SHORTENING' });
+  let coverCalled = false;
+  const failed = await writeCanonicalVisuals({ ...base, composeHero: async () => { throw tooLong; }, composeCover: async () => { coverCalled = true; } });
+  assert.deepEqual({ ok: failed.ok, reason: failed.reason }, { ok: false, reason: 'HERO_HEADLINE_NEEDS_SHORTENING' });
+  assert.equal(coverCalled, false);
+  assert.equal(fs.existsSync(heroOutput), false);
+  const noFont = Object.assign(new Error('font'), { code: 'INSIGHTS_HIRAGINO_FONT_MISSING' });
+  await assert.rejects(writeCanonicalVisuals({ ...base, composeHero: async () => { throw noFont; } }), (error) => classifyWorkerFailure(error) === 'VISUAL_WORKER_TOOLCHAIN_MISSING');
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('one original through writeCanonicalVisuals yields hero.webp and cover.webp', async (t) => {
+  const sharp = await tryLoadSharp();
+  if (!sharp) return t.skip('sharp not available');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-visuals-'));
+  const original = path.join(dir, 'generation-1.png');
+  await sharp({ create: { width: 1672, height: 941, channels: 3, background: '#0d1b33' } }).png().toFile(original);
+  const heroOutput = path.join(dir, 'assets/insights/demo/hero.webp');
+  let result;
+  try {
+    result = await writeCanonicalVisuals({ quality: { imagePath: original, brief: { HERO_HEADLINE: ['Cloudflare、ページに関する情報を', '検索・AIサービスと共有'] } }, workspace: dir, slug: 'demo', heroOutput });
+  } catch (error) {
+    if (classifyWorkerFailure(error) === 'VISUAL_WORKER_TOOLCHAIN_MISSING') return t.skip('Hiragino not available');
+    throw error;
+  }
+  assert.equal(result.ok, true);
+  assert.equal(result.cover.ok, true);
+  for (const name of ['hero.webp', 'cover.webp']) {
+    const meta = await sharp(path.join(dir, 'assets/insights/demo', name)).metadata();
+    assert.deepEqual({ format: meta.format, width: meta.width, height: meta.height }, { format: 'webp', width: 1672, height: 941 });
+  }
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('duplicate-prevention hook passes the last 20 visuals, newest first, top 3 marked', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'ari-visual-history-'));
+  assert.deepEqual(readRecentVisuals(dir), []);
+  assert.match(createBriefPrompt({ articleHtml: 'a', canon: 'c', slug: 's', attempt: 1, outputDir: '/tmp' }), /none recorded/);
+  const lines = Array.from({ length: 25 }, (_, i) => JSON.stringify({ slug: 'slug-' + i, subject: 'subject ' + i, composition: 'frontal' }));
+  fs.writeFileSync(path.join(dir, VISUAL_HISTORY_FILE), lines.join('\n') + '\nnot-json\n');
+  const recent = readRecentVisuals(dir);
+  assert.equal(recent.length, 20);
+  assert.equal(recent[0].slug, 'slug-24');
+  const prompt = createBriefPrompt({ articleHtml: 'a', canon: 'c', slug: 's', attempt: 1, outputDir: '/tmp', recentVisuals: recent });
+  assert.match(prompt, /- 1 \[TOP\] slug-24: subject 24 \/ frontal/);
+  assert.match(prompt, /- 3 \[TOP\] slug-22/);
+  assert.match(prompt, /- 4 slug-21/);
+  assert.doesNotMatch(prompt, /slug-4:/);
+  assert.match(workerSource(), /rememberVisual\(config\.logDir/);
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('cover is composed after the hero and before integration; staging uses existing files only', () => {
+  const body = workerSource().slice(workerSource().indexOf('async function processCandidate'));
+  const visuals = body.indexOf('writeCanonicalVisuals({ quality');
+  assert.ok(visuals > 0);
+  assert.ok(visuals < body.indexOf('integrateScheduledCanonicalHero(workspaceConfig'));
+  assert.match(body, /stageableWorkerPaths\(workspace, allowed\)/);
+  assert.doesNotMatch(body, /optimizeToWebp\(/);
+});
+
+test('og:image, twitter:image, Buffer mediaUrl and canonicalHeroUrl stay on hero.webp when cover.webp exists', async () => {
+  const { root, config } = fixture();
+  fs.mkdirSync(path.join(root, 'assets/insights/newest'), { recursive: true });
+  fs.writeFileSync(canonicalHeroPath(config, 'newest'), 'webp');
+  fs.writeFileSync(path.join(root, 'assets/insights/newest/cover.webp'), 'cover');
+  integrateCanonicalHero(config, 'newest');
+  const html = fs.readFileSync(path.join(root, 'insights/newest/index.html'), 'utf8');
+  assert.match(html, /property="og:image" content="https:\/\/example\.test\/assets\/insights\/newest\/hero\.webp"/);
+  assert.match(html, /name="twitter:image" content="https:\/\/example\.test\/assets\/insights\/newest\/hero\.webp"/);
+  assert.doesNotMatch(html, /cover\.webp/);
+  assert.equal(workerCanonicalHeroUrl(config, 'newest'), 'https://example.test/assets/insights/newest/hero.webp');
+  assert.equal(socialCanonicalHeroUrl('newest'), 'https://readiness.coaretail.com/assets/insights/newest/hero.webp');
+  const social = await verifyProductionSocialAssets('newest', {
+    root,
+    verifyArticle: async () => ({ ok: true, html: '<meta property="og:image" content="https://readiness.coaretail.com/assets/insights/newest/hero.webp"><meta name="twitter:image" content="https://readiness.coaretail.com/assets/insights/newest/hero.webp">' }),
+    fetchFn: async () => ({ status: 200 }),
+  });
+  assert.equal(social.ok, true);
+  assert.equal(social.mediaUrl, 'https://readiness.coaretail.com/assets/insights/newest/hero.webp');
+  cleanup(root);
+});
+
+test('Codex CLI invocation is unchanged: no model flag', () => {
+  const args = codexNativeExecArgs('/tmp/ws', '/tmp/out.txt');
+  assert.deepEqual(args, ['exec', '--ephemeral', '--skip-git-repo-check', '--cd', '/tmp/ws', '--sandbox', 'workspace-write', '--output-last-message', '/tmp/out.txt']);
+  assert.ok(!args.includes('-m') && !args.includes('--model'));
+  assert.ok(WORKER_INTEGRITY_PATHS.includes('scripts/lib/insights-visual-compose.mjs'));
+});

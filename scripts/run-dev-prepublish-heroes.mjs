@@ -13,7 +13,7 @@ import {
   configFor,
   generationFailureReason,
   integrateScheduledCanonicalHero,
-  optimizeToWebp,
+  writeCanonicalVisuals,
   readQualityGate,
   recoverCodexNativeImage,
   resolveMaxGenerationAttempts,
@@ -185,7 +185,11 @@ async function generateOne(root, slug, { skipExisting }) {
 
     const heroOutput = canonicalHeroPath(config, slug);
     fs.mkdirSync(path.dirname(heroOutput), { recursive: true });
-    optimizeToWebp(quality.imagePath, heroOutput, workspace);
+    const visuals = await writeCanonicalVisuals({ quality, workspace, slug, heroOutput });
+    if (!visuals.ok) {
+      updateScheduleHeroReadiness(root, slug, PACKAGE_STATES.HERO_PENDING);
+      return { slug, status: 'HERO_PENDING', reason: visuals.reason, attempts: maxAttempts, codexFailures };
+    }
     integrateScheduledCanonicalHero(config, slug, { root });
     updateScheduleHeroReadiness(root, slug, PACKAGE_STATES.PACKAGE_READY);
     const integration = validateScheduledIntegration(config, slug, { root });
