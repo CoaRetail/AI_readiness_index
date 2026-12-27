@@ -5189,6 +5189,54 @@
       "series": "v2-stock"
     },
     {
+      "slug": "ai-customer-acquisition-interface-shift-abis-reserve",
+      "articleUrl": "https://readiness.coaretail.com/insights/ai-customer-acquisition-interface-shift-abis-reserve/",
+      "status": "scheduled",
+      "articlePublishAt": "2026-12-28T10:00:00+09:00",
+      "bufferTransferAt": "2026-12-28T10:30:00+09:00",
+      "channels": {
+        "linkedin": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_LINKEDIN",
+          "contentFile": "insights/_social/linkedin/posts/ai-customer-acquisition-interface-shift-abis-reserve.md",
+          "publishAt": "2026-12-28T11:30:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-12-27T07:55:56.996Z"
+        },
+        "facebook": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_FACEBOOK",
+          "contentFile": "insights/_social/facebook/posts/ai-customer-acquisition-interface-shift-abis-reserve.md",
+          "publishAt": "2026-12-28T11:45:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-12-27T07:55:56.996Z"
+        },
+        "x": {
+          "channelIdEnv": "BUFFER_CHANNEL_ID_TWITTER",
+          "contentFile": "insights/_social/x/posts/ai-customer-acquisition-interface-shift-abis-reserve.md",
+          "publishAt": "2026-12-28T12:00:00+09:00",
+          "status": "scheduled",
+          "bufferUpdateId": null,
+          "attempts": 0,
+          "lastAttemptAt": null,
+          "lastError": null,
+          "updatedAt": "2026-12-27T07:55:56.996Z"
+        }
+      },
+      "attempts": 0,
+      "lastAttemptAt": null,
+      "lastError": null,
+      "createdAt": "2026-12-27T07:55:56.986Z",
+      "updatedAt": "2026-12-27T07:55:56.986Z",
+      "series": "current-event"
+    },
+    {
       "slug": "ai-search-52-percent",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-search-52-percent/",
       "status": "buffer_queued",
