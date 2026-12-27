@@ -225,8 +225,8 @@ test('brief contract and canonical hero size stay unchanged', () => {
     attempt: 1,
     outputDir: '/private/tmp/test',
   });
-  assert.match(prompt, /MODE is TYPOGRAPHIC ONLY/);
+  assert.match(prompt, /MODE is CINEMATIC EDITORIAL PHOTOGRAPHY, TEXT-FREE ORIGINAL/);
   assert.match(prompt, /visual-brief.json/);
-  assert.match(prompt, /at most one Japanese headline of 12 characters/);
+  assert.match(prompt, /HERO_HEADLINE is an array of one or two Japanese lines/);
   assert.match(prompt, /ChatGPT-login Native image generation only/);
 });

@@ -27,7 +27,7 @@ import {
   CANONICAL_HERO_SIZE,
   MAX_GENERATION_ATTEMPTS,
   integrateHoldStockHero,
-  optimizeToWebp,
+  writeCanonicalVisuals,
   readQualityGate,
   runNativeGeneration,
   validateHoldStockIntegration,
@@ -248,7 +248,10 @@ export async function generateHoldStockHero(slug, {
     }
 
     const heroOutput = path.join(root, 'assets', 'insights', slug, 'hero.webp');
-    optimizeToWebp(quality.imagePath, heroOutput, workspace);
+    const visuals = await writeCanonicalVisuals({ quality, workspace, slug, heroOutput });
+    if (!visuals.ok) {
+      return { ok: false, status: 'HERO_FAILED', reason: visuals.reason, attempts };
+    }
     integrateHoldStockHero(config, slug, { root });
     const integration = validateHoldStockIntegration(config, slug, { root });
     return {

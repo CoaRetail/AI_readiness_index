@@ -15,6 +15,9 @@ import {
   simulatePublishGate,
 } from './lib/prepublish-editorial-gate.mjs';
 import { loadSchedule } from './lib/insights-related-links.mjs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { listCoverMissingWarnings } from './lib/insights-visual-compose.mjs';
 
 const slugArg = (() => {
   const i = process.argv.indexOf('--slug');
@@ -44,8 +47,13 @@ if (blocked.some((r) => !PROTECTED_ABIS_SLUGS.has(r.slug))) {
   exitCode = 1;
 }
 
+// Visual Canon v0.4: cover.webp is optional. COVER_MISSING is a production-QA
+// warning only and never changes exitCode; hero.webp stays the requirement.
+const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const warnings = listCoverMissingWarnings(results.map((r) => r.slug), { root: repoRoot });
+
 if (jsonOut) {
-  console.log(JSON.stringify({ results, cannibalization }, null, 2));
+  console.log(JSON.stringify({ results, cannibalization, warnings }, null, 2));
   process.exit(exitCode);
 }
 
@@ -68,6 +76,12 @@ if (observations.length && !slugArg) {
     console.log(` - ${r.slug}: ${r.observations.map((o) => o.code).join(', ')}`);
   }
   if (observations.length > 10) console.log(` ... and ${observations.length - 10} more`);
+}
+
+if (warnings.length) {
+  console.log(`\nWarnings (non-blocking): COVER_MISSING ${warnings.length}`);
+  for (const w of warnings.slice(0, 10)) console.log(` - ${w.slug}: COVER_MISSING (cover.webp is optional)`);
+  if (warnings.length > 10) console.log(` ... and ${warnings.length - 10} more`);
 }
 
 if (simulate) {
