@@ -3662,7 +3662,9 @@
         "verifiedAt": "2026-12-27T07:55:55.781Z"
       },
       "publicationState": "PUBLISHED",
-      "publishedAt": "2026-12-28T10:00:00+09:00"
+      "publishedAt": "2026-12-28T10:00:00+09:00",
+      "productionVerifiedAt": "2026-12-28T01:00:01.266Z",
+      "verificationAttemptCount": 1
     },
     {
       "slug": "geo-location-changes-cited-sources",

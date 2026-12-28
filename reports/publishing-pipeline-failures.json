@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T01:01:04.202Z",
+  "updatedAt": "2026-12-28T01:00:27.862Z",
   "failures": {
     "search-departure-ai": {
       "slug": "search-departure-ai",
@@ -31,8 +31,8 @@
     }
   },
   "lastSuccess": {
-    "slug": "holiday-ai-traffic-three-different-metrics",
+    "slug": "ai-customer-acquisition-interface-shift-abis-reserve",
     "stage": "buffer_queued",
-    "at": "2026-12-24T01:01:04.202Z"
+    "at": "2026-12-28T01:00:27.861Z"
   }
 }

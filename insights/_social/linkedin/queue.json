@@ -1826,13 +1826,13 @@
       "linkedinPublishAt": "2026-12-28T11:30:00+09:00",
       "articleUrl": "https://readiness.coaretail.com/insights/ai-customer-acquisition-interface-shift-abis-reserve/",
       "contentFile": "insights/_social/linkedin/posts/ai-customer-acquisition-interface-shift-abis-reserve.md",
-      "status": "scheduled",
-      "bufferUpdateId": null,
+      "status": "buffer_queued",
+      "bufferUpdateId": "6b31b49665381f754b7429d9",
       "attempts": 0,
       "lastAttemptAt": null,
       "lastError": null,
       "createdAt": "2026-12-27T07:55:56.986Z",
-      "updatedAt": "2026-12-27T07:55:56.986Z",
+      "updatedAt": "2026-12-28T01:00:27.860Z",
       "series": "current-event"
     }
   ]

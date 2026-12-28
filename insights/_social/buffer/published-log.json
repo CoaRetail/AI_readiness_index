@@ -2654,7 +2654,34 @@
       "publishAt": "2026-12-24T12:00:00+09:00",
       "dueAtUtc": "2026-12-24T03:00:00.000Z",
       "dryRun": false
+    },
+    {
+      "at": "2026-12-28T01:00:00.000Z",
+      "slug": "ai-customer-acquisition-interface-shift-abis-reserve",
+      "channel": "linkedin",
+      "bufferUpdateId": "6b31b49665381f754b7429d9",
+      "publishAt": "2026-12-28T11:30:00+09:00",
+      "dueAtUtc": "2026-12-28T02:30:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-28T01:00:00.000Z",
+      "slug": "ai-customer-acquisition-interface-shift-abis-reserve",
+      "channel": "facebook",
+      "bufferUpdateId": "6b31b4a765381f754b743dfa",
+      "publishAt": "2026-12-28T11:45:00+09:00",
+      "dueAtUtc": "2026-12-28T02:45:00.000Z",
+      "dryRun": false
+    },
+    {
+      "at": "2026-12-28T01:00:00.000Z",
+      "slug": "ai-customer-acquisition-interface-shift-abis-reserve",
+      "channel": "x",
+      "bufferUpdateId": "6b31b4abd04507edc8b235bc",
+      "publishAt": "2026-12-28T12:00:00+09:00",
+      "dueAtUtc": "2026-12-28T03:00:00.000Z",
+      "dryRun": false
     }
   ],
-  "updatedAt": "2026-12-24T01:01:04.198Z"
+  "updatedAt": "2026-12-28T01:00:27.857Z"
 }
