@@ -198,6 +198,8 @@ body.ar-new{font-size:1rem;line-height:1.85}
 .ar-inner .ar-practice p,.ar-page .ar-practice p{font-size:1rem;line-height:1.9;margin:0 0 18px;color:var(--ar-muted)}
 .ar-inner .ar-practice .ar-link,.ar-page .ar-practice .ar-link{color:var(--ar-blue)}
 .ar-practice .ar-link:hover{text-decoration:underline;text-underline-offset:4px}
+.ar-practice .ar-note{font-size:.9rem;margin-top:-6px}
+.ar-practice .ar-actions{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;margin-top:8px}
 .ar-inner .ar-mast{--nav-h:81px}
 .ar-inner .article-header{padding:136px 24px 30px}
 .ar-inner .article-header h1{line-height:1.45;font-weight:700;color:var(--ar-dark);letter-spacing:0}

@@ -37,6 +37,9 @@ export function abis(label,page='',placement='implementation',cls='ar-link') {
   const id = 'abis_'+(page.split('/').filter(Boolean).at(-1)||'home');
   return `<a href="https://abis.coaretail.com${page||'/'}" class="${cls}" target="_blank" rel="noopener" data-funnel-cta data-cta-id="${id}" data-cta-type="LEARN" data-placement="${placement}">${label}${icons.windows}</a>`;
 }
+export function tryabis(label,page='/ja',placement='implementation',cls='ar-link') {
+  return `<a href="https://tryabis.coaretail.com${page}" class="${cls}" target="_blank" rel="noopener" data-funnel-cta data-cta-id="tryabis_${placement}" data-cta-type="LEARN" data-placement="${placement}">${label}${icons.windows}</a>`;
+}
 export function header(active='') {
   const item=(href,label)=>'<a href="'+href+'"'+(active===label?' aria-current="page"':'')+'>'+label+'</a>';
   return `<a class="ar-skip" href="#main">本文へ移動</a>
@@ -88,11 +91,14 @@ export function cover(slug,topic){
   return ['network','action-small','recommendation-small','tech','discovery-small','glass','tech'][topics.indexOf(topic)];
 }
 export function practice(topic,placement='insight_end'){
+  if(placement==='framework_end'){
+    return `<aside data-ari-implementation class="ar-practice"><span class="ar-kicker">Related Implementation</span><h2>AIによる理解から、予約の実行へ。</h2><p>AIが企業の情報を理解し、比較・推薦できても、実際の予約手続きまで進められるとは限りません。</p><p>コア・リテールが開発するABISでは、Foundationによる事業情報の公開に加え、Reserve Adapterによる予約受付を提供しています。</p><p>対応する予約システムと連携することで、AIエージェントが空き状況を確認し、利用者の承認を経て予約を登録できます。</p><p>これはAgent Readiness FrameworkにおけるAction領域の実装例のひとつです。</p><p class="ar-note">施設側の設定により、予約確定に承認が必要な場合があります。</p><div class="ar-actions">${tryabis('AI予約を体験する','/ja',placement)}${abis('ABISの仕組みを見る','/ja',placement)}</div></aside>`;
+  }
   let [title,copy,label,page]=({
     'AI Search':['AIに見つかった後、何を伝えるか。','検索で紹介されたとき、AIが公式の営業時間やサービス内容を参照できるように。コア・リテールが開発するABISで、事業情報を公開する方法を紹介します。','ABISの仕組みを見る',''],
     'Agent Commerce':['AIからの予約に、どう対応するか。','利用者が希望を伝えてから、空席を確認し、予約内容を確かめるまで。コア・リテールのABISで、架空の店舗を使った予約デモを体験できます。','ABISの予約デモを見る','/ja'],
     'Technology':['AIの返答と、事業者の記録は一致するか。','コア・リテールのABIS Sandboxでは、合成データを使って依頼内容と実行結果を照合する手順を検証できます。','Sandboxの検証方法を見る','/sandbox/v3/'],
-    'Implementation':['公式サイトでAI向けに情報を公開する。','コア・リテールのABIS Foundationは、店舗の基本情報をAI向けに公開できる無料のWordPressプラグインです。予約や決済の実行機能は含みません。','ABIS Foundationを見る','/ja/download']
+    'Implementation':['公式サイトでAI向けに情報を公開する。','コア・リテールのABISは、AIが事業情報を理解するための情報公開から、対応する予約システムへの予約登録までを支援します。Foundationは無料のWordPressプラグインです。','ABIS Foundationを見る','/ja/download']
   })[topic]||['Agent Readinessを自社サイトで実践する。','AIが事業内容を正しく読み取れるように、どの情報をどう公開するか。実装方法のひとつとして、コア・リテールが開発するABISを紹介します。','ABISについて詳しく見る',''];
   return `<aside data-ari-implementation class="ar-practice"><span class="ar-kicker">Related Implementation</span><h2>${title}</h2><p>${copy}</p>${abis(label,page,placement)}</aside>`;
 }

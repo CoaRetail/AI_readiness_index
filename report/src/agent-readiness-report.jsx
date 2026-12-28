@@ -966,6 +966,24 @@ function LandingPage({ onStart }) {
             </CtaLink>
           </div>
         </div>
+        <div className="lp-final lp-final--consult">
+          <div className="lp-final__inner">
+            <div>
+              <h2>AIからの予約に対応したい方へ</h2>
+              <p>AIがあなたのサイトを読み取り、予約方法や空き状況を確認できるか、無料で試すことができます。対応するWordPress環境では、ABIS Starterを利用して、AIからの予約受付を導入できます。</p>
+            </div>
+            <div>
+              <CtaLink href="https://tryabis.coaretail.com/ja" variant="gold" external>
+                自社サイトのAI予約対応を無料で確認する
+              </CtaLink>
+              <p>
+                <CtaLink href="https://abis.coaretail.com/ja/download#starter" variant="outline" external>
+                  AI予約の導入方法を見る
+                </CtaLink>
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
 
       <footer className="lp-footer">

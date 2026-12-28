@@ -118,6 +118,7 @@ const top=fill(template('home.html'),{
   stills:['discovery-small','recommendation-small','action-small'].map(photo).join(''),
   official:abis('ABIS公式サイトを見る','','implementation','ar-btn ar-ink'),
   options:abis('<span>Foundation<small>店舗情報をAIに公開する</small></span>','/ja/download','implementation','ar-option')+
+    abis('<span>Starter<small>予約受付まで接続する</small></span>','/ja/download#starter','implementation','ar-option')+
     abis('<span>Sandbox<small>依頼と実行結果の照合を検証する</small></span>','/sandbox/v3/','implementation','ar-option')
 });
 changes.set('index.html',shell(home,'home',top));
