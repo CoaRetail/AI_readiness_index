@@ -2009,6 +2009,22 @@
       "date": "2026-12-28",
       "slot": "18:00",
       "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261229d",
+      "destination": "https://readiness.coaretail.com/insights/usage-ai-training-robots-token/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261229_1500",
+      "article_slug": "usage-ai-training-robots-token",
+      "date": "2026-12-29",
+      "slot": "15:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
+    },
+    {
+      "short_id": "x261229e",
+      "destination": "https://readiness.coaretail.com/insights/schema-not-ai-citation-cheat-code/?utm_source=x&utm_medium=organic&utm_campaign=ari_x_traffic&utm_content=261229_1800",
+      "article_slug": "schema-not-ai-citation-cheat-code",
+      "date": "2026-12-29",
+      "slot": "18:00",
+      "ownership": "ari_x_traffic_sidecar_v1"
     }
   ]
 }
